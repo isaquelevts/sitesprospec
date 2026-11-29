@@ -6,12 +6,15 @@ Saída: ebooks/wordpress/widget-html.html (vai inteiro no widget HTML da página
 - O WordPress já gera charset, viewport, title e canonical; esses saem daqui.
 - As imagens vêm da biblioteca de mídia do WordPress (wp-content/uploads/2026/11/, mesmos nomes de arquivo).
   Imagem nova: subir na mídia e acrescentar o nome em IMAGENS_WP.
-- A fonte (woff2) e as curvas de nível (svg) continuam servidas pela Vercel (heliossites.vercel.app/ebooks/...).
+- Nada vem da Vercel: a Montserrat vem do Google Fonts (a mídia do WordPress não aceita woff2)
+  e as curvas de nível vão embutidas no CSS como data URI.
+- O mesmo tratamento vale para a página de obrigado (obrigado-widget.html), ajustada no lugar.
 - O bloco COMPAT desfaz estilos globais do tema Hello e do kit do Elementor (kit 8),
   que de outro modo mexem em svg, botões e links. O container usa a classe lp-dobra-root.
 """
 import pathlib
 import re
+import urllib.parse
 
 RAIZ = pathlib.Path(__file__).resolve().parents[1]
 VERCEL = "https://heliossites.vercel.app/ebooks/"
@@ -48,6 +51,29 @@ COMPAT = """<style>
 """
 
 
+GOOGLE_FONTS = (
+    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    '<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">\n'
+)
+
+
+def curvas_data_uri():
+    svg = (RAIZ / "img" / "curvas.svg").read_text().strip().replace('"', "'")
+    return "data:image/svg+xml," + urllib.parse.quote(svg, safe=" '=/:;.,-")
+
+
+def sem_vercel(w):
+    """Tira tudo o que vem da Vercel: fonte para o Google Fonts, curvas embutidas."""
+    w = re.sub(r'<link rel="preload" href="[^"]*montserrat-latin\.woff2"[^>]*>\n?', "", w)
+    w, n = re.subn(r'\n?[ \t]*@font-face \{[^}]*montserrat-latin\.woff2[^}]*\}\n?', "\n", w)
+    if n and "fonts.googleapis.com/css2?family=Montserrat" not in w:
+        w = GOOGLE_FONTS + w
+    w = re.sub(r'url\("?(?:https://heliossites\.vercel\.app)?/ebooks/img/curvas\.svg"?\)', 'url("' + curvas_data_uri() + '")', w)
+    assert "vercel" not in w, re.findall(r'.{40}vercel.{40}', w)[:3]
+    return w
+
+
 def main():
     h = (RAIZ / "index.html").read_text()
     head = h[h.index("<head>") + 6:h.index("</head>")]
@@ -69,9 +95,14 @@ def main():
     assert all(x.endswith((".woff2", ".svg")) for x in sobra), sobra
     assert "vercel.apphttps" not in w
     assert 'class="sprite"' in w
+    w = sem_vercel(w)
     saida = pathlib.Path(__file__).with_name("widget-html.html")
     saida.write_text(w.strip() + "\n")
     print(saida, len(w), "bytes")
+    obrigado = pathlib.Path(__file__).with_name("obrigado-widget.html")
+    o = sem_vercel(obrigado.read_text())
+    obrigado.write_text(o.strip() + "\n")
+    print(obrigado, len(o), "bytes")
 
 
 if __name__ == "__main__":
