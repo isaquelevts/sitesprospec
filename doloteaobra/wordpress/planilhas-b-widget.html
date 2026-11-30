@@ -15,6 +15,9 @@
   .lp-dobra-root a.btn, .lp-dobra-root a.btn:hover, .lp-dobra-root a.btn:focus { color: #fff; text-decoration: none; }
   .lp-dobra-root label { display: block; }
   .lp-dobra-root h1, .lp-dobra-root h2, .lp-dobra-root h3 { font-family: Inter, sans-serif; }
+  /* O Elementor zera a margem de <figure> dentro de widgets (.elementor .elementor-widget … figure) e o tema deixa figcaption em itálico */
+  .lp-dobra-root .kb figure.demo { margin: 40px auto 0 !important; }
+  .lp-dobra-root .kb figcaption { font-family: Inter, sans-serif; font-size: 12px; font-style: normal; }
 
   .kb {
     --escuro: #1F140C; --escuro-2: #2B1D12; --creme: #F7F0E4; --creme-2: #EDE2D0; --branco: #fff;
@@ -33,7 +36,7 @@
   .kb h1 { font-size: 46px; line-height: 1.12; }
   .kb h2 { font-size: 36px; line-height: 1.18; }
   .kb h3 { font-size: 20px; line-height: 1.35; font-weight: 700; }
-  .kb .sec { padding: 80px 24px; }
+  .kb .sec { padding: 96px 24px; }
   .kb .escuro { background: var(--escuro); color: var(--claro); }
   .kb .escuro h1, .kb .escuro h2, .kb .escuro h3 { color: #fff; }
   .kb .wrap { max-width: 980px; margin: 0 auto; }
@@ -56,10 +59,10 @@
   .kb .escuro .sob-botao { color: var(--claro-suave); }
 
   /* 1. Primeira dobra */
-  .kb .hero { padding: 48px 24px 56px; }
-  .kb .hero .apoio { margin-bottom: 14px; }
-  .kb .hero__sub { max-width: 680px; margin: 18px auto 0; color: var(--claro); font-size: 19px; }
-  .kb .hero__cta { max-width: 520px; margin: 26px auto 0; }
+  .kb .hero { padding: 64px 24px 88px; }
+  .kb .hero .apoio { margin-bottom: 20px; }
+  .kb .hero__sub { max-width: 680px; margin: 24px auto 0; color: var(--claro); font-size: 19px; }
+  .kb .hero__cta { max-width: 520px; margin: 40px auto 0; }
 
   /* Demonstração: campos amarelos preenchidos e resultados calculando */
   .kb .demo { max-width: 520px; margin: 28px auto 0; text-align: left; border-radius: 12px; overflow: hidden; background: #fff; color: #1d1d1d; box-shadow: 0 18px 40px rgba(0, 0, 0, .35); font-size: 15px; }
@@ -76,7 +79,7 @@
   .kb .demo .calculando { color: #9a9a9a; }
 
   /* Faixa de autoridade logo abaixo do botão */
-  .kb .autoridade { max-width: 560px; margin: 28px auto 0; padding: 16px 18px; border: 1px solid var(--linha-escura); border-radius: 12px; text-align: left; }
+  .kb .autoridade { max-width: 560px; margin: 48px auto 0; padding: 16px 18px; border: 1px solid var(--linha-escura); border-radius: 12px; text-align: left; }
   .kb .autoridade__quem { display: flex; align-items: center; gap: 12px; color: #fff; font-size: 15px; font-weight: 700; line-height: 1.35; }
   .kb .autoridade__quem img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
   .kb .autoridade__quem small { display: block; color: var(--claro-suave); font-size: 13px; font-weight: 500; }
@@ -201,9 +204,11 @@
     .kb h2 { font-size: 26px; line-height: 1.22; }
     .kb .hero__sub { margin-top: 12px; font-size: 16px; line-height: 1.5; }
     .kb .hero__cta { margin-top: 18px; }
+    .kb .autoridade { margin-top: 28px; }
     .kb .btn { display: flex; width: 100%; padding: 16px 18px; font-size: 17px; }
     .kb .sob-botao { font-size: 13px; }
-    .kb .demo { margin-top: 22px; font-size: 14px; }
+    .kb .demo { font-size: 14px; }
+    .lp-dobra-root .kb figure.demo { margin-top: 20px !important; }
     .kb .demo__linha { padding: 6px 12px; }
     .kb .demo__linha--campo b { min-width: 92px; }
     .kb .demo__linha--extra, .kb .demo__nota { display: none; }
