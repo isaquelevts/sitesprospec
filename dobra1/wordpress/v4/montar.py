@@ -15,25 +15,24 @@ CHECKOUT = "https://pay.hotmart.com/H105339363E"   # mesmo link da /dobra1, sem 
 OURO = "#C9A06A"
 FUNDO, FUNDO2, CARTAO = "#0F0F0F", "#141414", "#1A1A1A"
 TXT, TXT_MEIO, TXT_MUDO = "#F0EDE7", "#A8A49C", "#7D7974"
-FONTE = "font-family: Inter;"
+FONTE = ""   # a fonte vem do CSS da página (pagina.css): "Inter DOBRA" com reserva de mesmas medidas
 
 def secao(fundo=FUNDO):
-    return f"display: block; padding: 6rem 1.5rem; background-color: {fundo}; @media(--mobile) {{ padding: 4rem 1.25rem; }}"
+    return f"display: block; padding: clamp(4rem, 3rem + 4vw, 6rem) clamp(1.25rem, 1rem + 1vw, 1.5rem); background-color: {fundo};"
 
 MIOLO = "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 760px; margin: 0 auto; padding: 0; text-align: center;"
 MIOLO_LARGO = MIOLO.replace("max-width: 760px", "max-width: 1040px")
 ROTULO = f"{FONTE} color: {OURO}; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;"
-H2 = f"{FONTE} color: {TXT}; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) {{ font-size: 1.75rem; }}"
+H2 = f"{FONTE} color: {TXT}; font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;"
 H3 = f"{FONTE} color: {TXT}; font-size: 1.25rem; line-height: 1.3; font-weight: 700;"
-TEXTO = f"{FONTE} color: {TXT_MEIO}; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) {{ font-size: 1rem; }}"
+TEXTO = f"{FONTE} color: {TXT_MEIO}; font-size: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem); line-height: 1.7; font-weight: 400;"
 CARTAO_S = f"display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: {CARTAO}; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left;"
-BOTAO = (f"{FONTE} display: inline-block; padding: 1.1rem 2.25rem; border-radius: 10px; "
+BOTAO = (f"{FONTE} display: block; width: min(100%, 26rem); padding: 1.1rem 1.5rem; border-radius: 10px; "
          f"background: linear-gradient(135deg, #C9A06A 0%, #E2C597 100%); color: #1A120A; font-size: 1rem; font-weight: 700; "
-         f"line-height: 1.3; text-align: center; transition: transform 0.2s; &:hover {{ transform: translateY(-2px); }} "
-         f"@media(--mobile) {{ display: block; width: 100%; }}")
+         f"line-height: 1.3; text-align: center; transition: transform 0.2s; &:hover {{ transform: translateY(-2px); }}")
 MICRO = f"{FONTE} color: {TXT_MUDO}; font-size: 0.8125rem; line-height: 1.5;"
-GRADE3 = "display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; width: 100%; padding: 0; @media(--mobile) { grid-template-columns: 1fr; }"
-GRADE2 = "display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; width: 100%; padding: 0; @media(--mobile) { grid-template-columns: 1fr; }"
+GRADE3 = "display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; width: 100%; padding: 0;"
+GRADE2 = "display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; width: 100%; padding: 0;"
 
 
 class Parte:
@@ -87,15 +86,15 @@ class Parte:
 # ======================= PARTE 1: topo, erro, o que é =======================
 p1 = Parte()
 s = p1.abre("e-div-block", "Topo", (
-    "display: block; padding: 7rem 1.5rem 6rem; background-color: #0F0F0F; "
+    "display: block; padding: clamp(4.5rem, 3rem + 6vw, 7rem) clamp(1.25rem, 1rem + 1vw, 1.5rem) clamp(4rem, 3rem + 4vw, 6rem); background-color: #0F0F0F; "
     "background-image: linear-gradient(180deg, rgba(15,15,15,0.72) 0%, rgba(15,15,15,0.92) 100%), "
     "url(https://doloteaobra.com.br/wp-content/uploads/2026/07/section_dobra_1_retomada.webp); "
-    "background-size: cover; background-position: center; @media(--mobile) { padding: 4.5rem 1.25rem 4rem; }"),
+    "background-size: cover; background-position: center;"),
     {"tag": "header"})
 p1.abre("e-flexbox", "Topo miolo", MIOLO)
 p1.rotulo("● Você assistiu à aula")
 p1.folha("e-heading", "Título principal", {"tag": "h1", "title": 'Construa sua casa <em>gastando até 50% menos</em> que um imóvel pronto! Sem estourar orçamento, sem obra parada e sem ser enganado.'},
-         f"{FONTE} color: {TXT}; font-size: 3rem; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) {{ font-size: 1.9rem; }}")
+         f"{FONTE} color: {TXT}; font-size: clamp(1.9rem, 1.1rem + 3.5vw, 3rem); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em;")
 p1.p("O DOBRA é o processo completo, do terreno à chave na mão: o que fazer, quanto custa e quando agir em cada etapa. Um único erro na obra custa dezenas de milhares de reais — este método existe pra você não cometer nenhum.", f" color: #C9C5BD; max-width: 640px;")
 p1.botao("Quero construir com economia e segurança", extra=" margin-top: 0.5rem;")
 p1.micro("Acesso imediato • Garantia de 7 dias • Compra 100% segura via Hotmart")
@@ -242,7 +241,7 @@ p3.abre("e-flexbox", "Prints (arraste)", ("display: flex; flex-direction: row; g
          "overflow-x: auto; scroll-snap-type: x mandatory; align-items: flex-start;"))
 for i, mid in enumerate(PRINTS, 1):
     p3.folha("e-image", f"Print {i}", {"image": {"src": {"id": mid}, "size": "medium_large"}},
-             "display: block; flex: 0 0 auto; width: 260px; height: auto; border-radius: 12px; scroll-snap-align: start; @media(--mobile) { width: 78%; }")
+             "display: block; flex: 0 0 auto; width: min(260px, 78vw); height: auto; border-radius: 12px; scroll-snap-align: start;")
 p3.fecha("e-flexbox")
 p3.micro("Arraste para o lado para ver mais depoimentos.")
 p3.abre("e-grid", "Vídeos", GRADE2 + " max-width: 860px; margin-top: 1rem;")
@@ -253,8 +252,7 @@ p3.fecha("e-grid")
 p3.fecha("e-flexbox"); p3.fecha("e-div-block")
 
 p3.abre("e-div-block", "Quem ensina", secao(FUNDO) + " padding-top: 0;", {"tag": "section"})
-p3.abre("e-grid", "Quem ensina grade", ("display: grid; grid-template-columns: 2fr 3fr; gap: 3rem; align-items: center; max-width: 960px; margin: 0 auto; padding: 0; "
-         "@media(--mobile) { grid-template-columns: 1fr; gap: 2rem; }"))
+p3.abre("e-grid", "Quem ensina grade", ("display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: clamp(2rem, 4vw, 3rem); align-items: center; max-width: 960px; margin: 0 auto; padding: 0;"))
 p3.folha("e-image", "Foto Richard e Tamires", {"image": {"src": {"id": 2544}, "size": "full"}},
          "display: block; width: 100%; height: auto; border-radius: 16px;")
 p3.abre("e-flexbox", "Quem ensina texto", "display: flex; flex-direction: column; gap: 1rem; padding: 0; text-align: left;")
@@ -270,8 +268,8 @@ p4.abre("e-div-block", "Oferta", secao(FUNDO2), {"tag": "section", "_cssid": "of
 p4.abre("e-flexbox", "Oferta miolo", MIOLO)
 p4.rotulo("Primeira turma — condição de lançamento")
 p4.h2("Tudo o que você leva hoje:")
-p4.abre("e-flexbox", "Cartão da oferta", ("display: flex; flex-direction: column; gap: 0; width: 100%; max-width: 514px; margin-top: 0.75rem; padding: 2rem 2.25rem; "
-         "background-color: #0F0F0F; border: 1px solid #3A2C1C; border-radius: 14px; text-align: left; @media(--mobile) { padding: 1.5rem 1.25rem; }"))
+p4.abre("e-flexbox", "Cartão da oferta", ("display: flex; flex-direction: column; gap: 0; width: 100%; max-width: 514px; margin-top: 0.75rem; padding: clamp(1.5rem, 4vw, 2rem) clamp(1.25rem, 4vw, 2.25rem); "
+         "background-color: #0F0F0F; border: 1px solid #3A2C1C; border-radius: 14px; text-align: left;"))
 LINHA = "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.08);"
 for desc, preco in (("<strong>Curso DOBRA completo</strong> — 7 módulos, 1 ano de acesso", "R$ 1.990"),
                     ("<strong>Bônus 1</strong> — Videochamada individual de 30 min", "R$ 2000"),
@@ -334,7 +332,7 @@ p4.folha("countdown", "Contador", {"due_date": "2026-07-16 20:00", "show_days": 
          f"label {{ font-family: Inter; font-size: 0.75rem; color: {TXT_MUDO}; text-transform: lowercase; }}")
 p4.p("Depois disso: o valor sobe, os bônus saem da oferta e as vagas da videochamada se encerram.", " font-size: 0.95rem;")
 p4.folha("e-heading", "Decidir", {"tag": "h2", "title": 'Agora não é mais sobre entender. <em>É sobre decidir.</em>'},
-         f"{FONTE} color: {TXT}; font-size: 3rem; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; margin-top: 1rem; @media(--mobile) {{ font-size: 2.2rem; }}")
+         f"{FONTE} color: {TXT}; font-size: clamp(2.2rem, 1.5rem + 3vw, 3rem); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; margin-top: 1rem;")
 p4.p("Continuar no escuro… ou construir com clareza.", f" color: #C9C5BD; font-size: 1.15rem;")
 p4.botao("Quero construir com economia e segurança", extra=" margin-top: 0.75rem;")
 p4.micro("<em>Quem começa sem clareza aprende errando.<br>Quem decide antes constrói certo.</em>")

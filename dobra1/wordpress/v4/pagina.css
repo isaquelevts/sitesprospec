@@ -1,10 +1,48 @@
-/* Inter servida pelo domínio da marca: o inter.css local do Elementor aponta para o domínio antigo de testes.
-   Só a versão normal (o itálico de "É sobre decidir" é inclinado pelo navegador, sem baixar outro arquivo). */
-@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Inter'; font-style: normal; font-weight: 800; font-display: swap; src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* CSS da página /dobra1-v4 (Elementor → Configurações da página → CSS personalizado).
+
+   Fonte: o inter.css local do Elementor aponta para o domínio antigo de testes e não carrega; usar o mesmo nome
+   "Inter" faz o navegador tentar o domínio antigo primeiro. Por isso a fonte tem nome próprio ("Inter DOBRA"),
+   servida pelo domínio da marca. É um arquivo variável: um só para todos os pesos.
+   Reserva: Arial com as medidas da Inter, para o texto não mudar de tamanho quando a fonte chega (sem "pulo"). */
+@font-face {
+  font-family: 'Inter DOBRA';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter DOBRA Reserva';
+  src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Roboto');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+.elementor-2714 .e-heading-base,
+.elementor-2714 .e-paragraph-base,
+.elementor-2714 .e-button-base,
+.elementor-2714 .elementor-countdown-wrapper * {
+  font-family: 'Inter DOBRA', 'Inter DOBRA Reserva', Arial, sans-serif !important;
+}
+
+/* Primeira dobra: mesma fonte, mas "optional". Se a Inter não chegar a tempo do primeiro desenho, o topo fica na
+   reserva (mesmas medidas) e não é redesenhado depois; assim o título conta para o LCP já no primeiro desenho.
+   Da segunda visita em diante a Inter vem do cache e aparece direto. */
+@font-face {
+  font-family: 'Inter DOBRA Topo';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: optional;
+  src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+.elementor-2714 header .e-heading-base,
+.elementor-2714 header .e-paragraph-base,
+.elementor-2714 header .e-button-base {
+  font-family: 'Inter DOBRA Topo', 'Inter DOBRA Reserva', Arial, sans-serif !important;
+}
 
 /* Destaques dentro do texto (o V4 não guarda estilo inline nos <span>) */
 .elementor-2714 h1 em, .elementor-2714 h2 em { color: #C9A06A; }
