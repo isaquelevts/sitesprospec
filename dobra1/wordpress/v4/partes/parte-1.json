@@ -1,0 +1,155 @@
+{
+ "xml_structure": "<e-div-block configuration-id=\"Topo 001\"><e-flexbox configuration-id=\"Topo miolo 002\"><e-paragraph configuration-id=\"Rótulo 003\"/><e-heading configuration-id=\"Título principal 004\"/><e-paragraph configuration-id=\"Texto 005\"/><e-button configuration-id=\"Botão 006\"/><e-paragraph configuration-id=\"Microtexto 007\"/></e-flexbox></e-div-block><e-div-block configuration-id=\"O erro mais comum 008\"><e-flexbox configuration-id=\"Erro miolo 009\"><e-paragraph configuration-id=\"Rótulo 010\"/><e-heading configuration-id=\"Título 011\"/><e-paragraph configuration-id=\"Texto 012\"/><e-flexbox configuration-id=\"Cartão na ponta do lápis 013\"><e-heading configuration-id=\"Subtítulo 014\"/><e-paragraph configuration-id=\"Texto 015\"/><e-paragraph configuration-id=\"Texto 016\"/></e-flexbox></e-flexbox></e-div-block><e-div-block configuration-id=\"O que é o DOBRA 017\"><e-flexbox configuration-id=\"O que é miolo 018\"><e-paragraph configuration-id=\"Rótulo 019\"/><e-heading configuration-id=\"Título 020\"/><e-paragraph configuration-id=\"Texto 021\"/><e-grid configuration-id=\"Pilares 022\"><e-flexbox configuration-id=\"Pilar 01 023\"><e-paragraph configuration-id=\"Rótulo 024\"/><e-heading configuration-id=\"Subtítulo 025\"/><e-paragraph configuration-id=\"Texto 026\"/></e-flexbox><e-flexbox configuration-id=\"Pilar 02 027\"><e-paragraph configuration-id=\"Rótulo 028\"/><e-heading configuration-id=\"Subtítulo 029\"/><e-paragraph configuration-id=\"Texto 030\"/></e-flexbox><e-flexbox configuration-id=\"Pilar 03 031\"><e-paragraph configuration-id=\"Rótulo 032\"/><e-heading configuration-id=\"Subtítulo 033\"/><e-paragraph configuration-id=\"Texto 034\"/></e-flexbox></e-grid><e-button configuration-id=\"Botão 035\"/></e-flexbox></e-div-block>",
+ "element_config": {
+  "Topo 001": {
+   "tag": "header"
+  },
+  "Rótulo 003": {
+   "paragraph": "● Você assistiu à aula",
+   "tag": "p"
+  },
+  "Título principal 004": {
+   "tag": "h1",
+   "title": "Construa sua casa <em>gastando até 50% menos</em> que um imóvel pronto! Sem estourar orçamento, sem obra parada e sem ser enganado."
+  },
+  "Texto 005": {
+   "paragraph": "O DOBRA é o processo completo, do terreno à chave na mão: o que fazer, quanto custa e quando agir em cada etapa. Um único erro na obra custa dezenas de milhares de reais — este método existe pra você não cometer nenhum.",
+   "tag": "p"
+  },
+  "Botão 006": {
+   "text": "Quero construir com economia e segurança",
+   "link": {
+    "destination": "#oferta",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  },
+  "Microtexto 007": {
+   "paragraph": "Acesso imediato • Garantia de 7 dias • Compra 100% segura via Hotmart",
+   "tag": "p"
+  },
+  "O erro mais comum 008": {
+   "tag": "section"
+  },
+  "Rótulo 010": {
+   "paragraph": "O erro mais comum — e o mais caro",
+   "tag": "p"
+  },
+  "Título 011": {
+   "tag": "h2",
+   "title": "Quem começa sem processo, inicia sem saber se termina."
+  },
+  "Texto 012": {
+   "paragraph": "Você viu na aula o que acontece quando alguém compra o terreno errado, começa sem planejamento ou decide no escuro. Não é exagero: é o caminho mais comum — e o mais caro.",
+   "tag": "p"
+  },
+  "Subtítulo 014": {
+   "tag": "h3",
+   "title": "Coloque na ponta do lápis"
+  },
+  "Texto 015": {
+   "paragraph": "Um terreno com problema de documentação, um projeto mal acompanhado ou uma obra sem planejamento financeiro consome facilmente R$&nbsp;30.000 a R$&nbsp;80.000 — mais do que muitas famílias conseguem economizar em anos. O processo completo do DOBRA custa menos do que 1&nbsp;m² de obra.",
+   "tag": "p"
+  },
+  "Texto 016": {
+   "paragraph": "Saber que o erro existe já é um avanço. Mas saber não é o mesmo que ter o processo nas mãos.",
+   "tag": "p"
+  },
+  "O que é o DOBRA 017": {
+   "tag": "section"
+  },
+  "Rótulo 019": {
+   "paragraph": "O que é o DOBRA?",
+   "tag": "p"
+  },
+  "Título 020": {
+   "tag": "h2",
+   "title": "Não é mais um curso. É o Método DOBRA: o processo completo em 3 pilares."
+  },
+  "Texto 021": {
+   "paragraph": "Dentro do DOBRA você não recebe informação solta. Você recebe o caminho organizado para sair da dúvida e entrar na decisão com segurança. São 7 módulos, 1.000 minutos, 88 aulas e muitos bônus!",
+   "tag": "p"
+  },
+  "Rótulo 024": {
+   "paragraph": "Pilar 01",
+   "tag": "p"
+  },
+  "Subtítulo 025": {
+   "tag": "h3",
+   "title": "Como fazer"
+  },
+  "Texto 026": {
+   "paragraph": "O processo certo para a sua realidade, sem pular etapas e sem atalhos que custam caro depois.",
+   "tag": "p"
+  },
+  "Rótulo 028": {
+   "paragraph": "Pilar 02",
+   "tag": "p"
+  },
+  "Subtítulo 029": {
+   "tag": "h3",
+   "title": "Quanto custa"
+  },
+  "Texto 030": {
+   "paragraph": "Sem achismo e sem surpresa. Os números reais, do jeito que quase ninguém mostra antes de começar.",
+   "tag": "p"
+  },
+  "Rótulo 032": {
+   "paragraph": "Pilar 03",
+   "tag": "p"
+  },
+  "Subtítulo 033": {
+   "tag": "h3",
+   "title": "Quando fazer"
+  },
+  "Texto 034": {
+   "paragraph": "Sem pressa errada e sem atraso desnecessário. O momento certo para cada decisão.",
+   "tag": "p"
+  },
+  "Botão 035": {
+   "text": "Quero construir com economia e segurança",
+   "link": {
+    "destination": "#oferta",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  }
+ },
+ "style": {
+  "Topo 001": "display: block; padding: 7rem 1.5rem 6rem; background-color: #0F0F0F; background-image: linear-gradient(180deg, rgba(15,15,15,0.72) 0%, rgba(15,15,15,0.92) 100%), url(https://doloteaobra.com.br/wp-content/uploads/2026/07/section_dobra_1_retomada.webp); background-size: cover; background-position: center; @media(--mobile) { padding: 4.5rem 1.25rem 4rem; }",
+  "Topo miolo 002": "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 760px; margin: 0 auto; padding: 0; text-align: center;",
+  "Rótulo 003": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Título principal 004": "font-family: Inter; color: #F0EDE7; font-size: 3rem; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.9rem; }",
+  "Texto 005": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } color: #C9C5BD; max-width: 640px;",
+  "Botão 006": "font-family: Inter; display: inline-block; padding: 1.1rem 2.25rem; border-radius: 10px; background: linear-gradient(135deg, #C9A06A 0%, #E2C597 100%); color: #1A120A; font-size: 1rem; font-weight: 700; line-height: 1.3; text-align: center; transition: transform 0.2s; &:hover { transform: translateY(-2px); } @media(--mobile) { display: block; width: 100%; } margin-top: 0.5rem;",
+  "Microtexto 007": "font-family: Inter; color: #7D7974; font-size: 0.8125rem; line-height: 1.5;",
+  "O erro mais comum 008": "display: block; padding: 6rem 1.5rem; background-color: #0F0F0F; @media(--mobile) { padding: 4rem 1.25rem; }",
+  "Erro miolo 009": "display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; max-width: 760px; margin: 0 auto; padding: 0; text-align: left;",
+  "Rótulo 010": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Título 011": "font-family: Inter; color: #F0EDE7; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.75rem; }",
+  "Texto 012": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; }",
+  "Cartão na ponta do lápis 013": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left; border: 1px solid #C9A06A; margin-top: 0.75rem;",
+  "Subtítulo 014": "font-family: Inter; color: #F0EDE7; font-size: 1.25rem; line-height: 1.3; font-weight: 700; font-size: 1.5rem;",
+  "Texto 015": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; }",
+  "Texto 016": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; }",
+  "O que é o DOBRA 017": "display: block; padding: 6rem 1.5rem; background-color: #141414; @media(--mobile) { padding: 4rem 1.25rem; }",
+  "O que é miolo 018": "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 1040px; margin: 0 auto; padding: 0; text-align: center;",
+  "Rótulo 019": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Título 020": "font-family: Inter; color: #F0EDE7; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.75rem; } max-width: 760px;",
+  "Texto 021": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } max-width: 700px;",
+  "Pilares 022": "display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; width: 100%; padding: 0; @media(--mobile) { grid-template-columns: 1fr; } margin-top: 1rem;",
+  "Pilar 01 023": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left;",
+  "Rótulo 024": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Subtítulo 025": "font-family: Inter; color: #F0EDE7; font-size: 1.25rem; line-height: 1.3; font-weight: 700;",
+  "Texto 026": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.95rem;",
+  "Pilar 02 027": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left;",
+  "Rótulo 028": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Subtítulo 029": "font-family: Inter; color: #F0EDE7; font-size: 1.25rem; line-height: 1.3; font-weight: 700;",
+  "Texto 030": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.95rem;",
+  "Pilar 03 031": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left;",
+  "Rótulo 032": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Subtítulo 033": "font-family: Inter; color: #F0EDE7; font-size: 1.25rem; line-height: 1.3; font-weight: 700;",
+  "Texto 034": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.95rem;",
+  "Botão 035": "font-family: Inter; display: inline-block; padding: 1.1rem 2.25rem; border-radius: 10px; background: linear-gradient(135deg, #C9A06A 0%, #E2C597 100%); color: #1A120A; font-size: 1rem; font-weight: 700; line-height: 1.3; text-align: center; transition: transform 0.2s; &:hover { transform: translateY(-2px); } @media(--mobile) { display: block; width: 100%; } margin-top: 1rem;"
+ }
+}

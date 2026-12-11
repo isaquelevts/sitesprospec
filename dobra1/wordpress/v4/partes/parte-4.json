@@ -1,0 +1,284 @@
+{
+ "xml_structure": "<e-div-block configuration-id=\"Oferta 001\"><e-flexbox configuration-id=\"Oferta miolo 002\"><e-paragraph configuration-id=\"Rótulo 003\"/><e-heading configuration-id=\"Título 004\"/><e-flexbox configuration-id=\"Cartão da oferta 005\"><e-flexbox configuration-id=\"Item da oferta 006\"><e-paragraph configuration-id=\"Descrição 007\"/><e-paragraph configuration-id=\"Valor 008\"/></e-flexbox><e-flexbox configuration-id=\"Item da oferta 009\"><e-paragraph configuration-id=\"Descrição 010\"/><e-paragraph configuration-id=\"Valor 011\"/></e-flexbox><e-flexbox configuration-id=\"Item da oferta 012\"><e-paragraph configuration-id=\"Descrição 013\"/><e-paragraph configuration-id=\"Valor 014\"/></e-flexbox><e-flexbox configuration-id=\"Item da oferta 015\"><e-paragraph configuration-id=\"Descrição 016\"/><e-paragraph configuration-id=\"Valor 017\"/></e-flexbox><e-flexbox configuration-id=\"Total 018\"><e-paragraph configuration-id=\"Total rótulo 019\"/><e-paragraph configuration-id=\"Total valor 020\"/></e-flexbox><e-paragraph configuration-id=\"Resumo 021\"/><e-flexbox configuration-id=\"Preço 022\"><e-paragraph configuration-id=\"Parcelas 023\"/><e-paragraph configuration-id=\"Valor da parcela 024\"/></e-flexbox><e-paragraph configuration-id=\"À vista 025\"/><e-paragraph configuration-id=\"Gancho 026\"/><e-button configuration-id=\"Botão do checkout 027\"/><e-paragraph configuration-id=\"Aviso da videochamada 028\"/></e-flexbox></e-flexbox></e-div-block><e-div-block configuration-id=\"Dúvidas 029\"><e-flexbox configuration-id=\"Dúvidas miolo 030\"><e-paragraph configuration-id=\"Rótulo 031\"/><e-heading configuration-id=\"Título 032\"/><e-accordion configuration-id=\"Perguntas 033\"><e-accordion-item configuration-id=\"Pergunta 1 034\"><e-accordion-item-header configuration-id=\"Pergunta 1 cabeçalho 035\"><e-accordion-item-title configuration-id=\"Pergunta 1 título 036\"><e-paragraph configuration-id=\"Pergunta 1 texto 037\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 1 seta 038\"><e-svg configuration-id=\"Pergunta 1 seta ícone 039\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 1 resposta 040\"><e-paragraph configuration-id=\"Resposta 1 041\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 2 042\"><e-accordion-item-header configuration-id=\"Pergunta 2 cabeçalho 043\"><e-accordion-item-title configuration-id=\"Pergunta 2 título 044\"><e-paragraph configuration-id=\"Pergunta 2 texto 045\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 2 seta 046\"><e-svg configuration-id=\"Pergunta 2 seta ícone 047\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 2 resposta 048\"><e-paragraph configuration-id=\"Resposta 2 049\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 3 050\"><e-accordion-item-header configuration-id=\"Pergunta 3 cabeçalho 051\"><e-accordion-item-title configuration-id=\"Pergunta 3 título 052\"><e-paragraph configuration-id=\"Pergunta 3 texto 053\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 3 seta 054\"><e-svg configuration-id=\"Pergunta 3 seta ícone 055\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 3 resposta 056\"><e-paragraph configuration-id=\"Resposta 3 057\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 4 058\"><e-accordion-item-header configuration-id=\"Pergunta 4 cabeçalho 059\"><e-accordion-item-title configuration-id=\"Pergunta 4 título 060\"><e-paragraph configuration-id=\"Pergunta 4 texto 061\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 4 seta 062\"><e-svg configuration-id=\"Pergunta 4 seta ícone 063\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 4 resposta 064\"><e-paragraph configuration-id=\"Resposta 4 065\"/></e-accordion-item-content></e-accordion-item></e-accordion></e-flexbox></e-div-block><e-div-block configuration-id=\"Decisão 066\"><e-flexbox configuration-id=\"Decisão miolo 067\"><e-heading configuration-id=\"Título 068\"/><countdown configuration-id=\"Contador 069\"/><e-paragraph configuration-id=\"Texto 070\"/><e-heading configuration-id=\"Decidir 071\"/><e-paragraph configuration-id=\"Texto 072\"/><e-button configuration-id=\"Botão 073\"/><e-paragraph configuration-id=\"Microtexto 074\"/></e-flexbox></e-div-block><e-div-block configuration-id=\"Rodapé 075\"><e-paragraph configuration-id=\"Microtexto 076\"/></e-div-block>",
+ "element_config": {
+  "Oferta 001": {
+   "tag": "section",
+   "_cssid": "oferta"
+  },
+  "Rótulo 003": {
+   "paragraph": "Primeira turma — condição de lançamento",
+   "tag": "p"
+  },
+  "Título 004": {
+   "tag": "h2",
+   "title": "Tudo o que você leva hoje:"
+  },
+  "Descrição 007": {
+   "tag": "p",
+   "paragraph": "<strong>Curso DOBRA completo</strong> — 7 módulos, 1 ano de acesso"
+  },
+  "Valor 008": {
+   "tag": "p",
+   "paragraph": "R$ 1.990"
+  },
+  "Descrição 010": {
+   "tag": "p",
+   "paragraph": "<strong>Bônus 1</strong> — Videochamada individual de 30 min"
+  },
+  "Valor 011": {
+   "tag": "p",
+   "paragraph": "R$ 2000"
+  },
+  "Descrição 013": {
+   "tag": "p",
+   "paragraph": "<strong>Bônus 2</strong> — Ebooks de todos os módulos"
+  },
+  "Valor 014": {
+   "tag": "p",
+   "paragraph": "R$ 150"
+  },
+  "Descrição 016": {
+   "tag": "p",
+   "paragraph": "<strong>Bônus 3</strong> — Planilha de todo o processo"
+  },
+  "Valor 017": {
+   "tag": "p",
+   "paragraph": "R$ 197"
+  },
+  "Total rótulo 019": {
+   "tag": "p",
+   "paragraph": "<strong>Valor total</strong>"
+  },
+  "Total valor 020": {
+   "tag": "p",
+   "paragraph": "<s>R$ 4.337</s>"
+  },
+  "Resumo 021": {
+   "tag": "p",
+   "paragraph": "Hoje, na Turma 01, você não paga <s>R$&nbsp;4.337</s>.<br>Nem R$&nbsp;1.990."
+  },
+  "Parcelas 023": {
+   "tag": "p",
+   "paragraph": "12x"
+  },
+  "Valor da parcela 024": {
+   "tag": "p",
+   "paragraph": "77,56"
+  },
+  "À vista 025": {
+   "tag": "p",
+   "paragraph": "Ou R$&nbsp;749,90 à vista"
+  },
+  "Gancho 026": {
+   "tag": "p",
+   "paragraph": "<em>Menos que 1 m² de obra — para proteger a obra inteira.</em>"
+  },
+  "Botão do checkout 027": {
+   "text": "Quero construir com economia e segurança →",
+   "link": {
+    "destination": "https://pay.hotmart.com/H105339363E",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  },
+  "Aviso da videochamada 028": {
+   "tag": "p",
+   "paragraph": "⚡ <strong>Limitado aos 10 primeiros alunos.</strong> Após encerrado, o bônus sai da oferta."
+  },
+  "Dúvidas 029": {
+   "tag": "section",
+   "_cssid": "duvidas"
+  },
+  "Rótulo 031": {
+   "paragraph": "Talvez você esteja pensando",
+   "tag": "p"
+  },
+  "Título 032": {
+   "tag": "h2",
+   "title": "O que passa pela sua cabeça agora."
+  },
+  "Perguntas 033": {
+   "default_state": "all_collapsed",
+   "max_expanded": "one",
+   "show_icon": true,
+   "faq_schema": true
+  },
+  "Pergunta 1 texto 037": {
+   "tag": "p",
+   "paragraph": "<strong>Ainda não tenho dinheiro para construir.</strong>"
+  },
+  "Pergunta 1 seta ícone 039": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 1 041": {
+   "tag": "p",
+   "paragraph": "Então você está no melhor momento possível para aprender. O erro mais caro é aprender depois que já começou. O DOBRA prepara você antes de qualquer gasto real."
+  },
+  "Pergunta 2 texto 045": {
+   "tag": "p",
+   "paragraph": "<strong>Não sei se é pra mim.</strong>"
+  },
+  "Pergunta 2 seta ícone 047": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 2 049": {
+   "tag": "p",
+   "paragraph": "Se você quer construir sua casa, isso é pra você. O Módulo 1 começa exatamente por quem ainda não sabe o que quer — e termina com clareza total sobre o seu processo."
+  },
+  "Pergunta 3 texto 053": {
+   "tag": "p",
+   "paragraph": "<strong>Vou esperar mais um pouco.</strong>"
+  },
+  "Pergunta 3 seta ícone 055": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 3 057": {
+   "tag": "p",
+   "paragraph": "Esperar sem clareza só aumenta o risco. E o preço do curso só sobe. As condições de lançamento — incluindo os bônus — não estarão disponíveis depois."
+  },
+  "Pergunta 4 texto 061": {
+   "tag": "p",
+   "paragraph": "<strong>Já assisto muito conteúdo no YouTube.</strong>"
+  },
+  "Pergunta 4 seta ícone 063": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 4 065": {
+   "tag": "p",
+   "paragraph": "Informação solta não é processo. O DOBRA é processo: na ordem certa, com profundidade certa, do começo ao fim. A diferença entre assistir e saber fazer."
+  },
+  "Decisão 066": {
+   "tag": "section",
+   "_cssid": "decisao"
+  },
+  "Título 068": {
+   "tag": "h2",
+   "title": "A oferta da Turma 01 encerra em:"
+  },
+  "Contador 069": {
+   "due_date": "2026-07-16 20:00",
+   "show_days": true,
+   "show_hours": true,
+   "show_minutes": true,
+   "show_seconds": true,
+   "show_labels": true
+  },
+  "Texto 070": {
+   "paragraph": "Depois disso: o valor sobe, os bônus saem da oferta e as vagas da videochamada se encerram.",
+   "tag": "p"
+  },
+  "Decidir 071": {
+   "tag": "h2",
+   "title": "Agora não é mais sobre entender. <em>É sobre decidir.</em>"
+  },
+  "Texto 072": {
+   "paragraph": "Continuar no escuro… ou construir com clareza.",
+   "tag": "p"
+  },
+  "Botão 073": {
+   "text": "Quero construir com economia e segurança",
+   "link": {
+    "destination": "#oferta",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  },
+  "Microtexto 074": {
+   "paragraph": "<em>Quem começa sem clareza aprende errando.<br>Quem decide antes constrói certo.</em>",
+   "tag": "p"
+  },
+  "Rodapé 075": {
+   "tag": "footer"
+  },
+  "Microtexto 076": {
+   "paragraph": "© Todos os direitos reservados — DOBRA",
+   "tag": "p"
+  }
+ },
+ "style": {
+  "Oferta 001": "display: block; padding: 6rem 1.5rem; background-color: #141414; @media(--mobile) { padding: 4rem 1.25rem; }",
+  "Oferta miolo 002": "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 760px; margin: 0 auto; padding: 0; text-align: center;",
+  "Rótulo 003": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Título 004": "font-family: Inter; color: #F0EDE7; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.75rem; }",
+  "Cartão da oferta 005": "display: flex; flex-direction: column; gap: 0; width: 100%; max-width: 514px; margin-top: 0.75rem; padding: 2rem 2.25rem; background-color: #0F0F0F; border: 1px solid #3A2C1C; border-radius: 14px; text-align: left; @media(--mobile) { padding: 1.5rem 1.25rem; }",
+  "Item da oferta 006": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.08);",
+  "Descrição 007": "font-family: Inter; color: #D8D4CC; font-size: 0.9rem; line-height: 1.5;",
+  "Valor 008": "font-family: Inter; color: #F0EDE7; font-size: 0.9rem; line-height: 1.5; white-space: nowrap;",
+  "Item da oferta 009": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.08);",
+  "Descrição 010": "font-family: Inter; color: #D8D4CC; font-size: 0.9rem; line-height: 1.5;",
+  "Valor 011": "font-family: Inter; color: #F0EDE7; font-size: 0.9rem; line-height: 1.5; white-space: nowrap;",
+  "Item da oferta 012": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.08);",
+  "Descrição 013": "font-family: Inter; color: #D8D4CC; font-size: 0.9rem; line-height: 1.5;",
+  "Valor 014": "font-family: Inter; color: #F0EDE7; font-size: 0.9rem; line-height: 1.5; white-space: nowrap;",
+  "Item da oferta 015": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.08);",
+  "Descrição 016": "font-family: Inter; color: #D8D4CC; font-size: 0.9rem; line-height: 1.5;",
+  "Valor 017": "font-family: Inter; color: #F0EDE7; font-size: 0.9rem; line-height: 1.5; white-space: nowrap;",
+  "Total 018": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.9rem 0;  padding-top: 1.1rem;",
+  "Total rótulo 019": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem;",
+  "Total valor 020": "font-family: Inter; color: #7D7974; font-size: 0.95rem;",
+  "Resumo 021": "font-family: Inter; color: #A8A49C; font-size: 0.95rem; line-height: 1.6; text-align: center; margin-top: 1rem;",
+  "Preço 022": "display: flex; flex-direction: row; justify-content: center; align-items: baseline; gap: 0.4rem; padding: 0; margin-top: 0.75rem;",
+  "Parcelas 023": "font-family: Inter; color: #C9A06A; font-size: 1.6rem; font-weight: 700; line-height: 1.1;",
+  "Valor da parcela 024": "font-family: Inter; color: #F0EDE7; font-size: 3.6rem; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em;",
+  "À vista 025": "font-family: Inter; color: #A8A49C; font-size: 0.95rem; text-align: center; margin-top: 0.4rem;",
+  "Gancho 026": "font-family: Inter; color: #C9A06A; font-size: 0.9rem; font-weight: 600; text-align: center; margin-top: 0.9rem;",
+  "Botão do checkout 027": "font-family: Inter; display: inline-block; padding: 1.1rem 2.25rem; border-radius: 10px; background: linear-gradient(135deg, #C9A06A 0%, #E2C597 100%); color: #1A120A; font-size: 1rem; font-weight: 700; line-height: 1.3; text-align: center; transition: transform 0.2s; &:hover { transform: translateY(-2px); } @media(--mobile) { display: block; width: 100%; } display: block; width: 100%; margin-top: 1.25rem;",
+  "Aviso da videochamada 028": "font-family: Inter; color: #A8A49C; font-size: 0.85rem; line-height: 1.5; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.08);",
+  "Dúvidas 029": "display: block; padding: 6rem 1.5rem; background-color: #141414; @media(--mobile) { padding: 4rem 1.25rem; } padding-top: 2rem;",
+  "Dúvidas miolo 030": "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 760px; margin: 0 auto; padding: 0; text-align: center;",
+  "Rótulo 031": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Título 032": "font-family: Inter; color: #F0EDE7; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.75rem; }",
+  "Perguntas 033": "width: 100%; gap: 0.6rem; margin-top: 0.75rem; text-align: left;",
+  "Pergunta 1 034": "background-color: #1A1A1A; border-radius: 10px;",
+  "Pergunta 1 cabeçalho 035": "padding: 1.1rem 1.25rem; gap: 1rem;",
+  "Pergunta 1 texto 037": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem; line-height: 1.5; cursor: pointer;",
+  "Pergunta 1 seta 038": "width: 1rem; height: 1rem; color: #C9A06A;",
+  "Pergunta 1 seta ícone 039": "width: 0.85rem; height: 0.85rem; color: #C9A06A;",
+  "Pergunta 1 resposta 040": "padding: 0 1.25rem 1.25rem;",
+  "Resposta 1 041": "font-family: Inter; color: #A8A49C; font-size: 0.95rem; line-height: 1.7;",
+  "Pergunta 2 042": "background-color: #1A1A1A; border-radius: 10px;",
+  "Pergunta 2 cabeçalho 043": "padding: 1.1rem 1.25rem; gap: 1rem;",
+  "Pergunta 2 texto 045": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem; line-height: 1.5; cursor: pointer;",
+  "Pergunta 2 seta 046": "width: 1rem; height: 1rem; color: #C9A06A;",
+  "Pergunta 2 seta ícone 047": "width: 0.85rem; height: 0.85rem; color: #C9A06A;",
+  "Pergunta 2 resposta 048": "padding: 0 1.25rem 1.25rem;",
+  "Resposta 2 049": "font-family: Inter; color: #A8A49C; font-size: 0.95rem; line-height: 1.7;",
+  "Pergunta 3 050": "background-color: #1A1A1A; border-radius: 10px;",
+  "Pergunta 3 cabeçalho 051": "padding: 1.1rem 1.25rem; gap: 1rem;",
+  "Pergunta 3 texto 053": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem; line-height: 1.5; cursor: pointer;",
+  "Pergunta 3 seta 054": "width: 1rem; height: 1rem; color: #C9A06A;",
+  "Pergunta 3 seta ícone 055": "width: 0.85rem; height: 0.85rem; color: #C9A06A;",
+  "Pergunta 3 resposta 056": "padding: 0 1.25rem 1.25rem;",
+  "Resposta 3 057": "font-family: Inter; color: #A8A49C; font-size: 0.95rem; line-height: 1.7;",
+  "Pergunta 4 058": "background-color: #1A1A1A; border-radius: 10px;",
+  "Pergunta 4 cabeçalho 059": "padding: 1.1rem 1.25rem; gap: 1rem;",
+  "Pergunta 4 texto 061": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem; line-height: 1.5; cursor: pointer;",
+  "Pergunta 4 seta 062": "width: 1rem; height: 1rem; color: #C9A06A;",
+  "Pergunta 4 seta ícone 063": "width: 0.85rem; height: 0.85rem; color: #C9A06A;",
+  "Pergunta 4 resposta 064": "padding: 0 1.25rem 1.25rem;",
+  "Resposta 4 065": "font-family: Inter; color: #A8A49C; font-size: 0.95rem; line-height: 1.7;",
+  "Decisão 066": "display: block; padding: 6rem 1.5rem; background-color: #0F0F0F; @media(--mobile) { padding: 4rem 1.25rem; }",
+  "Decisão miolo 067": "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 760px; margin: 0 auto; padding: 0; text-align: center;",
+  "Título 068": "font-family: Inter; color: #F0EDE7; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.75rem; }",
+  "Contador 069": "background: #1A1A1A; border-style: solid; border-width: 1px; border-color: rgba(201,160,106,0.3); border-radius: 10px; padding: 14px 6px; digits { font-family: Inter; font-size: 2.4rem; font-weight: 800; color: #F0EDE7; line-height: 1.1; } label { font-family: Inter; font-size: 0.75rem; color: #7D7974; text-transform: lowercase; }",
+  "Texto 070": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.95rem;",
+  "Decidir 071": "font-family: Inter; color: #F0EDE7; font-size: 3rem; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; margin-top: 1rem; @media(--mobile) { font-size: 2.2rem; }",
+  "Texto 072": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } color: #C9C5BD; font-size: 1.15rem;",
+  "Botão 073": "font-family: Inter; display: inline-block; padding: 1.1rem 2.25rem; border-radius: 10px; background: linear-gradient(135deg, #C9A06A 0%, #E2C597 100%); color: #1A120A; font-size: 1rem; font-weight: 700; line-height: 1.3; text-align: center; transition: transform 0.2s; &:hover { transform: translateY(-2px); } @media(--mobile) { display: block; width: 100%; } margin-top: 0.75rem;",
+  "Microtexto 074": "font-family: Inter; color: #7D7974; font-size: 0.8125rem; line-height: 1.5;",
+  "Rodapé 075": "display: block; padding: 2rem 1.5rem; background-color: #0F0F0F; border-top: 1px solid rgba(255,255,255,0.06); text-align: center;",
+  "Microtexto 076": "font-family: Inter; color: #7D7974; font-size: 0.8125rem; line-height: 1.5;"
+ }
+}

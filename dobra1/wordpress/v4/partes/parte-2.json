@@ -1,0 +1,402 @@
+{
+ "xml_structure": "<e-div-block configuration-id=\"O que você recebe 001\"><e-flexbox configuration-id=\"Recebe miolo 002\"><e-paragraph configuration-id=\"Rótulo 003\"/><e-heading configuration-id=\"Título 004\"/><e-paragraph configuration-id=\"Texto 005\"/><e-accordion configuration-id=\"Módulos 006\"><e-accordion-item configuration-id=\"Módulo 01 007\"><e-accordion-item-header configuration-id=\"Cabeçalho 01 008\"><e-accordion-item-title configuration-id=\"Título 01 009\"><e-flexbox configuration-id=\"Título 01 linha 010\"><e-paragraph configuration-id=\"Número 01 011\"/><e-flexbox configuration-id=\"Título 01 textos 012\"><e-paragraph configuration-id=\"Nome 01 013\"/><e-paragraph configuration-id=\"Resumo 01 014\"/></e-flexbox></e-flexbox></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Seta 01 015\"><e-svg configuration-id=\"Seta 01 ícone 016\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Aulas 01 017\"><e-paragraph configuration-id=\"Sem lista 01 018\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Módulo 02 019\"><e-accordion-item-header configuration-id=\"Cabeçalho 02 020\"><e-accordion-item-title configuration-id=\"Título 02 021\"><e-flexbox configuration-id=\"Título 02 linha 022\"><e-paragraph configuration-id=\"Número 02 023\"/><e-flexbox configuration-id=\"Título 02 textos 024\"><e-paragraph configuration-id=\"Nome 02 025\"/><e-paragraph configuration-id=\"Resumo 02 026\"/><e-paragraph configuration-id=\"Aulas 02 contagem 027\"/></e-flexbox></e-flexbox></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Seta 02 028\"><e-svg configuration-id=\"Seta 02 ícone 029\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Aulas 02 030\"><e-paragraph configuration-id=\"Lista de aulas 02 031\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Módulo 03 032\"><e-accordion-item-header configuration-id=\"Cabeçalho 03 033\"><e-accordion-item-title configuration-id=\"Título 03 034\"><e-flexbox configuration-id=\"Título 03 linha 035\"><e-paragraph configuration-id=\"Número 03 036\"/><e-flexbox configuration-id=\"Título 03 textos 037\"><e-paragraph configuration-id=\"Nome 03 038\"/><e-paragraph configuration-id=\"Resumo 03 039\"/><e-paragraph configuration-id=\"Aulas 03 contagem 040\"/></e-flexbox></e-flexbox></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Seta 03 041\"><e-svg configuration-id=\"Seta 03 ícone 042\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Aulas 03 043\"><e-paragraph configuration-id=\"Lista de aulas 03 044\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Módulo 04 045\"><e-accordion-item-header configuration-id=\"Cabeçalho 04 046\"><e-accordion-item-title configuration-id=\"Título 04 047\"><e-flexbox configuration-id=\"Título 04 linha 048\"><e-paragraph configuration-id=\"Número 04 049\"/><e-flexbox configuration-id=\"Título 04 textos 050\"><e-paragraph configuration-id=\"Nome 04 051\"/><e-paragraph configuration-id=\"Resumo 04 052\"/><e-paragraph configuration-id=\"Aulas 04 contagem 053\"/></e-flexbox></e-flexbox></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Seta 04 054\"><e-svg configuration-id=\"Seta 04 ícone 055\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Aulas 04 056\"><e-paragraph configuration-id=\"Lista de aulas 04 057\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Módulo 05 058\"><e-accordion-item-header configuration-id=\"Cabeçalho 05 059\"><e-accordion-item-title configuration-id=\"Título 05 060\"><e-flexbox configuration-id=\"Título 05 linha 061\"><e-paragraph configuration-id=\"Número 05 062\"/><e-flexbox configuration-id=\"Título 05 textos 063\"><e-paragraph configuration-id=\"Nome 05 064\"/><e-paragraph configuration-id=\"Resumo 05 065\"/><e-paragraph configuration-id=\"Aulas 05 contagem 066\"/></e-flexbox></e-flexbox></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Seta 05 067\"><e-svg configuration-id=\"Seta 05 ícone 068\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Aulas 05 069\"><e-paragraph configuration-id=\"Lista de aulas 05 070\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Módulo 06 071\"><e-accordion-item-header configuration-id=\"Cabeçalho 06 072\"><e-accordion-item-title configuration-id=\"Título 06 073\"><e-flexbox configuration-id=\"Título 06 linha 074\"><e-paragraph configuration-id=\"Número 06 075\"/><e-flexbox configuration-id=\"Título 06 textos 076\"><e-paragraph configuration-id=\"Nome 06 077\"/><e-paragraph configuration-id=\"Resumo 06 078\"/><e-paragraph configuration-id=\"Aulas 06 contagem 079\"/></e-flexbox></e-flexbox></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Seta 06 080\"><e-svg configuration-id=\"Seta 06 ícone 081\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Aulas 06 082\"><e-paragraph configuration-id=\"Lista de aulas 06 083\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Módulo 07 084\"><e-accordion-item-header configuration-id=\"Cabeçalho 07 085\"><e-accordion-item-title configuration-id=\"Título 07 086\"><e-flexbox configuration-id=\"Título 07 linha 087\"><e-paragraph configuration-id=\"Número 07 088\"/><e-flexbox configuration-id=\"Título 07 textos 089\"><e-paragraph configuration-id=\"Nome 07 090\"/><e-paragraph configuration-id=\"Resumo 07 091\"/></e-flexbox></e-flexbox></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Seta 07 092\"><e-svg configuration-id=\"Seta 07 ícone 093\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Aulas 07 094\"><e-paragraph configuration-id=\"Sem lista 07 095\"/></e-accordion-item-content></e-accordion-item></e-accordion><e-grid configuration-id=\"Formato 096\"><e-flexbox configuration-id=\"Formato 100% on demand 097\"><e-paragraph configuration-id=\"Ícone 100% on demand 098\"/><e-paragraph configuration-id=\"Formato 100% on demand título 099\"/><e-paragraph configuration-id=\"Texto 100\"/></e-flexbox><e-flexbox configuration-id=\"Formato E-book ao final de cada módulo 101\"><e-paragraph configuration-id=\"Ícone E-book ao final de cada módulo 102\"/><e-paragraph configuration-id=\"Formato E-book ao final de cada módulo título 103\"/><e-paragraph configuration-id=\"Texto 104\"/></e-flexbox><e-flexbox configuration-id=\"Formato 1 ano de acesso 105\"><e-paragraph configuration-id=\"Ícone 1 ano de acesso 106\"/><e-paragraph configuration-id=\"Formato 1 ano de acesso título 107\"/><e-paragraph configuration-id=\"Texto 108\"/></e-flexbox></e-grid></e-flexbox></e-div-block><e-div-block configuration-id=\"Bônus 109\"><e-flexbox configuration-id=\"Bônus miolo 110\"><e-paragraph configuration-id=\"Rótulo 111\"/><e-heading configuration-id=\"Título 112\"/><e-grid configuration-id=\"Cartões de bônus 113\"><e-flexbox configuration-id=\"Videochamada individual com Richard (30 min) 114\"><e-paragraph configuration-id=\"Rótulo 115\"/><e-heading configuration-id=\"Subtítulo 116\"/><e-paragraph configuration-id=\"Texto 117\"/><e-paragraph configuration-id=\"Nota do bônus 118\"/></e-flexbox><e-flexbox configuration-id=\"Ebooks + planilhas de todos os módulos 119\"><e-paragraph configuration-id=\"Rótulo 120\"/><e-heading configuration-id=\"Subtítulo 121\"/><e-paragraph configuration-id=\"Texto 122\"/><e-paragraph configuration-id=\"Nota do bônus 123\"/></e-flexbox></e-grid><e-paragraph configuration-id=\"Texto 124\"/></e-flexbox></e-div-block>",
+ "element_config": {
+  "O que você recebe 001": {
+   "tag": "section"
+  },
+  "Rótulo 003": {
+   "paragraph": "O que você recebe",
+   "tag": "p"
+  },
+  "Título 004": {
+   "tag": "h2",
+   "title": "7 módulos. O processo completo."
+  },
+  "Texto 005": {
+   "paragraph": "Ao entrar no DOBRA, você acessa:",
+   "tag": "p"
+  },
+  "Módulos 006": {
+   "default_state": "all_collapsed",
+   "max_expanded": "one",
+   "show_icon": true
+  },
+  "Número 01 011": {
+   "tag": "p",
+   "paragraph": "01"
+  },
+  "Nome 01 013": {
+   "tag": "p",
+   "paragraph": "Primeiro você, depois o imóvel"
+  },
+  "Resumo 01 014": {
+   "tag": "p",
+   "paragraph": "Viabilidade e clareza — antes de qualquer decisão"
+  },
+  "Seta 01 ícone 016": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Sem lista 01 018": {
+   "tag": "p",
+   "paragraph": "Viabilidade e clareza — antes de qualquer decisão"
+  },
+  "Número 02 023": {
+   "tag": "p",
+   "paragraph": "02"
+  },
+  "Nome 02 025": {
+   "tag": "p",
+   "paragraph": "Planejamento financeiro"
+  },
+  "Resumo 02 026": {
+   "tag": "p",
+   "paragraph": "Saber quanto custa de verdade — sem surpresas no meio do caminho"
+  },
+  "Aulas 02 contagem 027": {
+   "tag": "p",
+   "paragraph": "12 aulas"
+  },
+  "Seta 02 ícone 029": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Lista de aulas 02 031": {
+   "tag": "p",
+   "paragraph": "• Por que começar por aqui?<br>• Aprenda a analisar sua renda<br>• Diagnóstico financeiro<br>• Como funciona o financiamento?<br>• SBPE e MCMV: Entenda a diferença!<br>• Quanto cada renda financia<br>• Como funciona o valor da ENTRADA?<br>• Proporção segura: TERRENO x OBRA<br>• Introdução as proporções na planilha<br>• Planilha na prática: análise real de cada cenário<br>• Sondagem preliminar: TERRENO<br>• Sondagem preliminar de mercado: CONSTRUÇÃO"
+  },
+  "Número 03 036": {
+   "tag": "p",
+   "paragraph": "03"
+  },
+  "Nome 03 038": {
+   "tag": "p",
+   "paragraph": "Terreno"
+  },
+  "Resumo 03 039": {
+   "tag": "p",
+   "paragraph": "Como escolher, analisar e evitar armadilhas que parecem oportunidades"
+  },
+  "Aulas 03 contagem 040": {
+   "tag": "p",
+   "paragraph": "19 aulas"
+  },
+  "Seta 03 ícone 042": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Lista de aulas 03 044": {
+   "tag": "p",
+   "paragraph": "• Por onde começar a procurar o terreno?<br>• Localização e infraestrutura<br>• Compre terreno pensando no projeto e na obra<br>• Diferença entre lote Rural, Comercial e Urbano<br>• Lotes Prontos X na Planta<br>• Atenção a taxa de condomínio<br>• Topografia - qual a importância?<br>• Dimensões e recuos<br>• Lote de Esquina e Meio de Quadra<br>• Lotes Novos vs. Proprietário<br>• Posição Solar - Como escolher?<br>• Posição Solar - Impactos na sua rotina<br>• Estudo de Solo<br>• Lote na prática: Declive<br>• Lote na prática: Pouco desnível e plano<br>• Riscos de lotes muito baratos<br>• Financiamento bancário, direto ou à vista<br>• Contrato de compra e venda: ATENÇÃO!<br>• Impostos e Taxas na compra do terreno"
+  },
+  "Número 04 049": {
+   "tag": "p",
+   "paragraph": "04"
+  },
+  "Nome 04 051": {
+   "tag": "p",
+   "paragraph": "Projeto"
+  },
+  "Resumo 04 052": {
+   "tag": "p",
+   "paragraph": "O que exigir e como acompanhar cada etapa com segurança"
+  },
+  "Aulas 04 contagem 053": {
+   "tag": "p",
+   "paragraph": "18 aulas"
+  },
+  "Seta 04 ícone 055": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Lista de aulas 04 057": {
+   "tag": "p",
+   "paragraph": "• As consequências do PROJETO no processo de terreno e construção<br>• Impactos do projeto na sua rotina<br>• Principais erros no projeto e como evitar<br>• Que tipo de casa você deseja?<br>• Referência de mentragens<br>• Área útil e área total: Quase ninguém sabe!<br>• Casa térrea ou sobrado: como escolher?<br>• Como otimizar os espaços de m² no projeto<br>• Tenha clareza antes de buscar o arquiteto<br>• Como escolher o arquiteto<br>• O que deve incluir um projeto completo?<br>• Detalhes no projeto que encarecem a obra<br>• O que analisar antes de fechar com arquiteto?<br>• Cuidados no CONTRATO de arquitetura<br>• Primeira reunião com Arquiteto (Briefing)<br>• Projeto de interiores vale a pena?<br>• Inspirações de estilos arquitetônicos<br>• Projeto para: Moradia X venda"
+  },
+  "Número 05 062": {
+   "tag": "p",
+   "paragraph": "05"
+  },
+  "Nome 05 064": {
+   "tag": "p",
+   "paragraph": "Financiamento e burocracias"
+  },
+  "Resumo 05 065": {
+   "tag": "p",
+   "paragraph": "Sem surpresas, sem trâmites que paralisam a obra"
+  },
+  "Aulas 05 contagem 066": {
+   "tag": "p",
+   "paragraph": "12 aulas"
+  },
+  "Seta 05 ícone 068": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Lista de aulas 05 070": {
+   "tag": "p",
+   "paragraph": "• Por que a Caixa Econômica Federal?<br>• Taxa de juros e correção<br>• Efeito da taxa de juros no orçamento NA PRÁTICA<br>• SAC e PRICE: formas de quitar o seu financiamento<br>• Utilização do FGTS<br>• Diferença de simulação e aprovação de crédito<br>• Correspondente: como escolher?<br>• Regras para aprovação de crédito<br>• Cenários de aprovação do crédito<br>• Custos que não entram no financiamento<br>• Simulação de crédito na prática<br>• Amortização - formas de reduzir o financiamento"
+  },
+  "Número 06 075": {
+   "tag": "p",
+   "paragraph": "06"
+  },
+  "Nome 06 077": {
+   "tag": "p",
+   "paragraph": "Construção"
+  },
+  "Resumo 06 078": {
+   "tag": "p",
+   "paragraph": "Como acompanhar e proteger seu investimento do início ao fim"
+  },
+  "Aulas 06 contagem 079": {
+   "tag": "p",
+   "paragraph": "16 aulas"
+  },
+  "Seta 06 ícone 081": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Lista de aulas 06 083": {
+   "tag": "p",
+   "paragraph": "• A obra é a parte prática do projeto<br>• Métodos construtivos mais utilizados<br>• Construir: Por conta x Construtora<br>• Modelo de contrato: Empreitada global x Administração<br>• Itens não incluso nas cotações<br>• Como escolher a construtora<br>• Visita na obra já pronta na prática: cuidados<br>• Visita na obra em andamento na prática<br>• Presença do Arquiteto na obra<br>• O que pode influenciar nos custos da obra<br>• Trocas para um ótimo custo benefício<br>• Itens que você não deve economizar na obra<br>• Escolha dos acabamentos<br>• Formas de pagamento e impacto na execução<br>• Start da obra<br>• INSS e Regularização da obra"
+  },
+  "Número 07 088": {
+   "tag": "p",
+   "paragraph": "07"
+  },
+  "Nome 07 090": {
+   "tag": "p",
+   "paragraph": "Bônus"
+  },
+  "Resumo 07 091": {
+   "tag": "p",
+   "paragraph": "Materiais e recursos exclusivos para o seu processo"
+  },
+  "Seta 07 ícone 093": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Sem lista 07 095": {
+   "tag": "p",
+   "paragraph": "Materiais e recursos exclusivos para o seu processo"
+  },
+  "Ícone 100% on demand 098": {
+   "tag": "p",
+   "paragraph": "🎬"
+  },
+  "Formato 100% on demand título 099": {
+   "tag": "p",
+   "paragraph": "100% on demand"
+  },
+  "Texto 100": {
+   "paragraph": "Assista no seu ritmo, quantas vezes quiser, de qualquer dispositivo.",
+   "tag": "p"
+  },
+  "Ícone E-book ao final de cada módulo 102": {
+   "tag": "p",
+   "paragraph": "📚"
+  },
+  "Formato E-book ao final de cada módulo título 103": {
+   "tag": "p",
+   "paragraph": "E-book ao final de cada módulo"
+  },
+  "Texto 104": {
+   "paragraph": "Resumo completo de cada etapa para consultar sempre que precisar.",
+   "tag": "p"
+  },
+  "Ícone 1 ano de acesso 106": {
+   "tag": "p",
+   "paragraph": "⌛"
+  },
+  "Formato 1 ano de acesso título 107": {
+   "tag": "p",
+   "paragraph": "1 ano de acesso"
+  },
+  "Texto 108": {
+   "paragraph": "A todo o material do curso e às atualizações do período.",
+   "tag": "p"
+  },
+  "Bônus 109": {
+   "tag": "section",
+   "_cssid": "bonus"
+  },
+  "Rótulo 111": {
+   "paragraph": "Lançamento semente",
+   "tag": "p"
+  },
+  "Título 112": {
+   "tag": "h2",
+   "title": "Quem entrar agora ainda leva:"
+  },
+  "Rótulo 115": {
+   "paragraph": "🎁 Bônus 1",
+   "tag": "p"
+  },
+  "Subtítulo 116": {
+   "tag": "h3",
+   "title": "Videochamada individual com Richard (30 min)"
+  },
+  "Texto 117": {
+   "paragraph": "Ao vivo e personalizada: tire dúvidas reais sobre o seu terreno, o seu orçamento e o seu projeto com quem tem mais de 10 anos de experiência.",
+   "tag": "p"
+  },
+  "Nota do bônus 118": {
+   "paragraph": "⚡ Somente para os 10 primeiros alunos. Valor real: <s>R$ 2000</s>",
+   "tag": "p"
+  },
+  "Rótulo 120": {
+   "paragraph": "🎁 Bônus 2",
+   "tag": "p"
+  },
+  "Subtítulo 121": {
+   "tag": "h3",
+   "title": "Ebooks + planilhas de todos os módulos"
+  },
+  "Texto 122": {
+   "paragraph": "Resumo completo e prático de cada etapa para baixar, guardar e consultar mesmo sem internet — sempre ao alcance quando você precisar.",
+   "tag": "p"
+  },
+  "Nota do bônus 123": {
+   "paragraph": "⚡ Incluso para todos os alunos da Turma 01. Valor real: <s>R$ 347</s>",
+   "tag": "p"
+  },
+  "Texto 124": {
+   "paragraph": "<strong>Esses bônus são exclusivos desta turma</strong> e não estarão disponíveis nas próximas.",
+   "tag": "p"
+  }
+ },
+ "style": {
+  "O que você recebe 001": "display: block; padding: 6rem 1.5rem; background-color: #0F0F0F; @media(--mobile) { padding: 4rem 1.25rem; }",
+  "Recebe miolo 002": "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 1040px; margin: 0 auto; padding: 0; text-align: center;",
+  "Rótulo 003": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Título 004": "font-family: Inter; color: #F0EDE7; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.75rem; }",
+  "Texto 005": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; }",
+  "Módulos 006": "width: 100%; max-width: 860px; margin-top: 0.75rem; border-top: 1px solid rgba(201,160,106,0.2); text-align: left;",
+  "Módulo 01 007": "border-bottom: 1px solid rgba(201,160,106,0.2);",
+  "Cabeçalho 01 008": "padding: 1.25rem 0.25rem; gap: 1rem; cursor: pointer;",
+  "Título 01 linha 010": "display: flex; flex-direction: row; align-items: flex-start; gap: 1rem; padding: 0;",
+  "Número 01 011": "font-family: Inter; color: #C9A06A; font-size: 0.85rem; font-weight: 700; line-height: 1.6; cursor: pointer;",
+  "Título 01 textos 012": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Nome 01 013": "font-family: Inter; color: #F0EDE7; font-size: 1rem; font-weight: 700; line-height: 1.4; cursor: pointer;",
+  "Resumo 01 014": "font-family: Inter; color: #7D7974; font-size: 0.875rem; line-height: 1.5; cursor: pointer;",
+  "Seta 01 015": "width: 1rem; height: 1rem; color: #7D7974;",
+  "Seta 01 ícone 016": "width: 0.85rem; height: 0.85rem; color: #7D7974;",
+  "Aulas 01 017": "padding: 0 0.25rem 1.25rem 2.4rem;",
+  "Sem lista 01 018": "font-family: Inter; color: #A8A49C; font-size: 0.9rem; line-height: 1.7;",
+  "Módulo 02 019": "border-bottom: 1px solid rgba(201,160,106,0.2);",
+  "Cabeçalho 02 020": "padding: 1.25rem 0.25rem; gap: 1rem; cursor: pointer;",
+  "Título 02 linha 022": "display: flex; flex-direction: row; align-items: flex-start; gap: 1rem; padding: 0;",
+  "Número 02 023": "font-family: Inter; color: #C9A06A; font-size: 0.85rem; font-weight: 700; line-height: 1.6; cursor: pointer;",
+  "Título 02 textos 024": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Nome 02 025": "font-family: Inter; color: #F0EDE7; font-size: 1rem; font-weight: 700; line-height: 1.4; cursor: pointer;",
+  "Resumo 02 026": "font-family: Inter; color: #7D7974; font-size: 0.875rem; line-height: 1.5; cursor: pointer;",
+  "Aulas 02 contagem 027": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; font-weight: 700; line-height: 1.5; cursor: pointer;",
+  "Seta 02 028": "width: 1rem; height: 1rem; color: #7D7974;",
+  "Seta 02 ícone 029": "width: 0.85rem; height: 0.85rem; color: #7D7974;",
+  "Aulas 02 030": "padding: 0 0.25rem 1.25rem 2.4rem;",
+  "Lista de aulas 02 031": "font-family: Inter; color: #A8A49C; font-size: 0.9rem; line-height: 1.9;",
+  "Módulo 03 032": "border-bottom: 1px solid rgba(201,160,106,0.2);",
+  "Cabeçalho 03 033": "padding: 1.25rem 0.25rem; gap: 1rem; cursor: pointer;",
+  "Título 03 linha 035": "display: flex; flex-direction: row; align-items: flex-start; gap: 1rem; padding: 0;",
+  "Número 03 036": "font-family: Inter; color: #C9A06A; font-size: 0.85rem; font-weight: 700; line-height: 1.6; cursor: pointer;",
+  "Título 03 textos 037": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Nome 03 038": "font-family: Inter; color: #F0EDE7; font-size: 1rem; font-weight: 700; line-height: 1.4; cursor: pointer;",
+  "Resumo 03 039": "font-family: Inter; color: #7D7974; font-size: 0.875rem; line-height: 1.5; cursor: pointer;",
+  "Aulas 03 contagem 040": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; font-weight: 700; line-height: 1.5; cursor: pointer;",
+  "Seta 03 041": "width: 1rem; height: 1rem; color: #7D7974;",
+  "Seta 03 ícone 042": "width: 0.85rem; height: 0.85rem; color: #7D7974;",
+  "Aulas 03 043": "padding: 0 0.25rem 1.25rem 2.4rem;",
+  "Lista de aulas 03 044": "font-family: Inter; color: #A8A49C; font-size: 0.9rem; line-height: 1.9;",
+  "Módulo 04 045": "border-bottom: 1px solid rgba(201,160,106,0.2);",
+  "Cabeçalho 04 046": "padding: 1.25rem 0.25rem; gap: 1rem; cursor: pointer;",
+  "Título 04 linha 048": "display: flex; flex-direction: row; align-items: flex-start; gap: 1rem; padding: 0;",
+  "Número 04 049": "font-family: Inter; color: #C9A06A; font-size: 0.85rem; font-weight: 700; line-height: 1.6; cursor: pointer;",
+  "Título 04 textos 050": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Nome 04 051": "font-family: Inter; color: #F0EDE7; font-size: 1rem; font-weight: 700; line-height: 1.4; cursor: pointer;",
+  "Resumo 04 052": "font-family: Inter; color: #7D7974; font-size: 0.875rem; line-height: 1.5; cursor: pointer;",
+  "Aulas 04 contagem 053": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; font-weight: 700; line-height: 1.5; cursor: pointer;",
+  "Seta 04 054": "width: 1rem; height: 1rem; color: #7D7974;",
+  "Seta 04 ícone 055": "width: 0.85rem; height: 0.85rem; color: #7D7974;",
+  "Aulas 04 056": "padding: 0 0.25rem 1.25rem 2.4rem;",
+  "Lista de aulas 04 057": "font-family: Inter; color: #A8A49C; font-size: 0.9rem; line-height: 1.9;",
+  "Módulo 05 058": "border-bottom: 1px solid rgba(201,160,106,0.2);",
+  "Cabeçalho 05 059": "padding: 1.25rem 0.25rem; gap: 1rem; cursor: pointer;",
+  "Título 05 linha 061": "display: flex; flex-direction: row; align-items: flex-start; gap: 1rem; padding: 0;",
+  "Número 05 062": "font-family: Inter; color: #C9A06A; font-size: 0.85rem; font-weight: 700; line-height: 1.6; cursor: pointer;",
+  "Título 05 textos 063": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Nome 05 064": "font-family: Inter; color: #F0EDE7; font-size: 1rem; font-weight: 700; line-height: 1.4; cursor: pointer;",
+  "Resumo 05 065": "font-family: Inter; color: #7D7974; font-size: 0.875rem; line-height: 1.5; cursor: pointer;",
+  "Aulas 05 contagem 066": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; font-weight: 700; line-height: 1.5; cursor: pointer;",
+  "Seta 05 067": "width: 1rem; height: 1rem; color: #7D7974;",
+  "Seta 05 ícone 068": "width: 0.85rem; height: 0.85rem; color: #7D7974;",
+  "Aulas 05 069": "padding: 0 0.25rem 1.25rem 2.4rem;",
+  "Lista de aulas 05 070": "font-family: Inter; color: #A8A49C; font-size: 0.9rem; line-height: 1.9;",
+  "Módulo 06 071": "border-bottom: 1px solid rgba(201,160,106,0.2);",
+  "Cabeçalho 06 072": "padding: 1.25rem 0.25rem; gap: 1rem; cursor: pointer;",
+  "Título 06 linha 074": "display: flex; flex-direction: row; align-items: flex-start; gap: 1rem; padding: 0;",
+  "Número 06 075": "font-family: Inter; color: #C9A06A; font-size: 0.85rem; font-weight: 700; line-height: 1.6; cursor: pointer;",
+  "Título 06 textos 076": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Nome 06 077": "font-family: Inter; color: #F0EDE7; font-size: 1rem; font-weight: 700; line-height: 1.4; cursor: pointer;",
+  "Resumo 06 078": "font-family: Inter; color: #7D7974; font-size: 0.875rem; line-height: 1.5; cursor: pointer;",
+  "Aulas 06 contagem 079": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; font-weight: 700; line-height: 1.5; cursor: pointer;",
+  "Seta 06 080": "width: 1rem; height: 1rem; color: #7D7974;",
+  "Seta 06 ícone 081": "width: 0.85rem; height: 0.85rem; color: #7D7974;",
+  "Aulas 06 082": "padding: 0 0.25rem 1.25rem 2.4rem;",
+  "Lista de aulas 06 083": "font-family: Inter; color: #A8A49C; font-size: 0.9rem; line-height: 1.9;",
+  "Módulo 07 084": "border-bottom: 1px solid rgba(201,160,106,0.2);",
+  "Cabeçalho 07 085": "padding: 1.25rem 0.25rem; gap: 1rem; cursor: pointer;",
+  "Título 07 linha 087": "display: flex; flex-direction: row; align-items: flex-start; gap: 1rem; padding: 0;",
+  "Número 07 088": "font-family: Inter; color: #C9A06A; font-size: 0.85rem; font-weight: 700; line-height: 1.6; cursor: pointer;",
+  "Título 07 textos 089": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Nome 07 090": "font-family: Inter; color: #F0EDE7; font-size: 1rem; font-weight: 700; line-height: 1.4; cursor: pointer;",
+  "Resumo 07 091": "font-family: Inter; color: #7D7974; font-size: 0.875rem; line-height: 1.5; cursor: pointer;",
+  "Seta 07 092": "width: 1rem; height: 1rem; color: #7D7974;",
+  "Seta 07 ícone 093": "width: 0.85rem; height: 0.85rem; color: #7D7974;",
+  "Aulas 07 094": "padding: 0 0.25rem 1.25rem 2.4rem;",
+  "Sem lista 07 095": "font-family: Inter; color: #A8A49C; font-size: 0.9rem; line-height: 1.7;",
+  "Formato 096": "display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; width: 100%; padding: 0; @media(--mobile) { grid-template-columns: 1fr; } max-width: 860px; margin-top: 1.5rem;",
+  "Formato 100% on demand 097": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left; padding: 1.4rem; gap: 0.4rem;",
+  "Ícone 100% on demand 098": "font-size: 1.4rem; line-height: 1.2;",
+  "Formato 100% on demand título 099": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem; font-weight: 700; line-height: 1.4;",
+  "Texto 100": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.9rem; line-height: 1.6;",
+  "Formato E-book ao final de cada módulo 101": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left; padding: 1.4rem; gap: 0.4rem;",
+  "Ícone E-book ao final de cada módulo 102": "font-size: 1.4rem; line-height: 1.2;",
+  "Formato E-book ao final de cada módulo título 103": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem; font-weight: 700; line-height: 1.4;",
+  "Texto 104": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.9rem; line-height: 1.6;",
+  "Formato 1 ano de acesso 105": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left; padding: 1.4rem; gap: 0.4rem;",
+  "Ícone 1 ano de acesso 106": "font-size: 1.4rem; line-height: 1.2;",
+  "Formato 1 ano de acesso título 107": "font-family: Inter; color: #F0EDE7; font-size: 0.95rem; font-weight: 700; line-height: 1.4;",
+  "Texto 108": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.9rem; line-height: 1.6;",
+  "Bônus 109": "display: block; padding: 6rem 1.5rem; background-color: #141414; @media(--mobile) { padding: 4rem 1.25rem; }",
+  "Bônus miolo 110": "display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 1040px; margin: 0 auto; padding: 0; text-align: center;",
+  "Rótulo 111": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Título 112": "font-family: Inter; color: #F0EDE7; font-size: 2.5rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; @media(--mobile) { font-size: 1.75rem; }",
+  "Cartões de bônus 113": "display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; width: 100%; padding: 0; @media(--mobile) { grid-template-columns: 1fr; } max-width: 860px; margin-top: 1rem;",
+  "Videochamada individual com Richard (30 min) 114": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left;",
+  "Rótulo 115": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Subtítulo 116": "font-family: Inter; color: #F0EDE7; font-size: 1.25rem; line-height: 1.3; font-weight: 700;",
+  "Texto 117": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.95rem;",
+  "Nota do bônus 118": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } color: #C9A06A; font-size: 0.85rem; font-weight: 600;",
+  "Ebooks + planilhas de todos os módulos 119": "display: flex; flex-direction: column; gap: 0.75rem; padding: 1.75rem; background-color: #1A1A1A; border: 1px solid rgba(201,160,106,0.18); border-radius: 14px; text-align: left;",
+  "Rótulo 120": "font-family: Inter; color: #C9A06A; font-size: 0.75rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;",
+  "Subtítulo 121": "font-family: Inter; color: #F0EDE7; font-size: 1.25rem; line-height: 1.3; font-weight: 700;",
+  "Texto 122": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } font-size: 0.95rem;",
+  "Nota do bônus 123": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } color: #C9A06A; font-size: 0.85rem; font-weight: 600;",
+  "Texto 124": "font-family: Inter; color: #A8A49C; font-size: 1.0625rem; line-height: 1.7; font-weight: 400; @media(--mobile) { font-size: 1rem; } max-width: 860px; width: 100%; padding: 1.1rem 1.4rem; background-color: rgba(201,160,106,0.10); border-radius: 12px; font-size: 0.95rem;"
+ }
+}
