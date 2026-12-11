@@ -1,0 +1,4121 @@
+[
+ {
+  "id": "d7d523f",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#0F0F0F",
+   "padding": {
+    "unit": "px",
+    "top": "120",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center",
+   "background_image": {
+    "url": "https://doloteaobra.com.br/wp-content/uploads/2026/07/section_dobra_1_retomada.webp",
+    "id": 2134,
+    "size": "",
+    "alt": "",
+    "source": "library"
+   },
+   "background_position": "center center",
+   "background_repeat": "no-repeat",
+   "background_size": "cover"
+  },
+  "elements": [
+   {
+    "id": "d718c69",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 760
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center",
+     "flex_gap": {
+      "column": "0",
+      "row": "0",
+      "isLinked": true,
+      "unit": "px",
+      "size": 0
+     }
+    },
+    "elements": [
+     {
+      "id": "05b65d8",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>●  VOCÊ ASSISTIU À AULA</p>",
+       "align": "center",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 12
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 2.5
+       },
+       "typography_text_transform": "uppercase"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "b62a445",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p style=\"margin: 24px 0 0;\">Construa sua casa <span style=\"color: #c9a06a;\">gastando até 50% menos</span> que um imóvel pronto! Sem estourar orçamento, sem obra parada e sem ser enganado.</p>",
+       "align": "center",
+       "text_color": "#F0EDE7",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 46
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.12
+       },
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": -1
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 25,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "530858d",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>O DOBRA é o processo completo, do terreno à chave na mão: o que fazer, quanto custa e quando agir em cada etapa. Um único erro na obra custa dezenas de milhares de reais — este método existe pra você não cometer nenhum.</p>",
+       "align": "center",
+       "text_color": "#A8A49C",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 19
+       },
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.7
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 16,
+        "sizes": []
+       },
+       "_margin_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "25",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "3c107d3",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_justify_content": "center",
+       "padding": {
+        "unit": "px",
+        "top": "36",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "flex_align_items": "center"
+      },
+      "elements": [
+       {
+        "id": "8048807",
+        "elType": "widget",
+        "settings": {
+         "text": "Quero construir com economia e segurança",
+         "link": {
+          "url": "#oferta"
+         },
+         "size": "lg",
+         "background_color": "#C9A06A",
+         "button_text_color": "#0F0F0F",
+         "button_background_hover_color": "#E0BF92",
+         "hover_animation": "grow",
+         "border_radius": {
+          "unit": "px",
+          "top": "10",
+          "right": "10",
+          "bottom": "10",
+          "left": "10",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Inter",
+         "typography_font_weight": "800",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16
+         },
+         "button_padding": {
+          "unit": "px",
+          "top": "19",
+          "right": "40",
+          "bottom": "19",
+          "left": "40",
+          "isLinked": false
+         },
+         "background_background": "gradient",
+         "background_color_b": "#DDC3A1"
+        },
+        "elements": [],
+        "widgetType": "button"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "718add8",
+      "elType": "widget",
+      "settings": {
+       "editor": "Acesso imediato &bull; Garantia de 7 dias &bull; Compra 100% segura via Hotmart",
+       "align": "center",
+       "text_color": "#8a8680",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 13.5
+       },
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.6
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "10",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "9e5d169",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#0F0F0F",
+   "padding": {
+    "unit": "px",
+    "top": "96",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center"
+  },
+  "elements": [
+   {
+    "id": "7cdbd7e",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center"
+    },
+    "elements": [
+     {
+      "id": "8bfee2a",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>O ERRO MAIS COMUM — E O MAIS CARO</p>",
+       "align": "left",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 11
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 3
+       },
+       "typography_text_transform": "uppercase",
+       "_flex_align_self": "flex-start"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "123b6b5",
+      "elType": "widget",
+      "settings": {
+       "title": "Quem começa sem processo, inicia sem saber se termina.",
+       "title_color": "#F0EDE7",
+       "align": "left",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 38
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 25,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "156caa7",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Você viu na aula o que acontece quando alguém compra o terreno errado, começa sem planejamento ou decide no escuro. Não é exagero: é o caminho mais comum — e o mais caro.</p>",
+       "align": "left",
+       "text_color": "#A8A49C",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 18
+       },
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.7
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 16,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "07bf194",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "background_background": "classic",
+       "background_color": "#141414",
+       "padding": {
+        "unit": "px",
+        "top": "36",
+        "right": "40",
+        "bottom": "36",
+        "left": "40",
+        "isLinked": false
+       },
+       "border_radius": {
+        "unit": "px",
+        "top": "12",
+        "right": "12",
+        "bottom": "12",
+        "left": "12",
+        "isLinked": true
+       },
+       "flex_direction": "column",
+       "border_border": "solid",
+       "border_width": {
+        "unit": "px",
+        "top": "1",
+        "right": "1",
+        "bottom": "1",
+        "left": "1",
+        "isLinked": true
+       },
+       "border_color": "#C9A06A",
+       "flex_align_items": "center",
+       "padding_mobile": {
+        "unit": "px",
+        "top": "25",
+        "right": "25",
+        "bottom": "25",
+        "left": "25",
+        "isLinked": true
+       }
+      },
+      "elements": [
+       {
+        "id": "c7816ec",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Coloque na ponta do lápis</p>",
+         "align": "left",
+         "text_color": "#F0EDE7",
+         "typography_typography": "custom",
+         "typography_font_family": "Inter",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 26
+         },
+         "typography_font_weight": "700",
+         "typography_line_height": {
+          "unit": "em",
+          "size": 1.3
+         },
+         "_margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "-8",
+          "left": "0",
+          "isLinked": false
+         },
+         "_element_custom_width": {
+          "unit": "%",
+          "size": 95,
+          "sizes": []
+         },
+         "_flex_align_self": "flex-start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "a9ad7b1",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Um terreno com problema de documentação, um projeto mal acompanhado ou uma obra sem planejamento financeiro consome facilmente R$ 30.000 a R$ 80.000 — mais do que muitas famílias conseguem economizar em anos. O processo completo do DOBRA custa menos do que 1 m² de obra.</p>",
+         "align": "left",
+         "text_color": "#A8A49C",
+         "typography_typography": "custom",
+         "typography_font_family": "Inter",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16
+         },
+         "typography_line_height": {
+          "unit": "em",
+          "size": 1.7
+         },
+         "extra": []
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       },
+       {
+        "id": "b606734",
+        "elType": "widget",
+        "settings": {
+         "editor": "<p>Saber que o erro existe já é um avanço. Mas saber não é o mesmo que ter o processo nas mãos.</p>",
+         "align": "left",
+         "text_color": "#A8A49C",
+         "typography_typography": "custom",
+         "typography_font_family": "Inter",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16
+         },
+         "typography_line_height": {
+          "unit": "em",
+          "size": 1.7
+         },
+         "_flex_align_self": "flex-start"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "6688b7d",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#141414",
+   "padding": {
+    "unit": "px",
+    "top": "96",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center"
+  },
+  "elements": [
+   {
+    "id": "38c667c",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center"
+    },
+    "elements": [
+     {
+      "id": "011d3bd",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>O QUE É O DOBRA?</p>",
+       "align": "left",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 11
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 3
+       },
+       "typography_text_transform": "uppercase"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "86fd6f1",
+      "elType": "widget",
+      "settings": {
+       "title": "Não é mais um curso. É o Método DOBRA: o processo completo em 3 pilares.",
+       "title_color": "#F0EDE7",
+       "align": "center",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 36
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 25,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "30ae76a",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Dentro do DOBRA você não recebe informação solta. Você recebe o caminho organizado para sair da dúvida e entrar na decisão com segurança. São 7 módulos, 1.000 minutos, 88 aulas e muitos bônus!</p>",
+       "align": "center",
+       "text_color": "#A8A49C",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 18
+       },
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.7
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "13c2198",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "flex_gap": {
+        "column": "16",
+        "row": "16",
+        "isLinked": true,
+        "unit": "px"
+       },
+       "padding": {
+        "unit": "px",
+        "top": "40",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       }
+      },
+      "elements": [
+       {
+        "id": "f5e7ad2",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "30",
+          "right": "26",
+          "bottom": "30",
+          "left": "26",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "2",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)",
+         "width": {
+          "size": 33.33,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start",
+         "flex_gap": {
+          "column": "10",
+          "row": "10",
+          "isLinked": true,
+          "unit": "px",
+          "size": 10
+         }
+        },
+        "elements": [
+         {
+          "id": "d56c556",
+          "elType": "widget",
+          "settings": {
+           "editor": "PILAR 01",
+           "align": "left",
+           "text_color": "#C9A06A",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10
+           },
+           "typography_font_weight": "700",
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 2
+           },
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e55b405",
+          "elType": "widget",
+          "settings": {
+           "title": "Como fazer",
+           "header_size": "h3",
+           "title_color": "#F0EDE7",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 22
+           },
+           "typography_font_weight": "800",
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.15
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "fa620fc",
+          "elType": "widget",
+          "settings": {
+           "editor": "O processo certo para a sua realidade, sem pular etapas e sem atalhos que custam caro depois.",
+           "align": "left",
+           "text_color": "#8a8680",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 14.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.7
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "06b9ad0",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "30",
+          "right": "26",
+          "bottom": "30",
+          "left": "26",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "2",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)",
+         "width": {
+          "size": 33.33,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start",
+         "flex_gap": {
+          "column": "10",
+          "row": "10",
+          "isLinked": true,
+          "unit": "px",
+          "size": 10
+         }
+        },
+        "elements": [
+         {
+          "id": "e943dba",
+          "elType": "widget",
+          "settings": {
+           "editor": "PILAR 02",
+           "align": "left",
+           "text_color": "#C9A06A",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10
+           },
+           "typography_font_weight": "700",
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 2
+           },
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "befeddc",
+          "elType": "widget",
+          "settings": {
+           "title": "Quanto custa",
+           "header_size": "h3",
+           "title_color": "#F0EDE7",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 22
+           },
+           "typography_font_weight": "800",
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.15
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "e7ff056",
+          "elType": "widget",
+          "settings": {
+           "editor": "Sem achismo e sem surpresa. Os números reais, do jeito que quase ninguém mostra antes de começar.",
+           "align": "left",
+           "text_color": "#8a8680",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 14.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.7
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "502aba1",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "30",
+          "right": "26",
+          "bottom": "30",
+          "left": "26",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "2",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)",
+         "width": {
+          "size": 33.33,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start",
+         "flex_gap": {
+          "column": "10",
+          "row": "10",
+          "isLinked": true,
+          "unit": "px",
+          "size": 10
+         }
+        },
+        "elements": [
+         {
+          "id": "071185e",
+          "elType": "widget",
+          "settings": {
+           "editor": "PILAR 03",
+           "align": "left",
+           "text_color": "#C9A06A",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10
+           },
+           "typography_font_weight": "700",
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 2
+           },
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "4398e82",
+          "elType": "widget",
+          "settings": {
+           "title": "Quando fazer",
+           "header_size": "h3",
+           "title_color": "#F0EDE7",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 22
+           },
+           "typography_font_weight": "800",
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.15
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "dafdf50",
+          "elType": "widget",
+          "settings": {
+           "editor": "Sem pressa errada e sem atraso desnecessário. O momento certo para cada decisão.",
+           "align": "left",
+           "text_color": "#8a8680",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 14.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.7
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "2f4a0dc",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_justify_content": "flex-start",
+       "padding": {
+        "unit": "px",
+        "top": "36",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "flex_align_items": "center"
+      },
+      "elements": [
+       {
+        "id": "edcd1d7",
+        "elType": "widget",
+        "settings": {
+         "text": "Quero construir com economia e segurança",
+         "link": {
+          "url": "#oferta"
+         },
+         "size": "lg",
+         "background_color": "#C9A06A",
+         "button_text_color": "#0F0F0F",
+         "button_background_hover_color": "#E0BF92",
+         "hover_animation": "grow",
+         "border_radius": {
+          "unit": "px",
+          "top": "10",
+          "right": "10",
+          "bottom": "10",
+          "left": "10",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Inter",
+         "typography_font_weight": "800",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16
+         },
+         "button_padding": {
+          "unit": "px",
+          "top": "19",
+          "right": "40",
+          "bottom": "19",
+          "left": "40",
+          "isLinked": false
+         },
+         "background_background": "gradient",
+         "background_color_b": "#DDC3A1"
+        },
+        "elements": [],
+        "widgetType": "button"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "fffcf4d",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#0F0F0F",
+   "padding": {
+    "unit": "px",
+    "top": "96",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center"
+  },
+  "elements": [
+   {
+    "id": "4fabff3",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center"
+    },
+    "elements": [
+     {
+      "id": "7aec101",
+      "elType": "widget",
+      "settings": {
+       "editor": "O QUE VOCÊ RECEBE",
+       "align": "left",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 11
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 3
+       },
+       "typography_text_transform": "uppercase"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "b055b16",
+      "elType": "widget",
+      "settings": {
+       "title": "7 módulos. O processo completo.",
+       "title_color": "#F0EDE7",
+       "align": "left",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 36
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       },
+       "align_mobile": "center",
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 25,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "e34b146",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Ao entrar no DOBRA, você acessa:</p>",
+       "align": "left",
+       "text_color": "#A8A49C",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 18
+       },
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.7
+       },
+       "align_mobile": "center"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "9879a6f",
+      "elType": "widget",
+      "settings": {
+       "html": "<div class=\"dobra-mods\">\r\n<style>\r\n.dobra-mods{\r\n  --gold:#C9A06A;\r\n  --gold-dim:rgba(201,160,106,.1);\r\n  --border:rgba(201,160,106,.2);\r\n  --border-sub:rgba(255,255,255,.06);\r\n  --txt:#F0EDE7;\r\n  --txt-mid:#A8A49C;\r\n  --txt-muted:#64615E;\r\n  font-family:'Inter',system-ui,sans-serif;\r\n  background:#0F0F0F;\r\n  padding:8px 0;\r\n}\r\n.dobra-mods *{box-sizing:border-box}\r\n.dobra-mods .mod-acc{border-top:1px solid var(--border)}\r\n.dobra-mods .mod-item{border-bottom:1px solid var(--border-sub)}\r\n.dobra-mods .mod-item summary{\r\n  cursor:pointer;list-style:none;\r\n  display:flex;align-items:center;gap:16px;\r\n  padding:20px 14px;transition:background .2s;\r\n}\r\n.dobra-mods .mod-item summary::-webkit-details-marker{display:none}\r\n.dobra-mods .mod-item summary::marker{content:''}\r\n.dobra-mods .mod-item summary:hover{background:var(--gold-dim)}\r\n.dobra-mods .mod-item-plain{display:flex;align-items:center;gap:16px;padding:20px 14px}\r\n.dobra-mods .mn{\r\n  color:var(--gold);font-size:12px;font-weight:800;\r\n  width:26px;flex-shrink:0;letter-spacing:.06em;font-variant-numeric:tabular-nums;\r\n}\r\n.dobra-mods .mt{flex:1;min-width:0}\r\n.dobra-mods .mt strong{font-size:15px;font-weight:600;color:var(--txt);display:block}\r\n.dobra-mods .mt span{display:block;font-size:13px;color:var(--txt-muted);margin-top:3px;font-weight:400}\r\n.dobra-mods .mt .aula-count{display:inline-block;font-size:11px;color:var(--gold);font-weight:600;margin-top:6px;letter-spacing:.02em}\r\n.dobra-mods .chevron{\r\n  flex-shrink:0;width:16px;height:16px;color:var(--txt-muted);\r\n  transition:transform .25s ease;\r\n}\r\n.dobra-mods .mod-item[open] .chevron{transform:rotate(90deg);color:var(--gold)}\r\n.dobra-mods .aula-list{padding:2px 14px 26px 42px;display:flex;flex-direction:column;gap:11px;margin:0}\r\n.dobra-mods .aula-item{\r\n  font-size:14px;color:var(--txt-mid);line-height:1.5;\r\n  display:flex;gap:11px;align-items:flex-start;\r\n}\r\n.dobra-mods .aula-item::before{\r\n  content:'';width:5px;height:5px;border-radius:50%;\r\n  background:var(--gold);margin-top:8px;flex-shrink:0;\r\n}\r\n</style>\r\n\r\n<div class=\"mod-acc\">\r\n\r\n  <div class=\"mod-item-plain\">\r\n    <div class=\"mn\">01</div>\r\n    <div class=\"mt\">\r\n      <strong>Primeiro você, depois o imóvel</strong>\r\n      <span>Viabilidade e clareza — antes de qualquer decisão</span>\r\n    </div>\r\n  </div>\r\n\r\n  <details class=\"mod-item\" open>\r\n    <summary>\r\n      <div class=\"mn\">02</div>\r\n      <div class=\"mt\">\r\n        <strong>Planejamento financeiro</strong>\r\n        <span>Saber quanto custa de verdade — sem surpresas no meio do caminho</span>\r\n        <span class=\"aula-count\">12 aulas</span>\r\n      </div>\r\n      <svg class=\"chevron\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"/></svg>\r\n    </summary>\r\n    <div class=\"aula-list\">\r\n      <div class=\"aula-item\">Por que começar por aqui?</div>\r\n      <div class=\"aula-item\">Aprenda a analisar sua renda</div>\r\n      <div class=\"aula-item\">Diagnóstico financeiro</div>\r\n      <div class=\"aula-item\">Como funciona o financiamento?</div>\r\n      <div class=\"aula-item\">SBPE e MCMV: Entenda a diferença!</div>\r\n      <div class=\"aula-item\">Quanto cada renda financia</div>\r\n      <div class=\"aula-item\">Como funciona o valor da ENTRADA?</div>\r\n      <div class=\"aula-item\">Proporção segura: TERRENO x OBRA</div>\r\n      <div class=\"aula-item\">Introdução as proporções na planilha</div>\r\n      <div class=\"aula-item\">Planilha na prática: análise real de cada cenário</div>\r\n      <div class=\"aula-item\">Sondagem preliminar: TERRENO</div>\r\n      <div class=\"aula-item\">Sondagem preliminar de mercado: CONSTRUÇÃO</div>\r\n    </div>\r\n  </details>\r\n\r\n  <details class=\"mod-item\">\r\n    <summary>\r\n      <div class=\"mn\">03</div>\r\n      <div class=\"mt\">\r\n        <strong>Terreno</strong>\r\n        <span>Como escolher, analisar e evitar armadilhas que parecem oportunidades</span>\r\n        <span class=\"aula-count\">19 aulas</span>\r\n      </div>\r\n      <svg class=\"chevron\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"/></svg>\r\n    </summary>\r\n    <div class=\"aula-list\">\r\n      <div class=\"aula-item\">Por onde começar a procurar o terreno?</div>\r\n      <div class=\"aula-item\">Localização e infraestrutura</div>\r\n      <div class=\"aula-item\">Compre terreno pensando no projeto e na obra</div>\r\n      <div class=\"aula-item\">Diferença entre lote Rural, Comercial e Urbano</div>\r\n      <div class=\"aula-item\">Lotes Prontos X na Planta</div>\r\n      <div class=\"aula-item\">Atenção a taxa de condomínio</div>\r\n      <div class=\"aula-item\">Topografia - qual a importância?</div>\r\n      <div class=\"aula-item\">Dimensões e recuos</div>\r\n      <div class=\"aula-item\">Lote de Esquina e Meio de Quadra</div>\r\n      <div class=\"aula-item\">Lotes Novos vs. Proprietário</div>\r\n      <div class=\"aula-item\">Posição Solar - Como escolher?</div>\r\n      <div class=\"aula-item\">Posição Solar - Impactos na sua rotina</div>\r\n      <div class=\"aula-item\">Estudo de Solo</div>\r\n      <div class=\"aula-item\">Lote na prática: Declive</div>\r\n      <div class=\"aula-item\">Lote na prática: Pouco desnível e plano</div>\r\n      <div class=\"aula-item\">Riscos de lotes muito baratos</div>\r\n      <div class=\"aula-item\">Financiamento bancário, direto ou à vista</div>\r\n      <div class=\"aula-item\">Contrato de compra e venda: ATENÇÃO!</div>\r\n      <div class=\"aula-item\">Impostos e Taxas na compra do terreno</div>\r\n    </div>\r\n  </details>\r\n\r\n  <details class=\"mod-item\">\r\n    <summary>\r\n      <div class=\"mn\">04</div>\r\n      <div class=\"mt\">\r\n        <strong>Projeto</strong>\r\n        <span>O que exigir e como acompanhar cada etapa com segurança</span>\r\n        <span class=\"aula-count\">18 aulas</span>\r\n      </div>\r\n      <svg class=\"chevron\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"/></svg>\r\n    </summary>\r\n    <div class=\"aula-list\">\r\n      <div class=\"aula-item\">As consequências do PROJETO no processo de terreno e construção</div>\r\n      <div class=\"aula-item\">Impactos do projeto na sua rotina</div>\r\n      <div class=\"aula-item\">Principais erros no projeto e como evitar</div>\r\n      <div class=\"aula-item\">Que tipo de casa você deseja?</div>\r\n      <div class=\"aula-item\">Referência de mentragens</div>\r\n      <div class=\"aula-item\">Área útil e área total: Quase ninguém sabe!</div>\r\n      <div class=\"aula-item\">Casa térrea ou sobrado: como escolher?</div>\r\n      <div class=\"aula-item\">Como otimizar os espaços de m² no projeto</div>\r\n      <div class=\"aula-item\">Tenha clareza antes de buscar o arquiteto</div>\r\n      <div class=\"aula-item\">Como escolher o arquiteto</div>\r\n      <div class=\"aula-item\">O que deve incluir um projeto completo?</div>\r\n      <div class=\"aula-item\">Detalhes no projeto que encarecem a obra</div>\r\n      <div class=\"aula-item\">O que analisar antes de fechar com arquiteto?</div>\r\n      <div class=\"aula-item\">Cuidados no CONTRATO de arquitetura</div>\r\n      <div class=\"aula-item\">Primeira reunião com Arquiteto (Briefing)</div>\r\n      <div class=\"aula-item\">Projeto de interiores vale a pena?</div>\r\n      <div class=\"aula-item\">Inspirações de estilos arquitetônicos</div>\r\n      <div class=\"aula-item\">Projeto para: Moradia X venda</div>\r\n    </div>\r\n  </details>\r\n\r\n  <details class=\"mod-item\">\r\n    <summary>\r\n      <div class=\"mn\">05</div>\r\n      <div class=\"mt\">\r\n        <strong>Financiamento e burocracias</strong>\r\n        <span>Sem surpresas, sem trâmites que paralisam a obra</span>\r\n        <span class=\"aula-count\">12 aulas</span>\r\n      </div>\r\n      <svg class=\"chevron\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"/></svg>\r\n    </summary>\r\n    <div class=\"aula-list\">\r\n      <div class=\"aula-item\">Por que a Caixa Econômica Federal?</div>\r\n      <div class=\"aula-item\">Taxa de juros e correção</div>\r\n      <div class=\"aula-item\">Efeito da taxa de juros no orçamento NA PRÁTICA</div>\r\n      <div class=\"aula-item\">SAC e PRICE: formas de quitar o seu financiamento</div>\r\n      <div class=\"aula-item\">Utilização do FGTS</div>\r\n      <div class=\"aula-item\">Diferença de simulação e aprovação de crédito</div>\r\n      <div class=\"aula-item\">Correspondente: como escolher?</div>\r\n      <div class=\"aula-item\">Regras para aprovação de crédito</div>\r\n      <div class=\"aula-item\">Cenários de aprovação do crédito</div>\r\n      <div class=\"aula-item\">Custos que não entram no financiamento</div>\r\n      <div class=\"aula-item\">Simulação de crédito na prática</div>\r\n      <div class=\"aula-item\">Amortização - formas de reduzir o financiamento</div>\r\n    </div>\r\n  </details>\r\n\r\n  <details class=\"mod-item\">\r\n    <summary>\r\n      <div class=\"mn\">06</div>\r\n      <div class=\"mt\">\r\n        <strong>Construção</strong>\r\n        <span>Como acompanhar e proteger seu investimento do início ao fim</span>\r\n        <span class=\"aula-count\">16 aulas</span>\r\n      </div>\r\n      <svg class=\"chevron\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 5l7 7-7 7\"/></svg>\r\n    </summary>\r\n    <div class=\"aula-list\">\r\n      <div class=\"aula-item\">A obra é a parte prática do projeto</div>\r\n      <div class=\"aula-item\">Métodos construtivos mais utilizados</div>\r\n      <div class=\"aula-item\">Construir: Por conta x Construtora</div>\r\n      <div class=\"aula-item\">Modelo de contrato: Empreitada global x Administração</div>\r\n      <div class=\"aula-item\">Itens não incluso nas cotações</div>\r\n      <div class=\"aula-item\">Como escolher a construtora</div>\r\n      <div class=\"aula-item\">Visita na obra já pronta na prática: cuidados</div>\r\n      <div class=\"aula-item\">Visita na obra em andamento na prática</div>\r\n      <div class=\"aula-item\">Presença do Arquiteto na obra</div>\r\n      <div class=\"aula-item\">O que pode influenciar nos custos da obra</div>\r\n      <div class=\"aula-item\">Trocas para um ótimo custo benefício</div>\r\n      <div class=\"aula-item\">Itens que você não deve economizar na obra</div>\r\n      <div class=\"aula-item\">Escolha dos acabamentos</div>\r\n      <div class=\"aula-item\">Formas de pagamento e impacto na execução</div>\r\n      <div class=\"aula-item\">Start da obra</div>\r\n      <div class=\"aula-item\">INSS e Regularização da obra</div>\r\n    </div>\r\n  </details>\r\n\r\n  <div class=\"mod-item-plain\">\r\n    <div class=\"mn\">07</div>\r\n    <div class=\"mt\">\r\n      <strong>Bônus</strong>\r\n      <span>Materiais e recursos exclusivos para o seu processo</span>\r\n    </div>\r\n  </div>\r\n\r\n</div>\r\n</div>",
+       "_element_width": "inherit"
+      },
+      "elements": [],
+      "widgetType": "html"
+     },
+     {
+      "id": "414b018",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "margin": {
+        "unit": "px",
+        "top": "36",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "border_border": "solid",
+       "border_width": {
+        "unit": "px",
+        "top": "1",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "border_color": "rgba(201,160,106,0.25)",
+       "flex_align_items": "center",
+       "hide_desktop": "hidden-desktop",
+       "hide_tablet": "hidden-tablet",
+       "hide_mobile": "hidden-mobile"
+      },
+      "elements": [
+       {
+        "id": "c6947c7",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "8",
+          "bottom": "18",
+          "left": "8",
+          "isLinked": false
+         },
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)"
+        },
+        "elements": [
+         {
+          "id": "4303fcf",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "width": {
+            "unit": "px",
+            "size": 50
+           },
+           "flex_align_items": "center",
+           "flex_align_items_mobile": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "daf996a",
+            "elType": "widget",
+            "settings": {
+             "editor": "01",
+             "align": "left",
+             "text_color": "#C9A06A",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13
+             },
+             "typography_font_weight": "800",
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 1
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "305496f",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "flex_gap": {
+            "column": "4",
+            "row": "4",
+            "isLinked": true,
+            "unit": "px"
+           },
+           "width": {
+            "size": 100,
+            "unit": "%"
+           },
+           "flex_align_items": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "f313fc8",
+            "elType": "widget",
+            "settings": {
+             "title": "Primeiro você, depois o imóvel",
+             "header_size": "h3",
+             "title_color": "#F0EDE7",
+             "align": "left",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 17
+             },
+             "typography_font_weight": "700",
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.15
+             }
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "cf3933c",
+            "elType": "widget",
+            "settings": {
+             "editor": "Viabilidade e clareza total antes de qualquer decisão — você sai sabendo exatamente o que quer e o que cabe na sua realidade.",
+             "align": "left",
+             "text_color": "#8a8680",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13.5
+             },
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.55
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "84e420d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "8",
+          "bottom": "18",
+          "left": "8",
+          "isLinked": false
+         },
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)"
+        },
+        "elements": [
+         {
+          "id": "106f210",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "width": {
+            "unit": "px",
+            "size": 50
+           },
+           "flex_align_items": "center",
+           "flex_align_items_mobile": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "4e36088",
+            "elType": "widget",
+            "settings": {
+             "editor": "02",
+             "align": "left",
+             "text_color": "#C9A06A",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13
+             },
+             "typography_font_weight": "800",
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 1
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "ae93372",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "flex_gap": {
+            "column": "4",
+            "row": "4",
+            "isLinked": true,
+            "unit": "px"
+           },
+           "width": {
+            "size": 100,
+            "unit": "%"
+           },
+           "flex_align_items": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "cc8e9ae",
+            "elType": "widget",
+            "settings": {
+             "title": "Planejamento financeiro",
+             "header_size": "h3",
+             "title_color": "#F0EDE7",
+             "align": "left",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 17
+             },
+             "typography_font_weight": "700",
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.15
+             }
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "2621de4",
+            "elType": "widget",
+            "settings": {
+             "editor": "Quanto custa de verdade, sem surpresas no meio do caminho. Você monta o seu orçamento real antes de gastar 1 real.",
+             "align": "left",
+             "text_color": "#8a8680",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13.5
+             },
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.55
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "0a87614",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "8",
+          "bottom": "18",
+          "left": "8",
+          "isLinked": false
+         },
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)"
+        },
+        "elements": [
+         {
+          "id": "4243e10",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "width": {
+            "unit": "px",
+            "size": 50
+           },
+           "flex_align_items": "center",
+           "flex_align_items_mobile": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "3bd8560",
+            "elType": "widget",
+            "settings": {
+             "editor": "03",
+             "align": "left",
+             "text_color": "#C9A06A",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13
+             },
+             "typography_font_weight": "800",
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 1
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "4595937",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "flex_gap": {
+            "column": "4",
+            "row": "4",
+            "isLinked": true,
+            "unit": "px"
+           },
+           "width": {
+            "size": 100,
+            "unit": "%"
+           },
+           "flex_align_items": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "10a7da7",
+            "elType": "widget",
+            "settings": {
+             "title": "Terreno",
+             "header_size": "h3",
+             "title_color": "#F0EDE7",
+             "align": "left",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 17
+             },
+             "typography_font_weight": "700",
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.15
+             }
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "d8891e2",
+            "elType": "widget",
+            "settings": {
+             "editor": "Como escolher, analisar e evitar as armadilhas que parecem oportunidades — documentação, solo, localização e valorização.",
+             "align": "left",
+             "text_color": "#8a8680",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13.5
+             },
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.55
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "9b4e616",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "8",
+          "bottom": "18",
+          "left": "8",
+          "isLinked": false
+         },
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)"
+        },
+        "elements": [
+         {
+          "id": "c403bdf",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "width": {
+            "unit": "px",
+            "size": 50
+           },
+           "flex_align_items": "center",
+           "flex_align_items_mobile": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "da11a19",
+            "elType": "widget",
+            "settings": {
+             "editor": "04",
+             "align": "left",
+             "text_color": "#C9A06A",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13
+             },
+             "typography_font_weight": "800",
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 1
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "20c4870",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "flex_gap": {
+            "column": "4",
+            "row": "4",
+            "isLinked": true,
+            "unit": "px"
+           },
+           "width": {
+            "size": 100,
+            "unit": "%"
+           },
+           "flex_align_items": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "dc2d28c",
+            "elType": "widget",
+            "settings": {
+             "title": "Projeto",
+             "header_size": "h3",
+             "title_color": "#F0EDE7",
+             "align": "left",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 17
+             },
+             "typography_font_weight": "700",
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.15
+             }
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "582d5f8",
+            "elType": "widget",
+            "settings": {
+             "editor": "O que exigir dos profissionais e como acompanhar cada etapa com segurança, sem depender de fé.",
+             "align": "left",
+             "text_color": "#8a8680",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13.5
+             },
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.55
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "0b74648",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "8",
+          "bottom": "18",
+          "left": "8",
+          "isLinked": false
+         },
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)"
+        },
+        "elements": [
+         {
+          "id": "c225754",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "width": {
+            "unit": "px",
+            "size": 50
+           },
+           "flex_align_items": "center",
+           "flex_align_items_mobile": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "74aacb5",
+            "elType": "widget",
+            "settings": {
+             "editor": "05",
+             "align": "left",
+             "text_color": "#C9A06A",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13
+             },
+             "typography_font_weight": "800",
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 1
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "de925d5",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "flex_gap": {
+            "column": "4",
+            "row": "4",
+            "isLinked": true,
+            "unit": "px"
+           },
+           "width": {
+            "size": 100,
+            "unit": "%"
+           },
+           "flex_align_items": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "78ac2bf",
+            "elType": "widget",
+            "settings": {
+             "title": "Financiamento e burocracias",
+             "header_size": "h3",
+             "title_color": "#F0EDE7",
+             "align": "left",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 17
+             },
+             "typography_font_weight": "700",
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.15
+             }
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "1496eb1",
+            "elType": "widget",
+            "settings": {
+             "editor": "O passo a passo dos trâmites, sem surpresas e sem travar a obra por falta de um documento.",
+             "align": "left",
+             "text_color": "#8a8680",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13.5
+             },
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.55
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "e6e142d",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "8",
+          "bottom": "18",
+          "left": "8",
+          "isLinked": false
+         },
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)"
+        },
+        "elements": [
+         {
+          "id": "e1871ff",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "width": {
+            "unit": "px",
+            "size": 50
+           },
+           "flex_align_items": "center",
+           "flex_align_items_mobile": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "37e1d73",
+            "elType": "widget",
+            "settings": {
+             "editor": "06",
+             "align": "left",
+             "text_color": "#C9A06A",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13
+             },
+             "typography_font_weight": "800",
+             "typography_letter_spacing": {
+              "unit": "px",
+              "size": 1
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         },
+         {
+          "id": "22962b6",
+          "elType": "container",
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "flex_gap": {
+            "column": "4",
+            "row": "4",
+            "isLinked": true,
+            "unit": "px"
+           },
+           "width": {
+            "size": 100,
+            "unit": "%"
+           },
+           "flex_align_items": "flex-start"
+          },
+          "elements": [
+           {
+            "id": "601f8d2",
+            "elType": "widget",
+            "settings": {
+             "title": "Construção",
+             "header_size": "h3",
+             "title_color": "#F0EDE7",
+             "align": "left",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 17
+             },
+             "typography_font_weight": "700",
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.15
+             }
+            },
+            "elements": [],
+            "widgetType": "heading"
+           },
+           {
+            "id": "14603ce",
+            "elType": "widget",
+            "settings": {
+             "editor": "Como acompanhar e proteger seu investimento do início ao fim — mesmo sem entender de obra.",
+             "align": "left",
+             "text_color": "#8a8680",
+             "typography_typography": "custom",
+             "typography_font_family": "Inter",
+             "typography_font_size": {
+              "unit": "px",
+              "size": 13.5
+             },
+             "typography_line_height": {
+              "unit": "em",
+              "size": 1.55
+             }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+           }
+          ],
+          "isInner": true
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "0d7d166",
+        "elType": "widget",
+        "settings": {
+         "title": "Bônus",
+         "header_size": "h3",
+         "title_color": "#F0EDE7",
+         "align": "left",
+         "typography_typography": "custom",
+         "typography_font_family": "Inter",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 26
+         },
+         "typography_font_weight": "700",
+         "typography_line_height": {
+          "unit": "em",
+          "size": 1.15
+         },
+         "_margin": {
+          "unit": "px",
+          "top": "20",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+         }
+        },
+        "elements": [],
+        "widgetType": "heading"
+       },
+       {
+        "id": "38bc6d4",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "8",
+          "bottom": "18",
+          "left": "8",
+          "isLinked": false
+         },
+         "flex_justify_content": "center",
+         "flex_align_items": "center"
+        },
+        "elements": [
+         {
+          "id": "db28452",
+          "elType": "widget",
+          "settings": {
+           "image": {
+            "url": "",
+            "id": "",
+            "size": ""
+           },
+           "title_text": "BÔNUS 1",
+           "description_text": "5 e-books completos, um de cada etapa do processo",
+           "image_space": {
+            "unit": "px",
+            "size": 6,
+            "sizes": []
+           },
+           "title_bottom_space": {
+            "unit": "px",
+            "size": 3,
+            "sizes": []
+           },
+           "title_typography_typography": "custom",
+           "title_typography_font_family": "Inter",
+           "title_typography_font_size": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "title_typography_font_weight": "700",
+           "title_typography_letter_spacing": {
+            "unit": "px",
+            "size": 5.2,
+            "sizes": []
+           },
+           "title_color": "#DBB481",
+           "description_typography_typography": "custom",
+           "description_typography_font_family": "Inter",
+           "description_typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "description_typography_font_weight": "400",
+           "description_color": "#FFFFFF",
+           "_padding": {
+            "unit": "px",
+            "top": "30",
+            "right": "30",
+            "bottom": "30",
+            "left": "30",
+            "isLinked": true
+           },
+           "_element_width": "inherit",
+           "_flex_align_self": "stretch",
+           "_background_background": "classic",
+           "_background_color": "#1A1A1A",
+           "_border_border": "solid",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_color": "#886941",
+           "_border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+           }
+          },
+          "elements": [],
+          "widgetType": "image-box"
+         },
+         {
+          "id": "8abe9eb",
+          "elType": "widget",
+          "settings": {
+           "image": {
+            "url": "",
+            "id": "",
+            "size": ""
+           },
+           "title_text": "BÔNUS 2",
+           "description_text": "Planilha exclusiva com todos os custos do processo",
+           "image_space": {
+            "unit": "px",
+            "size": 6,
+            "sizes": []
+           },
+           "title_bottom_space": {
+            "unit": "px",
+            "size": 3,
+            "sizes": []
+           },
+           "title_typography_typography": "custom",
+           "title_typography_font_family": "Inter",
+           "title_typography_font_size": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "title_typography_font_weight": "700",
+           "title_typography_letter_spacing": {
+            "unit": "px",
+            "size": 5.2,
+            "sizes": []
+           },
+           "title_color": "#DBB481",
+           "description_typography_typography": "custom",
+           "description_typography_font_family": "Inter",
+           "description_typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "description_typography_font_weight": "400",
+           "description_color": "#FFFFFF",
+           "_padding": {
+            "unit": "px",
+            "top": "30",
+            "right": "30",
+            "bottom": "30",
+            "left": "30",
+            "isLinked": true
+           },
+           "_element_width": "inherit",
+           "_flex_align_self": "stretch",
+           "_background_background": "classic",
+           "_background_color": "#1A1A1A",
+           "_border_border": "solid",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_color": "#886941",
+           "_border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+           }
+          },
+          "elements": [],
+          "widgetType": "image-box"
+         },
+         {
+          "id": "e4a4739",
+          "elType": "widget",
+          "settings": {
+           "image": {
+            "url": "",
+            "id": "",
+            "size": ""
+           },
+           "title_text": "BÔNUS 3",
+           "description_text": "Planilha de planejamento financeiro",
+           "image_space": {
+            "unit": "px",
+            "size": 6,
+            "sizes": []
+           },
+           "title_bottom_space": {
+            "unit": "px",
+            "size": 3,
+            "sizes": []
+           },
+           "title_typography_typography": "custom",
+           "title_typography_font_family": "Inter",
+           "title_typography_font_size": {
+            "unit": "px",
+            "size": 12,
+            "sizes": []
+           },
+           "title_typography_font_weight": "700",
+           "title_typography_letter_spacing": {
+            "unit": "px",
+            "size": 5.2,
+            "sizes": []
+           },
+           "title_color": "#DBB481",
+           "description_typography_typography": "custom",
+           "description_typography_font_family": "Inter",
+           "description_typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+           },
+           "description_typography_font_weight": "400",
+           "description_color": "#FFFFFF",
+           "_padding": {
+            "unit": "px",
+            "top": "30",
+            "right": "30",
+            "bottom": "30",
+            "left": "30",
+            "isLinked": true
+           },
+           "_element_width": "inherit",
+           "_flex_align_self": "stretch",
+           "_background_background": "classic",
+           "_background_color": "#1A1A1A",
+           "_border_border": "solid",
+           "_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+           },
+           "_border_color": "#886941",
+           "_border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+           }
+          },
+          "elements": [],
+          "widgetType": "image-box"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "c542934",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "flex_gap": {
+        "column": "14",
+        "row": "14",
+        "isLinked": true,
+        "unit": "px"
+       },
+       "padding": {
+        "unit": "px",
+        "top": "28",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       }
+      },
+      "elements": [
+       {
+        "id": "8f10fe4",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "22",
+          "right": "20",
+          "bottom": "22",
+          "left": "20",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)",
+         "flex_gap": {
+          "column": "12",
+          "row": "12",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "width": {
+          "size": 33.33,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start"
+        },
+        "elements": [
+         {
+          "id": "494535b",
+          "elType": "widget",
+          "settings": {
+           "editor": "&#127916;",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 22
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "f600f5d",
+          "elType": "widget",
+          "settings": {
+           "editor": "<strong style='color:#F0EDE7;display:block;margin-bottom:2px'>100% on demand</strong>Assista no seu ritmo, quantas vezes quiser, de qualquer dispositivo.",
+           "align": "left",
+           "text_color": "#A8A49C",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 13.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.55
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "59aebe6",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "22",
+          "right": "20",
+          "bottom": "22",
+          "left": "20",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)",
+         "flex_gap": {
+          "column": "12",
+          "row": "12",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "width": {
+          "size": 33.33,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start"
+        },
+        "elements": [
+         {
+          "id": "261d6c4",
+          "elType": "widget",
+          "settings": {
+           "editor": "&#128218;",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 22
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "674cfad",
+          "elType": "widget",
+          "settings": {
+           "editor": "<strong style='color:#F0EDE7;display:block;margin-bottom:2px'>E-book ao final de cada módulo</strong>Resumo completo de cada etapa para consultar sempre que precisar.",
+           "align": "left",
+           "text_color": "#A8A49C",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 13.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.55
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "cade098",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "22",
+          "right": "20",
+          "bottom": "22",
+          "left": "20",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": false
+         },
+         "border_color": "rgba(255,255,255,0.08)",
+         "flex_gap": {
+          "column": "12",
+          "row": "12",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "width": {
+          "size": 33.33,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start"
+        },
+        "elements": [
+         {
+          "id": "7c4aad5",
+          "elType": "widget",
+          "settings": {
+           "editor": "&#8987;",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 22
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "e47a157",
+          "elType": "widget",
+          "settings": {
+           "editor": "<strong style='color:#F0EDE7;display:block;margin-bottom:2px'>1 ano de acesso</strong>A todo o material do curso e às atualizações do período.",
+           "align": "left",
+           "text_color": "#A8A49C",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 13.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.55
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "ba55d97",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#141414",
+   "padding": {
+    "unit": "px",
+    "top": "96",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center",
+   "_element_id": "bonus"
+  },
+  "elements": [
+   {
+    "id": "e5a7668",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center"
+    },
+    "elements": [
+     {
+      "id": "97c826c",
+      "elType": "widget",
+      "settings": {
+       "editor": "LANÇAMENTO SEMENTE",
+       "align": "left",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 11
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 3
+       },
+       "typography_text_transform": "uppercase"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "7bb4535",
+      "elType": "widget",
+      "settings": {
+       "title": "Quem entrar agora ainda leva:",
+       "title_color": "#F0EDE7",
+       "align": "left",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 36
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       },
+       "align_mobile": "center"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "6406a69",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "flex_gap": {
+        "column": "20",
+        "row": "20",
+        "isLinked": true,
+        "unit": "px"
+       },
+       "padding": {
+        "unit": "px",
+        "top": "40",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       }
+      },
+      "elements": [
+       {
+        "id": "517de68",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "34",
+          "right": "30",
+          "bottom": "34",
+          "left": "30",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": false
+         },
+         "border_color": "rgba(201,160,106,0.25)",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "width": {
+          "size": 50,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start"
+        },
+        "elements": [
+         {
+          "id": "b974158",
+          "elType": "widget",
+          "settings": {
+           "editor": "&#127873; Bônus 1",
+           "align": "left",
+           "text_color": "#C9A06A",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10.5
+           },
+           "typography_font_weight": "700",
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 2
+           },
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "ba10725",
+          "elType": "widget",
+          "settings": {
+           "title": "Videochamada individual com Richard (30 min)",
+           "header_size": "h3",
+           "title_color": "#F0EDE7",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 20
+           },
+           "typography_font_weight": "700",
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.15
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "ef2eb88",
+          "elType": "widget",
+          "settings": {
+           "editor": "Ao vivo e personalizada: tire dúvidas reais sobre o seu terreno, o seu orçamento e o seu projeto com quem tem mais de 10 anos de experiência.",
+           "align": "left",
+           "text_color": "#A8A49C",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 14.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.7
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "9af5032",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>⚡ Somente para os 10 primeiros alunos. Valor real: <s>R$ 2000</s></p>",
+           "align": "left",
+           "text_color": "#C9A06A",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 12.5
+           },
+           "typography_font_weight": "600"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "b8ee1aa",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "#1A1A1A",
+         "padding": {
+          "unit": "px",
+          "top": "34",
+          "right": "30",
+          "bottom": "34",
+          "left": "30",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": false
+         },
+         "border_color": "rgba(201,160,106,0.25)",
+         "flex_gap": {
+          "column": "14",
+          "row": "14",
+          "isLinked": true,
+          "unit": "px"
+         },
+         "width": {
+          "size": 50,
+          "unit": "%"
+         },
+         "flex_align_items": "flex-start"
+        },
+        "elements": [
+         {
+          "id": "7795ac9",
+          "elType": "widget",
+          "settings": {
+           "editor": "&#127873; Bônus 2",
+           "align": "left",
+           "text_color": "#C9A06A",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 10.5
+           },
+           "typography_font_weight": "700",
+           "typography_letter_spacing": {
+            "unit": "px",
+            "size": 2
+           },
+           "typography_text_transform": "uppercase"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "011f04e",
+          "elType": "widget",
+          "settings": {
+           "title": "Ebooks + planilhas de todos os módulos",
+           "header_size": "h3",
+           "title_color": "#F0EDE7",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 20
+           },
+           "typography_font_weight": "700",
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.15
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "d6d0da9",
+          "elType": "widget",
+          "settings": {
+           "editor": "Resumo completo e prático de cada etapa para baixar, guardar e consultar mesmo sem internet — sempre ao alcance quando você precisar.",
+           "align": "left",
+           "text_color": "#A8A49C",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 14.5
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.7
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "b5e3957",
+          "elType": "widget",
+          "settings": {
+           "editor": "⚡ Incluso para todos os alunos da Turma 01. Valor real: <s>R$ 347</s>",
+           "align": "left",
+           "text_color": "#C9A06A",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 12.5
+           },
+           "typography_font_weight": "600"
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "cdf7059",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "padding": {
+        "unit": "px",
+        "top": "24",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "flex_align_items": "center"
+      },
+      "elements": [
+       {
+        "id": "2093dbe",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "background_background": "classic",
+         "background_color": "rgba(201,160,106,0.10)",
+         "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "24",
+          "bottom": "20",
+          "left": "24",
+          "isLinked": false
+         },
+         "border_radius": {
+          "unit": "px",
+          "top": "12",
+          "right": "12",
+          "bottom": "12",
+          "left": "12",
+          "isLinked": true
+         },
+         "flex_direction": "column",
+         "border_border": "solid",
+         "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": false
+         },
+         "border_color": "rgba(201,160,106,0.25)",
+         "flex_align_items": "center"
+        },
+        "elements": [
+         {
+          "id": "660121b",
+          "elType": "widget",
+          "settings": {
+           "editor": "<strong style='color:#F0EDE7'>Esses bônus são exclusivos desta turma</strong> e não estarão disponíveis nas próximas.",
+           "align": "left",
+           "text_color": "#A8A49C",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 15
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "a2ea839",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#0F0F0F",
+   "padding": {
+    "unit": "px",
+    "top": "96",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center"
+  },
+  "elements": [
+   {
+    "id": "9241d85",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center"
+    },
+    "elements": [
+     {
+      "id": "94a0d40",
+      "elType": "widget",
+      "settings": {
+       "editor": "O QUE DIZEM OS ALUNOS",
+       "align": "left",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 11
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 3
+       },
+       "typography_text_transform": "uppercase"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "922f9b1",
+      "elType": "widget",
+      "settings": {
+       "title": "Quem já passou por aqui.",
+       "title_color": "#F0EDE7",
+       "align": "left",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 36
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       },
+       "align_mobile": "center",
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 25,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "13ac3c6",
+      "elType": "widget",
+      "settings": {
+       "carousel_name": "Carrossel de imagens",
+       "carousel": [
+        {
+         "id": 2225,
+         "url": "https://doloteaobra.com.br/wp-content/uploads/2026/07/whatsapp_image_2026_07_03_at_17_50_10_1-1.webp"
+        },
+        {
+         "id": 1930,
+         "url": "https://doloteaobra.com.br/wp-content/uploads/2026/06/image_22-2.webp"
+        },
+        {
+         "id": 1929,
+         "url": "https://doloteaobra.com.br/wp-content/uploads/2026/06/image_23.webp"
+        },
+        {
+         "id": 2006,
+         "url": "https://doloteaobra.com.br/wp-content/uploads/2026/06/image_5-5.webp"
+        },
+        {
+         "id": 2007,
+         "url": "https://doloteaobra.com.br/wp-content/uploads/2026/06/image_4-6.webp"
+        }
+       ],
+       "thumbnail_size": "full",
+       "image_spacing": "custom",
+       "image_spacing_custom": {
+        "unit": "px",
+        "size": 22,
+        "sizes": []
+       },
+       "image_border_radius": {
+        "unit": "px",
+        "top": "15",
+        "right": "15",
+        "bottom": "15",
+        "left": "15",
+        "isLinked": true
+       },
+       "arrows_position": "outside",
+       "arrows_color": "#C9A06A",
+       "dots_inactive_color": "#FFFFFF",
+       "dots_color": "#C9A06A"
+      },
+      "elements": [],
+      "widgetType": "image-carousel"
+     },
+     {
+      "id": "3463ed5",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "padding_mobile": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+       }
+      },
+      "elements": [
+       {
+        "id": "a75cb10",
+        "elType": "widget",
+        "settings": {
+         "youtube_url": "https://youtube.com/shorts/nVb1CLBb-TY?feature=share",
+         "vimeo_url": "https://vimeo.com/235215203",
+         "dailymotion_url": "https://www.dailymotion.com/video/x6tqhqb",
+         "videopress_url": "https://videopress.com/v/ZCAOzTNk",
+         "_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "video"
+       },
+       {
+        "id": "6b85c00",
+        "elType": "widget",
+        "settings": {
+         "youtube_url": "https://youtu.be/5AiujQf1IwQ",
+         "vimeo_url": "https://vimeo.com/235215203",
+         "dailymotion_url": "https://www.dailymotion.com/video/x6tqhqb",
+         "videopress_url": "https://videopress.com/v/ZCAOzTNk",
+         "_border_radius": {
+          "unit": "px",
+          "top": "20",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": true
+         }
+        },
+        "elements": [],
+        "widgetType": "video"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "5a9be95",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "flex_gap": {
+        "column": "48",
+        "row": "48",
+        "isLinked": true,
+        "unit": "px"
+       },
+       "flex_align_items": "center",
+       "padding": {
+        "unit": "px",
+        "top": "56",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       }
+      },
+      "elements": [
+       {
+        "id": "85d1421",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "width": {
+          "size": 50,
+          "unit": "%"
+         },
+         "flex_align_items": "center"
+        },
+        "elements": [
+         {
+          "id": "31f347b",
+          "elType": "widget",
+          "settings": {
+           "image": {
+            "id": 2096,
+            "url": "https://doloteaobra.com.br/wp-content/uploads/2026/07/richard-e-tamires.png"
+           },
+           "alt": "Richard e Tamires",
+           "image_border_radius": {
+            "unit": "px",
+            "top": "14",
+            "right": "14",
+            "bottom": "14",
+            "left": "14",
+            "isLinked": true
+           }
+          },
+          "elements": [],
+          "widgetType": "image"
+         }
+        ],
+        "isInner": true
+       },
+       {
+        "id": "f6c920a",
+        "elType": "container",
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "width": {
+          "size": 50,
+          "unit": "%"
+         },
+         "flex_align_items": "center"
+        },
+        "elements": [
+         {
+          "id": "6682c29",
+          "elType": "widget",
+          "settings": {
+           "title": "Com quem você irá aprender?",
+           "title_color": "#F0EDE7",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 32
+           },
+           "typography_font_weight": "800",
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.15
+           }
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "cb9f204",
+          "elType": "widget",
+          "settings": {
+           "title": "Richard e Tamires",
+           "header_size": "h3",
+           "title_color": "#C9A06A",
+           "align": "left",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 20
+           },
+           "typography_font_weight": "700",
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.15
+           },
+           "_flex_align_self": "flex-start"
+          },
+          "elements": [],
+          "widgetType": "heading"
+         },
+         {
+          "id": "cedc2d0",
+          "elType": "widget",
+          "settings": {
+           "editor": "<p>Há mais de 10 anos no mercado imobiliário, já acompanhamos mais de 100 obras na jornada<br />de construir a casa própria do zero. Criamos o DOBRA depois de ver o mesmo padrão se repetir: pessoas perdendo dinheiro não por falta de esforço, mas por falta de processo.</p>",
+           "align": "left",
+           "text_color": "#A8A49C",
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16
+           },
+           "typography_line_height": {
+            "unit": "em",
+            "size": 1.7
+           }
+          },
+          "elements": [],
+          "widgetType": "text-editor"
+         },
+         {
+          "id": "9f947e9",
+          "elType": "widget",
+          "settings": {
+           "text": "Quero construir com economia e segurança",
+           "link": {
+            "url": "#oferta"
+           },
+           "size": "lg",
+           "background_color": "#C9A06A",
+           "button_text_color": "#0F0F0F",
+           "button_background_hover_color": "#E0BF92",
+           "hover_animation": "grow",
+           "border_radius": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+           },
+           "typography_typography": "custom",
+           "typography_font_family": "Inter",
+           "typography_font_weight": "800",
+           "typography_font_size": {
+            "unit": "px",
+            "size": 16
+           },
+           "button_padding": {
+            "unit": "px",
+            "top": "19",
+            "right": "40",
+            "bottom": "19",
+            "left": "40",
+            "isLinked": false
+           },
+           "background_background": "gradient",
+           "background_color_b": "#DDC3A1",
+           "_flex_align_self": "flex-start"
+          },
+          "elements": [],
+          "widgetType": "button"
+         }
+        ],
+        "isInner": true
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "3479d47",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#141414",
+   "padding": {
+    "unit": "px",
+    "top": "96",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center",
+   "_element_id": "oferta"
+  },
+  "elements": [
+   {
+    "id": "2e7d6d0",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center",
+     "padding_mobile": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": true
+     }
+    },
+    "elements": [
+     {
+      "id": "c151a93",
+      "elType": "widget",
+      "settings": {
+       "editor": "PRIMEIRA TURMA — CONDIÇÃO DE LANÇAMENTO",
+       "align": "left",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 11
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 3
+       },
+       "typography_text_transform": "uppercase",
+       "align_mobile": "center"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "81367d5",
+      "elType": "widget",
+      "settings": {
+       "title": "Tudo o que você leva hoje:",
+       "title_color": "#F0EDE7",
+       "align": "left",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 36
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       },
+       "align_mobile": "center"
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "c7f0e93",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_justify_content": "center",
+       "flex_align_items": "center",
+       "padding_mobile": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+       }
+      },
+      "elements": [
+       {
+        "id": "0f0f1cb",
+        "elType": "widget",
+        "settings": {
+         "html": "<!-- ================================================= -->\r\n<!-- CARD DE OFERTA - DOBRA - Pronto para Elementor HTML Widget -->\r\n<!-- ================================================= -->\r\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\r\n\r\n<style>\r\n  .dobra-oferta-wrap {\r\n    width: 100%;\r\n    display: flex;\r\n    justify-content: center;\r\n    font-family: 'Inter', sans-serif;\r\n    box-sizing: border-box;\r\n  }\r\n  .dobra-oferta-wrap * {\r\n    box-sizing: border-box;\r\n  }\r\n  .dobra-oferta-card {\r\n    width: 100%;\r\n    max-width: 514px;\r\n    background: linear-gradient(180deg, #0F0F0F 0%, #0F0F0F 100%);\r\n    border: 1px solid #3a2c1c;\r\n    border-radius: 14px;\r\n    padding: 32px 36px 30px;\r\n  }\r\n  .dobra-badge {\r\n    display: inline-flex;\r\n    align-items: center;\r\n    gap: 8px;\r\n    border: 1px solid #7a5230;\r\n    border-radius: 20px;\r\n    padding: 6px 16px;\r\n    margin-bottom: 24px;\r\n  }\r\n  .dobra-badge-dot {\r\n    width: 6px;\r\n    height: 6px;\r\n    background: #e0995a;\r\n    display: inline-block;\r\n    border-radius: 50%;\r\n  }\r\n  .dobra-badge-text {\r\n    font-size: 11px;\r\n    font-weight: 700;\r\n    letter-spacing: 1.5px;\r\n    color: #e0995a;\r\n    text-transform: uppercase;\r\n  }\r\n  .dobra-titulo {\r\n    font-size: 20px;\r\n    font-weight: 700;\r\n    color: #f5efe7;\r\n    margin-bottom: 18px;\r\n  }\r\n  .dobra-divider {\r\n    border-top: 1px dashed #3a332a;\r\n  }\r\n  .dobra-item {\r\n    display: flex;\r\n    justify-content: space-between;\r\n    gap: 16px;\r\n    padding: 16px 0;\r\n    border-bottom: 1px dashed #3a332a;\r\n  }\r\n  .dobra-item-desc {\r\n    font-size: 14.5px;\r\n    color: #cfc7bc;\r\n    line-height: 1.5;\r\n  }\r\n  .dobra-item-desc b {\r\n    font-weight: 700;\r\n    color: #f5efe7;\r\n  }\r\n  .dobra-item-price {\r\n    font-size: 14.5px;\r\n    color: #cfc7bc;\r\n    white-space: nowrap;\r\n  }\r\n  .dobra-total-row {\r\n    display: flex;\r\n    justify-content: space-between;\r\n    gap: 16px;\r\n    padding: 16px 0;\r\n  }\r\n  .dobra-total-label {\r\n    font-size: 14.5px;\r\n    font-weight: 700;\r\n    color: #f5efe7;\r\n  }\r\n  .dobra-total-price {\r\n    font-size: 14.5px;\r\n    color: #8a8178;\r\n    text-decoration: line-through;\r\n    white-space: nowrap;\r\n  }\r\n  .dobra-resumo {\r\n    text-align: center;\r\n    margin-top: 8px;\r\n  }\r\n  .dobra-resumo-texto {\r\n    font-size: 14.5px;\r\n    color: #a89e92;\r\n    line-height: 1.6;\r\n  }\r\n  .dobra-preco-final {\r\n    display: flex;\r\n    align-items: baseline;\r\n    justify-content: center;\r\n    gap: 10px;\r\n    margin-top: 14px;\r\n  }\r\n  .dobra-preco-rs {\r\n    font-size: 26px;\r\n    font-weight: 700;\r\n    color: #e0995a;\r\n  }\r\n  .dobra-preco-valor {\r\n    font-size: 68px;\r\n    font-weight: 800;\r\n    color: #f5efe7;\r\n    letter-spacing: -1px;\r\n  }\r\n  .dobra-parcelas {\r\n    font-size: 14px;\r\n    color: #a89e92;\r\n    margin-top: 8px;\r\n  }\r\n  .dobra-gancho {\r\n    font-size: 14.5px;\r\n    font-style: italic;\r\n    font-weight: 600;\r\n    color: #e0995a;\r\n    margin-top: 14px;\r\n  }\r\n  .dobra-btn {\r\n    width: 100%;\r\n    margin-top: 22px;\r\n    padding: 18px 24px;\r\n    border: none;\r\n    border-radius: 10px;\r\n    background: linear-gradient(135deg, #C9A06A 0%, #DDC3A1 100%);\r\n    font-family: 'Inter', sans-serif;\r\n    font-size: 17px;\r\n    font-weight: 700;\r\n    color: #241a10;\r\n    cursor: pointer;\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    gap: 10px;\r\n    transition: filter 0.2s ease;\r\n    text-decoration: none;\r\n  }\r\n  .dobra-btn:hover {\r\n    filter: brightness(1.05);\r\n    color: #241a10;\r\n  }\r\n  .dobra-vagas-box {\r\n    margin-top: 22px;\r\n    padding-top: 16px;\r\n    border-top: 1px solid #241d16;\r\n  }\r\n  .dobra-vagas-header {\r\n    display: flex;\r\n    justify-content: space-between;\r\n    align-items: center;\r\n    margin-bottom: 10px;\r\n  }\r\n  .dobra-vagas-label {\r\n    font-size: 11px;\r\n    font-weight: 700;\r\n    letter-spacing: 1.2px;\r\n    color: #e0995a;\r\n    text-transform: uppercase;\r\n  }\r\n  .dobra-vagas-contagem {\r\n    font-size: 12.5px;\r\n    color: #a89e92;\r\n  }\r\n  .dobra-barras {\r\n    display: flex;\r\n    gap: 6px;\r\n    margin-bottom: 12px;\r\n  }\r\n  .dobra-barra {\r\n    flex: 1;\r\n    height: 6px;\r\n    border-radius: 3px;\r\n    background: #241d16;\r\n  }\r\n  .dobra-barra.preenchida {\r\n    background: #d98a45;\r\n  }\r\n  .dobra-aviso {\r\n    font-size: 13px;\r\n    color: #a89e92;\r\n    line-height: 1.5;\r\n  }\r\n  .dobra-aviso b {\r\n    font-weight: 700;\r\n    color: #cfc7bc;\r\n  }\r\n\r\n  @media (max-width: 560px) {\r\n    .dobra-oferta-card {\r\n      padding: 24px 20px 24px;\r\n    }\r\n    .dobra-preco-valor {\r\n      font-size: 52px;\r\n    }\r\n  }\r\n</style>\r\n\r\n<div class=\"dobra-oferta-wrap\">\r\n  <div class=\"dobra-oferta-card\">\r\n\r\n\r\n    <div class=\"dobra-divider\"></div>\r\n\r\n    <div class=\"dobra-item\">\r\n      <div class=\"dobra-item-desc\"><b>Curso DOBRA completo</b> — 7 módulos, 1 ano de acesso</div>\r\n      <div class=\"dobra-item-price\">R$ 1.990</div>\r\n    </div>\r\n\r\n    <div class=\"dobra-item\">\r\n      <div class=\"dobra-item-desc\"><b>Bônus 1</b> — Videochamada individual de 30 min</div>\r\n      <div class=\"dobra-item-price\">R$ 2000</div>\r\n    </div>\r\n\r\n    <div class=\"dobra-item\">\r\n      <div class=\"dobra-item-desc\"><b>Bônus 2</b> — Ebooks de todos os módulos</div>\r\n      <div class=\"dobra-item-price\">R$ 150</div>\r\n    </div>\r\n    <div class=\"dobra-item\">\r\n      <div class=\"dobra-item-desc\"><b>Bônus 3</b> — Planilha de todo o processo</div>\r\n      <div class=\"dobra-item-price\">R$ 197</div>\r\n    </div>\r\n\r\n    <div class=\"dobra-total-row\">\r\n      <div class=\"dobra-total-label\">Valor total</div>\r\n      <div class=\"dobra-total-price\">R$ 4.337</div>\r\n    </div>\r\n\r\n    <div class=\"dobra-resumo\">\r\n      <div class=\"dobra-resumo-texto\">\r\n        Hoje, na Turma 01, você não paga <span style=\"text-decoration:line-through;\">R$ 4.337</span>.<br>\r\n        Nem R$ 1.990.\r\n      </div>\r\n\r\n      <div class=\"dobra-preco-final\">\r\n        <span class=\"dobra-preco-rs\">12x </span>\r\n        <span class=\"dobra-preco-valor\">77,56</span>\r\n      </div>\r\n\r\n      <div class=\"dobra-parcelas\">Ou R$ 749,90 à vista</div>\r\n\r\n      <div class=\"dobra-gancho\">Menos que 1 m² de obra — para proteger a obra inteira.</div>\r\n    </div>\r\n\r\n    <!-- Troque href=\"#\" pelo link do checkout -->\r\n    <a href=\"https://pay.hotmart.com/H105339363E\" class=\"dobra-btn\">Quero construir com economia e segurança <span>→</span></a>\r\n\r\n    <div class=\"dobra-vagas-box\">\n      <div class=\"dobra-aviso\">\r\n        ⚡ <b>Limitado aos 10 primeiros alunos.</b> Após encerrado, o bônus sai da oferta.\r\n      </div>\r\n    </div>\r\n\r\n  </div>\r\n</div>"
+        },
+        "elements": [],
+        "widgetType": "html"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "e5c5d1b",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#141414",
+   "padding": {
+    "unit": "px",
+    "top": "96",
+    "right": "24",
+    "bottom": "96",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center",
+   "_element_id": "duvidas"
+  },
+  "elements": [
+   {
+    "id": "154aa01",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center"
+    },
+    "elements": [
+     {
+      "id": "1b1d95f",
+      "elType": "widget",
+      "settings": {
+       "editor": "TALVEZ VOCÊ ESTEJA PENSANDO",
+       "align": "left",
+       "text_color": "#C9A06A",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 11
+       },
+       "typography_font_weight": "700",
+       "typography_letter_spacing": {
+        "unit": "px",
+        "size": 3
+       },
+       "typography_text_transform": "uppercase"
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "edce135",
+      "elType": "widget",
+      "settings": {
+       "title": "O que passa pela sua cabeça agora.",
+       "title_color": "#F0EDE7",
+       "align": "left",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 36
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       },
+       "align_mobile": "center",
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 25,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "4e019a8",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "padding": {
+        "unit": "px",
+        "top": "36",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "flex_align_items": "center"
+      },
+      "elements": [
+       {
+        "id": "05adaf9",
+        "elType": "widget",
+        "settings": {
+         "tabs": [
+          {
+           "tab_title": "Ainda não tenho dinheiro para construir.",
+           "tab_content": "<p>Então você está no melhor momento possível para aprender. O erro mais caro é aprender depois que já começou. O DOBRA prepara você antes de qualquer gasto real.</p>",
+           "_id": "9242d73"
+          },
+          {
+           "tab_title": "Não sei se é pra mim.",
+           "tab_content": "<p>Se você quer construir sua casa, isso é pra você. O Módulo 1 começa exatamente por quem ainda não sabe o que quer — e termina com clareza total sobre o seu processo.</p>",
+           "_id": "6b1c45b"
+          },
+          {
+           "tab_title": "Vou esperar mais um pouco.",
+           "tab_content": "<p>Esperar sem clareza só aumenta o risco. E o preço do curso só sobe. As condições de lançamento — incluindo os bônus — não estarão disponíveis depois.</p>",
+           "_id": "a83aa02"
+          },
+          {
+           "tab_title": "Já assisto muito conteúdo no YouTube.",
+           "tab_content": "<p>Informação solta não é processo. O DOBRA é processo: na ordem certa, com profundidade certa, do começo ao fim. A diferença entre assistir e saber fazer.</p>",
+           "_id": "89973f0"
+          }
+         ],
+         "title_html_tag": "h3",
+         "title_color": "#F0EDE7",
+         "title_background": "#1A1A1A",
+         "tab_active_color": "#C9A06A",
+         "tab_active_background": "#1A1A1A",
+         "icon_color": "#C9A06A",
+         "icon_active_color": "#C9A06A",
+         "content_color": "#A8A49C",
+         "content_background_color": "#1A1A1A",
+         "border_width": {
+          "unit": "px",
+          "size": 1
+         },
+         "border_color": "rgba(255,255,255,0.08)",
+         "title_typography_typography": "custom",
+         "title_typography_font_family": "Inter",
+         "title_typography_font_size": {
+          "unit": "px",
+          "size": 15.5
+         },
+         "title_typography_font_weight": "700",
+         "content_typography_typography": "custom",
+         "content_typography_font_family": "Inter",
+         "content_typography_font_size": {
+          "unit": "px",
+          "size": 14.5
+         },
+         "title_padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "22",
+          "bottom": "20",
+          "left": "22",
+          "isLinked": false
+         },
+         "content_padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "22",
+          "bottom": "22",
+          "left": "22",
+          "isLinked": false
+         },
+         "space_between": {
+          "unit": "px",
+          "size": 13,
+          "sizes": []
+         }
+        },
+        "elements": [],
+        "widgetType": "toggle"
+       }
+      ],
+      "isInner": true
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "4b51fa7",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#0F0F0F",
+   "padding": {
+    "unit": "px",
+    "top": "110",
+    "right": "24",
+    "bottom": "110",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_direction": "column",
+   "flex_align_items": "center",
+   "_element_id": "decisao"
+  },
+  "elements": [
+   {
+    "id": "89ad4e0",
+    "elType": "container",
+    "settings": {
+     "boxed_width": {
+      "unit": "px",
+      "size": 880
+     },
+     "flex_direction": "column",
+     "flex_align_items": "center"
+    },
+    "elements": [
+     {
+      "id": "b80fef8",
+      "elType": "widget",
+      "settings": {
+       "title": "A oferta da Turma 01 encerra em:",
+       "title_color": "#F0EDE7",
+       "align": "center",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 32
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "d72045d",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_justify_content": "center",
+       "padding": {
+        "unit": "px",
+        "top": "28",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "flex_align_items": "center"
+      },
+      "elements": [
+       {
+        "id": "840f3ee",
+        "elType": "widget",
+        "settings": {
+         "due_date": "2026-07-16 20:00",
+         "custom_labels": "yes",
+         "label_days": "dias",
+         "label_hours": "horas",
+         "label_minutes": "min",
+         "label_seconds": "seg",
+         "digits_color": "#F0EDE7",
+         "digits_background_color": "#141414",
+         "label_color": "#FFFFFF",
+         "digits_typography_typography": "custom",
+         "digits_typography_font_family": "Inter",
+         "digits_typography_font_size": {
+          "unit": "px",
+          "size": 34
+         },
+         "label_typography_typography": "custom",
+         "label_typography_font_family": "Inter",
+         "label_typography_font_size": {
+          "unit": "px",
+          "size": 10
+         },
+         "box_background_color": "#0F0F0F",
+         "box_border_border": "solid",
+         "box_border_width": {
+          "unit": "px",
+          "top": "01",
+          "right": "01",
+          "bottom": "01",
+          "left": "01",
+          "isLinked": true
+         },
+         "box_border_color": "#FFFFFF0F",
+         "box_border_radius": {
+          "unit": "px",
+          "top": "10",
+          "right": "10",
+          "bottom": "10",
+          "left": "10",
+          "isLinked": true
+         },
+         "box_spacing": {
+          "unit": "px",
+          "size": 25,
+          "sizes": []
+         },
+         "box_spacing_mobile": {
+          "unit": "px",
+          "size": 7,
+          "sizes": []
+         },
+         "box_padding": {
+          "unit": "px",
+          "top": "25",
+          "right": "25",
+          "bottom": "25",
+          "left": "25",
+          "isLinked": true
+         },
+         "box_padding_mobile": {
+          "unit": "px",
+          "top": "15",
+          "right": "15",
+          "bottom": "15",
+          "left": "15",
+          "isLinked": true
+         },
+         "digits_typography_font_size_mobile": {
+          "unit": "px",
+          "size": 24,
+          "sizes": []
+         },
+         "digits_typography_font_weight": "800"
+        },
+        "elements": [],
+        "widgetType": "countdown"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "216cf6b",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p>Depois disso: o valor sobe, os bônus saem da oferta e as vagas da videochamada se encerram.</p>",
+       "align": "center",
+       "text_color": "#8a8680",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 19
+       },
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.6
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 16,
+        "sizes": []
+       },
+       "_element_width": "initial",
+       "_element_custom_width": {
+        "unit": "%",
+        "size": 75,
+        "sizes": []
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "b659129",
+      "elType": "widget",
+      "settings": {
+       "editor": "<p style=\"margin: 0;\">Agora não é mais sobre entender. <em style=\"font-style: italic; color: #c9a06a;\">É sobre decidir.</em></p>",
+       "align": "center",
+       "text_color": "#F0EDE7",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 44
+       },
+       "typography_font_weight": "800",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.15
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "7fdca79",
+      "elType": "widget",
+      "settings": {
+       "editor": "Continuar no escuro… ou construir com clareza.",
+       "align": "center",
+       "text_color": "#A8A49C",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 19
+       },
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.7
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "206ebe4",
+      "elType": "container",
+      "settings": {
+       "content_width": "full",
+       "flex_justify_content": "center",
+       "padding": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+       },
+       "flex_align_items": "center"
+      },
+      "elements": [
+       {
+        "id": "67ae8b4",
+        "elType": "widget",
+        "settings": {
+         "text": "Quero construir com economia e segurança",
+         "link": {
+          "url": "#oferta"
+         },
+         "size": "lg",
+         "background_color": "#C9A06A",
+         "button_text_color": "#0F0F0F",
+         "button_background_hover_color": "#E0BF92",
+         "hover_animation": "grow",
+         "border_radius": {
+          "unit": "px",
+          "top": "10",
+          "right": "10",
+          "bottom": "10",
+          "left": "10",
+          "isLinked": true
+         },
+         "typography_typography": "custom",
+         "typography_font_family": "Inter",
+         "typography_font_weight": "800",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16
+         },
+         "button_padding": {
+          "unit": "px",
+          "top": "19",
+          "right": "40",
+          "bottom": "19",
+          "left": "40",
+          "isLinked": false
+         },
+         "background_background": "gradient",
+         "background_color_b": "#DDC3A1"
+        },
+        "elements": [],
+        "widgetType": "button"
+       }
+      ],
+      "isInner": true
+     },
+     {
+      "id": "e836dae",
+      "elType": "widget",
+      "settings": {
+       "editor": "Quem começa sem clareza aprende errando.<br>Quem decide antes constrói certo.",
+       "align": "center",
+       "text_color": "#8a8680",
+       "typography_typography": "custom",
+       "typography_font_family": "Inter",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 14
+       },
+       "typography_font_style": "italic",
+       "typography_line_height": {
+        "unit": "em",
+        "size": 1.7
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     }
+    ],
+    "isInner": true
+   }
+  ],
+  "isInner": false
+ },
+ {
+  "id": "33b10fe",
+  "elType": "container",
+  "settings": {
+   "content_width": "full",
+   "background_background": "classic",
+   "background_color": "#0F0F0F",
+   "padding": {
+    "unit": "px",
+    "top": "28",
+    "right": "24",
+    "bottom": "28",
+    "left": "24",
+    "isLinked": false
+   },
+   "flex_justify_content": "center",
+   "border_border": "solid",
+   "border_width": {
+    "unit": "px",
+    "top": "1",
+    "right": "0",
+    "bottom": "0",
+    "left": "0",
+    "isLinked": false
+   },
+   "border_color": "rgba(255,255,255,0.08)",
+   "flex_align_items": "center"
+  },
+  "elements": [
+   {
+    "id": "777c4b0",
+    "elType": "widget",
+    "settings": {
+     "editor": "© Todos os direitos reservados — DOBRA",
+     "align": "center",
+     "text_color": "#8a8680",
+     "typography_typography": "custom",
+     "typography_font_family": "Inter",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 13
+     },
+     "typography_font_weight": "600"
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   }
+  ],
+  "isInner": false
+ }
+]
