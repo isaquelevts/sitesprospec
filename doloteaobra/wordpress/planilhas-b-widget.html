@@ -6,7 +6,8 @@
      Todos os botões vão ao checkout com xcod = b-<posição>, para separar a página B no relatório da Hotmart. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 <style>
   /* Container do Elementor sem margens e correções do tema Hello / kit 8 */
   .lp-dobra-root, .lp-dobra-root > .e-con-inner { padding: 0 !important; margin: 0 !important; max-width: none !important; gap: 0 !important; }
@@ -37,6 +38,9 @@
   .kb h2 { font-size: 36px; line-height: 1.18; }
   .kb h3 { font-size: 20px; line-height: 1.35; font-weight: 700; }
   .kb .sec { padding: 96px 24px; }
+  /* Seções depois da oferta: o navegador só desenha quando chegam perto da tela
+     (as de antes ficam normais, para o link #oferta cair no lugar certo) */
+  .kb #oferta ~ .sec { content-visibility: auto; contain-intrinsic-size: auto 700px; }
   .kb .escuro { background: var(--escuro); color: var(--claro); }
   .kb .escuro h1, .kb .escuro h2, .kb .escuro h3 { color: #fff; }
   .kb .wrap { max-width: 980px; margin: 0 auto; }
@@ -57,6 +61,8 @@
   .kb .btn--largo { display: flex; width: 100%; }
   .kb .sob-botao { margin-top: 12px; font-size: 14px; line-height: 1.5; font-weight: 500; }
   .kb .escuro .sob-botao { color: var(--claro-suave); }
+  .kb .preco-curto { color: var(--claro); font-size: 16px; }
+  .kb .preco-curto strong { color: var(--amarelo); font-size: 20px; font-weight: 800; }
 
   /* 1. Primeira dobra */
   .kb .hero { padding: 64px 24px 88px; }
@@ -227,8 +233,8 @@
 <header class="sec escuro hero center">
   <div class="wrap">
     <p class="apoio">Para quem vai construir a primeira casa com financiamento</p>
-    <h1>Evite um rombo de R$&nbsp;20 mil a R$&nbsp;50 mil em juros de obra, ITBI e taxas escondidas <span class="marca">antes de financiar sua casa.</span></h1>
-    <p class="hero__sub">Simule sua entrada, o valor exato da parcela na Caixa e todos os custos invisíveis da construção em menos de 10 minutos, mesmo sem saber Excel.</p>
+    <h1>Os <span class="marca">custos ocultos que o banco não mostra</span> podem somar R$&nbsp;20 mil a R$&nbsp;50 mil na sua obra.</h1>
+    <p class="hero__sub">Juros de obra, ITBI, registro e taxas do banco: simule tudo antes de financiar, em menos de 10 minutos, mesmo sem saber Excel.</p>
 
     <figure class="demo" aria-label="Exemplo da planilha de Planejamento Financeiro: com renda de R$ 8.000, parcela de R$ 2.320, financiamento de R$ 311.823, entrada de R$ 77.956, R$ 272.845 para a obra e 109 m² de construção">
       <div class="demo__topo" aria-hidden="true"><span>Planejamento Financeiro</span><span>Exemplo</span></div>
@@ -243,11 +249,11 @@
 
     <div class="hero__cta">
       <a class="btn btn--largo" id="btn-topo" data-checkout data-src="topo" href="#oferta">QUERO MINHAS 3 PLANILHAS</a>
-      <p class="sob-botao">Acesso imediato no e-mail • Pix ou 12x de R$&nbsp;6,93 • Garantia de 7 dias</p>
+      <p class="sob-botao preco-curto"><strong>R$&nbsp;67</strong> · acesso imediato · garantia de 7 dias</p>
     </div>
 
     <div class="autoridade">
-      <p class="autoridade__quem"><img src="https://doloteaobra.com.br/wp-content/uploads/2026/11/autores-420.webp" width="420" height="475" alt="" loading="lazy"><span>Criado por Richard e Tamires<small>+100 obras acompanhadas do lote à entrega</small></span></p>
+      <p class="autoridade__quem"><img src="data:image/webp;base64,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" width="44" height="44" alt=""><span>Criado por Richard e Tamires<small>+100 obras acompanhadas do lote à entrega</small></span></p>
       <blockquote>"Hoje temos o lote e estamos prestes a iniciar nossa obra, tudo com planejamento e previsibilidade."<cite>Wagner S., cliente de obra</cite></blockquote>
     </div>
   </div>
@@ -370,7 +376,7 @@
 <!-- 7. QUEM FEZ -->
 <section class="sec escuro">
   <div class="wrap autores">
-    <img src="https://doloteaobra.com.br/wp-content/uploads/2026/11/autores-420.webp" srcset="https://doloteaobra.com.br/wp-content/uploads/2026/11/autores-420.webp 420w, https://doloteaobra.com.br/wp-content/uploads/2026/11/autores-846.webp 846w" sizes="300px" width="420" height="475" loading="lazy" alt="Richard e Tamires, criadores do DOBRA, comemorando em frente ao notebook">
+    <img src="https://doloteaobra.com.br/wp-content/uploads/2026/11/autores-420.webp" srcset="https://doloteaobra.com.br/wp-content/uploads/2026/11/autores-420.webp 420w, https://doloteaobra.com.br/wp-content/uploads/2026/11/autores-846.webp 846w" sizes="300px" width="420" height="475" loading="lazy" decoding="async" alt="Richard e Tamires, criadores do DOBRA, comemorando em frente ao notebook">
     <div>
       <h2>Richard e Tamires criaram este kit depois de passar por isso na própria casa.</h2>
       <p>Depois disso, acompanharam mais de 100 obras do lote à casa pronta, em mais de 10 anos no mercado imobiliário. E viram o mesmo erro se repetir: gente assinando o financiamento sem conhecer todos os custos.</p>
