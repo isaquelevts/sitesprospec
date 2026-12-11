@@ -1,0 +1,459 @@
+{
+ "xml_structure": "<e-div-block configuration-id=\"Depoimentos 001\"><e-flexbox configuration-id=\"Depoimentos miolo 002\"><e-heading configuration-id=\"Título 003\"/><e-grid configuration-id=\"Depoimentos grade 004\"><e-flexbox configuration-id=\"Depoimento Wagner S. 005\"><e-paragraph configuration-id=\"Depoimento texto 006\"/><e-paragraph configuration-id=\"Depoimento nome 007\"/></e-flexbox><e-flexbox configuration-id=\"Depoimento Cesar Augusto 008\"><e-paragraph configuration-id=\"Depoimento texto 009\"/><e-paragraph configuration-id=\"Depoimento nome 010\"/></e-flexbox></e-grid><e-paragraph configuration-id=\"Depoimentos nota 011\"/></e-flexbox></e-div-block><e-div-block configuration-id=\"Para quem é 012\"><e-flexbox configuration-id=\"Para quem miolo 013\"><e-heading configuration-id=\"Título 014\"/><e-grid configuration-id=\"Para quem grade 015\"><e-flexbox configuration-id=\"É para você 016\"><e-flexbox configuration-id=\"Item da lista 017\"><e-paragraph configuration-id=\"Marca 018\"/><e-paragraph configuration-id=\"Item texto 019\"/></e-flexbox><e-flexbox configuration-id=\"Item da lista 020\"><e-paragraph configuration-id=\"Marca 021\"/><e-paragraph configuration-id=\"Item texto 022\"/></e-flexbox><e-flexbox configuration-id=\"Item da lista 023\"><e-paragraph configuration-id=\"Marca 024\"/><e-paragraph configuration-id=\"Item texto 025\"/></e-flexbox><e-flexbox configuration-id=\"Item da lista 026\"><e-paragraph configuration-id=\"Marca 027\"/><e-paragraph configuration-id=\"Item texto 028\"/></e-flexbox><e-flexbox configuration-id=\"Item da lista 029\"><e-paragraph configuration-id=\"Marca 030\"/><e-paragraph configuration-id=\"Item texto 031\"/></e-flexbox></e-flexbox><e-flexbox configuration-id=\"Não é para você se: 032\"><e-paragraph configuration-id=\"Lista título 033\"/><e-flexbox configuration-id=\"Item da lista 034\"><e-paragraph configuration-id=\"Marca 035\"/><e-paragraph configuration-id=\"Item texto 036\"/></e-flexbox><e-flexbox configuration-id=\"Item da lista 037\"><e-paragraph configuration-id=\"Marca 038\"/><e-paragraph configuration-id=\"Item texto 039\"/></e-flexbox><e-flexbox configuration-id=\"Item da lista 040\"><e-paragraph configuration-id=\"Marca 041\"/><e-paragraph configuration-id=\"Item texto 042\"/></e-flexbox></e-flexbox></e-grid></e-flexbox></e-div-block><e-div-block configuration-id=\"Quem fez 043\"><e-grid configuration-id=\"Quem fez grade 044\"><e-image configuration-id=\"Foto Richard e Tamires 045\"/><e-flexbox configuration-id=\"Quem fez texto 046\"><e-heading configuration-id=\"Título 047\"/><e-paragraph configuration-id=\"Texto 048\"/><e-paragraph configuration-id=\"Texto 049\"/></e-flexbox></e-grid></e-div-block><e-div-block configuration-id=\"Perguntas 050\"><e-flexbox configuration-id=\"Perguntas miolo 051\"><e-heading configuration-id=\"Título 052\"/><e-accordion configuration-id=\"FAQ 053\"><e-accordion-item configuration-id=\"Pergunta 1 054\"><e-accordion-item-header configuration-id=\"Pergunta 1 cabeçalho 055\"><e-accordion-item-title configuration-id=\"Pergunta 1 título 056\"><e-paragraph configuration-id=\"Pergunta 1 texto 057\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 1 seta 058\"><e-svg configuration-id=\"Pergunta 1 seta ícone 059\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 1 resposta 060\"><e-paragraph configuration-id=\"Resposta 1 061\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 2 062\"><e-accordion-item-header configuration-id=\"Pergunta 2 cabeçalho 063\"><e-accordion-item-title configuration-id=\"Pergunta 2 título 064\"><e-paragraph configuration-id=\"Pergunta 2 texto 065\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 2 seta 066\"><e-svg configuration-id=\"Pergunta 2 seta ícone 067\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 2 resposta 068\"><e-paragraph configuration-id=\"Resposta 2 069\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 3 070\"><e-accordion-item-header configuration-id=\"Pergunta 3 cabeçalho 071\"><e-accordion-item-title configuration-id=\"Pergunta 3 título 072\"><e-paragraph configuration-id=\"Pergunta 3 texto 073\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 3 seta 074\"><e-svg configuration-id=\"Pergunta 3 seta ícone 075\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 3 resposta 076\"><e-paragraph configuration-id=\"Resposta 3 077\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 4 078\"><e-accordion-item-header configuration-id=\"Pergunta 4 cabeçalho 079\"><e-accordion-item-title configuration-id=\"Pergunta 4 título 080\"><e-paragraph configuration-id=\"Pergunta 4 texto 081\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 4 seta 082\"><e-svg configuration-id=\"Pergunta 4 seta ícone 083\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 4 resposta 084\"><e-paragraph configuration-id=\"Resposta 4 085\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 5 086\"><e-accordion-item-header configuration-id=\"Pergunta 5 cabeçalho 087\"><e-accordion-item-title configuration-id=\"Pergunta 5 título 088\"><e-paragraph configuration-id=\"Pergunta 5 texto 089\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 5 seta 090\"><e-svg configuration-id=\"Pergunta 5 seta ícone 091\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 5 resposta 092\"><e-paragraph configuration-id=\"Resposta 5 093\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 6 094\"><e-accordion-item-header configuration-id=\"Pergunta 6 cabeçalho 095\"><e-accordion-item-title configuration-id=\"Pergunta 6 título 096\"><e-paragraph configuration-id=\"Pergunta 6 texto 097\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 6 seta 098\"><e-svg configuration-id=\"Pergunta 6 seta ícone 099\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 6 resposta 100\"><e-paragraph configuration-id=\"Resposta 6 101\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 7 102\"><e-accordion-item-header configuration-id=\"Pergunta 7 cabeçalho 103\"><e-accordion-item-title configuration-id=\"Pergunta 7 título 104\"><e-paragraph configuration-id=\"Pergunta 7 texto 105\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 7 seta 106\"><e-svg configuration-id=\"Pergunta 7 seta ícone 107\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 7 resposta 108\"><e-paragraph configuration-id=\"Resposta 7 109\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 8 110\"><e-accordion-item-header configuration-id=\"Pergunta 8 cabeçalho 111\"><e-accordion-item-title configuration-id=\"Pergunta 8 título 112\"><e-paragraph configuration-id=\"Pergunta 8 texto 113\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 8 seta 114\"><e-svg configuration-id=\"Pergunta 8 seta ícone 115\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 8 resposta 116\"><e-paragraph configuration-id=\"Resposta 8 117\"/></e-accordion-item-content></e-accordion-item><e-accordion-item configuration-id=\"Pergunta 9 118\"><e-accordion-item-header configuration-id=\"Pergunta 9 cabeçalho 119\"><e-accordion-item-title configuration-id=\"Pergunta 9 título 120\"><e-paragraph configuration-id=\"Pergunta 9 texto 121\"/></e-accordion-item-title><e-accordion-item-icon configuration-id=\"Pergunta 9 seta 122\"><e-svg configuration-id=\"Pergunta 9 seta ícone 123\"/></e-accordion-item-icon></e-accordion-item-header><e-accordion-item-content configuration-id=\"Pergunta 9 resposta 124\"><e-paragraph configuration-id=\"Resposta 9 125\"/></e-accordion-item-content></e-accordion-item></e-accordion><e-paragraph configuration-id=\"Aviso 126\"/></e-flexbox></e-div-block><e-div-block configuration-id=\"Fecho 127\"><e-flexbox configuration-id=\"Fecho miolo 128\"><e-heading configuration-id=\"Título 129\"/><e-paragraph configuration-id=\"Pergunta honesta 130\"/><e-paragraph configuration-id=\"Pergunta honesta 131\"/><e-paragraph configuration-id=\"Pergunta honesta 132\"/><e-button configuration-id=\"Botão final 133\"/><e-paragraph configuration-id=\"Sob o botão final 134\"/></e-flexbox></e-div-block><e-div-block configuration-id=\"Rodapé 135\"><e-paragraph configuration-id=\"Copyright 136\"/></e-div-block><e-flexbox configuration-id=\"Barra fixa 137\"><e-paragraph configuration-id=\"Barra preço 138\"/><e-button configuration-id=\"Botão barra 139\"/></e-flexbox>",
+ "element_config": {
+  "Depoimentos 001": {
+   "tag": "section"
+  },
+  "Título 003": {
+   "tag": "h2",
+   "title": "Quem colocou tudo na conta antes, construiu sem susto."
+  },
+  "Depoimento texto 006": {
+   "tag": "p",
+   "paragraph": "\"Hoje temos o lote e estamos prestes a iniciar nossa obra, tudo com planejamento e previsibilidade, evitando dores de cabeça.\""
+  },
+  "Depoimento nome 007": {
+   "tag": "p",
+   "paragraph": "<strong>Wagner S.</strong>"
+  },
+  "Depoimento texto 009": {
+   "tag": "p",
+   "paragraph": "\"Richard e Tamires nos auxiliaram desde a escolha e compra do lote até toda a assessoria para a construção. Recomendo fortemente para quem busca segurança e tranquilidade.\""
+  },
+  "Depoimento nome 010": {
+   "tag": "p",
+   "paragraph": "<strong>Cesar Augusto</strong>"
+  },
+  "Depoimentos nota 011": {
+   "tag": "p",
+   "paragraph": "Depoimentos de clientes que planejaram e construíram com Richard e Tamires."
+  },
+  "Para quem é 012": {
+   "tag": "section"
+  },
+  "Título 014": {
+   "tag": "h2",
+   "title": "Este kit é para você se:"
+  },
+  "Marca 018": {
+   "tag": "p",
+   "paragraph": "<strong>✓</strong>"
+  },
+  "Item texto 019": {
+   "tag": "p",
+   "paragraph": "Vai construir a primeira casa."
+  },
+  "Marca 021": {
+   "tag": "p",
+   "paragraph": "<strong>✓</strong>"
+  },
+  "Item texto 022": {
+   "tag": "p",
+   "paragraph": "Já tem o terreno ou o projeto e está montando os valores da obra."
+  },
+  "Marca 024": {
+   "tag": "p",
+   "paragraph": "<strong>✓</strong>"
+  },
+  "Item texto 025": {
+   "tag": "p",
+   "paragraph": "Vai financiar pela Caixa ou por outro banco."
+  },
+  "Marca 027": {
+   "tag": "p",
+   "paragraph": "<strong>✓</strong>"
+  },
+  "Item texto 028": {
+   "tag": "p",
+   "paragraph": "Precisa juntar a entrada e quer saber em quanto tempo consegue."
+  },
+  "Marca 030": {
+   "tag": "p",
+   "paragraph": "<strong>✓</strong>"
+  },
+  "Item texto 031": {
+   "tag": "p",
+   "paragraph": "É autônomo ou empresário e quer saber quanto pode financiar."
+  },
+  "Lista título 033": {
+   "tag": "p",
+   "paragraph": "<strong>Não é para você se:</strong>"
+  },
+  "Marca 035": {
+   "tag": "p",
+   "paragraph": "<strong>—</strong>"
+  },
+  "Item texto 036": {
+   "tag": "p",
+   "paragraph": "Procura a proposta oficial do banco. As planilhas são planejamento, não aprovação de crédito."
+  },
+  "Marca 038": {
+   "tag": "p",
+   "paragraph": "<strong>—</strong>"
+  },
+  "Item texto 039": {
+   "tag": "p",
+   "paragraph": "Já está com a obra pronta."
+  },
+  "Marca 041": {
+   "tag": "p",
+   "paragraph": "<strong>—</strong>"
+  },
+  "Item texto 042": {
+   "tag": "p",
+   "paragraph": "Não quer preencher os seus próprios números."
+  },
+  "Quem fez 043": {
+   "tag": "section"
+  },
+  "Foto Richard e Tamires 045": {
+   "image": {
+    "src": {
+     "id": 2544
+    },
+    "size": "large"
+   }
+  },
+  "Título 047": {
+   "tag": "h2",
+   "title": "Richard e Tamires criaram este kit depois de passar por isso na própria casa."
+  },
+  "Texto 048": {
+   "tag": "p",
+   "paragraph": "Depois disso, acompanharam mais de 100 obras do lote à casa pronta, em mais de 10 anos no mercado imobiliário. E viram o mesmo erro se repetir: gente assinando o financiamento sem conhecer todos os custos."
+  },
+  "Texto 049": {
+   "tag": "p",
+   "paragraph": "Nestas 3 planilhas estão as contas que eles aprenderam a fazer nessas obras."
+  },
+  "Perguntas 050": {
+   "tag": "section"
+  },
+  "Título 052": {
+   "tag": "h2",
+   "title": "Perguntas frequentes"
+  },
+  "FAQ 053": {
+   "default_state": "first_expanded",
+   "max_expanded": "one",
+   "show_icon": true,
+   "faq_schema": true
+  },
+  "Pergunta 1 texto 057": {
+   "tag": "p",
+   "paragraph": "<strong>Preciso saber Excel?</strong>"
+  },
+  "Pergunta 1 seta ícone 059": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 1 061": {
+   "tag": "p",
+   "paragraph": "Não. Você só preenche os campos amarelos. Todo o resto está travado e calcula sozinho. Cada planilha vem com um vídeo explicando."
+  },
+  "Pergunta 2 texto 065": {
+   "tag": "p",
+   "paragraph": "<strong>Funciona para a minha renda e a minha cidade?</strong>"
+  },
+  "Pergunta 2 seta ícone 067": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 2 069": {
+   "tag": "p",
+   "paragraph": "Sim. Você coloca a sua renda, o valor do m² da sua região e as taxas do seu banco. A planilha calcula com os seus números."
+  },
+  "Pergunta 3 texto 073": {
+   "tag": "p",
+   "paragraph": "<strong>Serve se eu já tenho o terreno? E se eu for comprar casa pronta?</strong>"
+  },
+  "Pergunta 3 seta ícone 075": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 3 077": {
+   "tag": "p",
+   "paragraph": "Sim para os dois. Com terreno, você usa as três. Para casa pronta, use o Controle e o Planejamento."
+  },
+  "Pergunta 4 texto 081": {
+   "tag": "p",
+   "paragraph": "<strong>Consigo descobrir quanto o banco pode me emprestar?</strong>"
+  },
+  "Pergunta 4 seta ícone 083": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 4 085": {
+   "tag": "p",
+   "paragraph": "Você descobre a parcela máxima e o valor estimado de financiamento pela sua renda. A aprovação oficial depende da análise do banco."
+  },
+  "Pergunta 5 texto 089": {
+   "tag": "p",
+   "paragraph": "<strong>As planilhas calculam os juros durante a construção?</strong>"
+  },
+  "Pergunta 5 seta ícone 091": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 5 093": {
+   "tag": "p",
+   "paragraph": "Sim, mês a mês, inclusive os juros do terreno."
+  },
+  "Pergunta 6 texto 097": {
+   "tag": "p",
+   "paragraph": "<strong>Abre no celular?</strong>"
+  },
+  "Pergunta 6 seta ícone 099": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 6 101": {
+   "tag": "p",
+   "paragraph": "Abre no Excel e no Google Planilhas, no computador ou no celular. No computador fica mais confortável de preencher."
+  },
+  "Pergunta 7 texto 105": {
+   "tag": "p",
+   "paragraph": "<strong>Como recebo?</strong>"
+  },
+  "Pergunta 7 seta ícone 107": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 7 109": {
+   "tag": "p",
+   "paragraph": "Logo depois do pagamento, por e-mail, com as 3 planilhas, os vídeos e o checklist."
+  },
+  "Pergunta 8 texto 113": {
+   "tag": "p",
+   "paragraph": "<strong>Quais as formas de pagamento? É seguro?</strong>"
+  },
+  "Pergunta 8 seta ícone 115": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 8 117": {
+   "tag": "p",
+   "paragraph": "Pix ou cartão (à vista ou em até 12x), pela Hotmart, uma das maiores plataformas de produtos digitais do Brasil. Pagamento único, sem mensalidade."
+  },
+  "Pergunta 9 texto 121": {
+   "tag": "p",
+   "paragraph": "<strong>E se eu não gostar?</strong>"
+  },
+  "Pergunta 9 seta ícone 123": {
+   "svg": {
+    "value": "fa-solid fa-chevron-down",
+    "library": "fa-solid"
+   }
+  },
+  "Resposta 9 125": {
+   "tag": "p",
+   "paragraph": "Você tem 7 dias para pedir o dinheiro de volta pela Hotmart, sem precisar explicar o motivo."
+  },
+  "Aviso 126": {
+   "tag": "p",
+   "paragraph": "Os cálculos e simulações são estimativas de planejamento e não substituem propostas oficiais de financiamento, avaliações técnicas ou orientações tributárias."
+  },
+  "Fecho 127": {
+   "tag": "section",
+   "_cssid": "fecho"
+  },
+  "Título 129": {
+   "tag": "h2",
+   "title": "Uma pergunta honesta."
+  },
+  "Pergunta honesta 130": {
+   "tag": "p",
+   "paragraph": "Você sabe quanto vai sair do seu bolso até pegar as chaves?"
+  },
+  "Pergunta honesta 131": {
+   "tag": "p",
+   "paragraph": "Sabe quanto vai pagar de juros de obra antes da primeira parcela?"
+  },
+  "Pergunta honesta 132": {
+   "tag": "p",
+   "paragraph": "Descobrir o número errado no meio da obra custa muito mais que R$&nbsp;67."
+  },
+  "Botão final 133": {
+   "text": "QUERO FAZER A CONTA DA MINHA CASA",
+   "link": {
+    "destination": "https://pay.hotmart.com/D108468549S?checkoutMode=10&xcod=b-final",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  },
+  "Sob o botão final 134": {
+   "tag": "p",
+   "paragraph": "R$&nbsp;67 à vista no Pix ou 12x de R$&nbsp;6,93 • Garantia de 7 dias"
+  },
+  "Rodapé 135": {
+   "tag": "footer"
+  },
+  "Copyright 136": {
+   "tag": "p",
+   "paragraph": "© 2026 Do Lote à Obra. Todos os direitos reservados."
+  },
+  "Barra fixa 137": {
+   "tag": "nav"
+  },
+  "Barra preço 138": {
+   "tag": "p",
+   "paragraph": "Kit Financeiro DOBRA<br><strong>R$&nbsp;67,00</strong>"
+  },
+  "Botão barra 139": {
+   "text": "QUERO AGORA",
+   "link": {
+    "destination": "https://pay.hotmart.com/D108468549S?checkoutMode=10&xcod=b-barra",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  }
+ },
+ "style": {
+  "Depoimentos 001": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #1F140C;",
+  "Depoimentos miolo 002": "display: flex; flex-direction: column; align-items: center; gap: 1.1rem; max-width: 980px; margin: 0 auto; padding: 0; text-align: center;",
+  "Título 003": "color: #FFFFFF; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;",
+  "Depoimentos grade 004": "display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); grid-template-rows: auto; gap: 1rem; width: 100%; padding: 0; margin-top: 0.75rem;",
+  "Depoimento Wagner S. 005": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; text-align: left; padding: 1.4rem;",
+  "Depoimento texto 006": "color: #EFE6D8; font-size: 1rem; line-height: 1.6;",
+  "Depoimento nome 007": "color: #FFE27A; font-size: 0.875rem;",
+  "Depoimento Cesar Augusto 008": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; text-align: left; padding: 1.4rem;",
+  "Depoimento texto 009": "color: #EFE6D8; font-size: 1rem; line-height: 1.6;",
+  "Depoimento nome 010": "color: #FFE27A; font-size: 0.875rem;",
+  "Depoimentos nota 011": "color: #BFB09C; font-size: 0.8rem;",
+  "Para quem é 012": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #F7F0E4;",
+  "Para quem miolo 013": "display: flex; flex-direction: column; align-items: center; gap: 1.1rem; max-width: 980px; margin: 0 auto; padding: 0; text-align: center;",
+  "Título 014": "color: #24170D; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;",
+  "Para quem grade 015": "display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); grid-template-rows: auto; gap: 1rem; width: 100%; padding: 0; margin-top: 0.75rem;",
+  "É para você 016": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.5rem; background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 12px; text-align: left; gap: 0.6rem;",
+  "Item da lista 017": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 018": "flex: 0 0 auto; color: #1E8A4A; font-size: 1rem; line-height: 1.5;",
+  "Item texto 019": "color: #24170D; font-size: 0.95rem; line-height: 1.5;",
+  "Item da lista 020": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 021": "flex: 0 0 auto; color: #1E8A4A; font-size: 1rem; line-height: 1.5;",
+  "Item texto 022": "color: #24170D; font-size: 0.95rem; line-height: 1.5;",
+  "Item da lista 023": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 024": "flex: 0 0 auto; color: #1E8A4A; font-size: 1rem; line-height: 1.5;",
+  "Item texto 025": "color: #24170D; font-size: 0.95rem; line-height: 1.5;",
+  "Item da lista 026": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 027": "flex: 0 0 auto; color: #1E8A4A; font-size: 1rem; line-height: 1.5;",
+  "Item texto 028": "color: #24170D; font-size: 0.95rem; line-height: 1.5;",
+  "Item da lista 029": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 030": "flex: 0 0 auto; color: #1E8A4A; font-size: 1rem; line-height: 1.5;",
+  "Item texto 031": "color: #24170D; font-size: 0.95rem; line-height: 1.5;",
+  "Não é para você se: 032": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.5rem; background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 12px; text-align: left; gap: 0.6rem;",
+  "Lista título 033": "color: #24170D; font-size: 1rem;",
+  "Item da lista 034": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 035": "flex: 0 0 auto; color: #6A5A49; font-size: 1rem; line-height: 1.5;",
+  "Item texto 036": "color: #6A5A49; font-size: 0.95rem; line-height: 1.5;",
+  "Item da lista 037": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 038": "flex: 0 0 auto; color: #6A5A49; font-size: 1rem; line-height: 1.5;",
+  "Item texto 039": "color: #6A5A49; font-size: 0.95rem; line-height: 1.5;",
+  "Item da lista 040": "display: flex; flex-direction: row; gap: 0.6rem; padding: 0; align-items: flex-start;",
+  "Marca 041": "flex: 0 0 auto; color: #6A5A49; font-size: 1rem; line-height: 1.5;",
+  "Item texto 042": "color: #6A5A49; font-size: 0.95rem; line-height: 1.5;",
+  "Quem fez 043": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #1F140C;",
+  "Quem fez grade 044": "display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); grid-template-rows: auto; gap: 1rem; width: 100%; padding: 0; align-items: center; max-width: 920px; margin: 0 auto; gap: clamp(1.5rem, 4vw, 2.75rem);",
+  "Foto Richard e Tamires 045": "display: block; width: 100%; max-width: 320px; height: auto; margin: 0 auto; border-radius: 14px;",
+  "Quem fez texto 046": "display: flex; flex-direction: column; gap: 0.85rem; padding: 0; text-align: left;",
+  "Título 047": "color: #FFFFFF; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;",
+  "Texto 048": "color: #EFE6D8; font-size: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem); line-height: 1.6;",
+  "Texto 049": "color: #EFE6D8; font-size: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem); line-height: 1.6;",
+  "Perguntas 050": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #F7F0E4;",
+  "Perguntas miolo 051": "display: flex; flex-direction: column; align-items: center; gap: 1.1rem; max-width: 720px; margin: 0 auto; padding: 0; text-align: center;",
+  "Título 052": "color: #24170D; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;",
+  "FAQ 053": "width: 100%; gap: 0.6rem; margin-top: 0.75rem; text-align: left;",
+  "Pergunta 1 054": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 1 cabeçalho 055": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 1 texto 057": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 1 seta 058": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 1 seta ícone 059": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 1 resposta 060": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 1 061": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 2 062": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 2 cabeçalho 063": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 2 texto 065": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 2 seta 066": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 2 seta ícone 067": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 2 resposta 068": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 2 069": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 3 070": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 3 cabeçalho 071": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 3 texto 073": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 3 seta 074": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 3 seta ícone 075": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 3 resposta 076": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 3 077": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 4 078": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 4 cabeçalho 079": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 4 texto 081": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 4 seta 082": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 4 seta ícone 083": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 4 resposta 084": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 4 085": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 5 086": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 5 cabeçalho 087": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 5 texto 089": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 5 seta 090": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 5 seta ícone 091": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 5 resposta 092": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 5 093": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 6 094": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 6 cabeçalho 095": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 6 texto 097": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 6 seta 098": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 6 seta ícone 099": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 6 resposta 100": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 6 101": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 7 102": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 7 cabeçalho 103": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 7 texto 105": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 7 seta 106": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 7 seta ícone 107": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 7 resposta 108": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 7 109": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 8 110": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 8 cabeçalho 111": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 8 texto 113": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 8 seta 114": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 8 seta ícone 115": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 8 resposta 116": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 8 117": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Pergunta 9 118": "background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 10px;",
+  "Pergunta 9 cabeçalho 119": "padding: 1rem 1.1rem; gap: 1rem;",
+  "Pergunta 9 texto 121": "color: #24170D; font-size: 0.95rem; line-height: 1.4; cursor: pointer;",
+  "Pergunta 9 seta 122": "width: 1rem; height: 1rem; color: #1E8A4A;",
+  "Pergunta 9 seta ícone 123": "width: 0.85rem; height: 0.85rem; color: #1E8A4A;",
+  "Pergunta 9 resposta 124": "padding: 0 1.1rem 1.1rem;",
+  "Resposta 9 125": "color: #6A5A49; font-size: 0.95rem; line-height: 1.6;",
+  "Aviso 126": "color: #6A5A49; font-size: 0.8rem; line-height: 1.6; text-align: left; margin-top: 0.5rem;",
+  "Fecho 127": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #1F140C;",
+  "Fecho miolo 128": "display: flex; flex-direction: column; align-items: center; gap: 1.1rem; max-width: 640px; margin: 0 auto; padding: 0; text-align: center;",
+  "Título 129": "color: #FFFFFF; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;",
+  "Pergunta honesta 130": "color: #EFE6D8; font-size: 1.05rem; line-height: 1.5;",
+  "Pergunta honesta 131": "color: #EFE6D8; font-size: 1.05rem; line-height: 1.5;",
+  "Pergunta honesta 132": "color: #EFE6D8; font-size: 1.05rem; line-height: 1.5;",
+  "Botão final 133": "display: block; width: min(100%, 32rem); padding: 1.1rem 1.25rem; border-radius: 10px; background-color: #1E8A4A; color: #FFFFFF; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem); font-weight: 800; line-height: 1.2; letter-spacing: 0.01em; text-align: center; transition: background-color 0.15s; &:hover { background-color: #166F3A; } margin-top: 0.75rem;",
+  "Sob o botão final 134": "color: #BFB09C; font-size: 0.85rem;",
+  "Rodapé 135": "display: block; padding: 1.75rem 1.25rem 2.5rem; background-color: #2B1D12; text-align: center;",
+  "Copyright 136": "color: #BFB09C; font-size: 0.8rem;",
+  "Barra fixa 137": "display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.6rem 0.9rem; background-color: #1F140C;",
+  "Barra preço 138": "color: #FFFFFF; font-size: 0.8rem; line-height: 1.3;",
+  "Botão barra 139": "display: block; width: min(100%, 32rem); padding: 1.1rem 1.25rem; border-radius: 10px; background-color: #1E8A4A; color: #FFFFFF; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem); font-weight: 800; line-height: 1.2; letter-spacing: 0.01em; text-align: center; transition: background-color 0.15s; &:hover { background-color: #166F3A; } width: auto; padding: 0.75rem 1.1rem; font-size: 0.95rem;"
+ }
+}

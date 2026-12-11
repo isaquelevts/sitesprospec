@@ -1,0 +1,235 @@
+{
+ "xml_structure": "<e-div-block configuration-id=\"Calculadora 001\"><e-grid configuration-id=\"Calculadora grade 002\"><e-flexbox configuration-id=\"Calculadora texto 003\"><e-heading configuration-id=\"Título 004\"/><e-paragraph configuration-id=\"Texto 005\"/></e-flexbox><e-div-block configuration-id=\"Lugar da calculadora 006\"></e-div-block></e-grid></e-div-block><e-div-block configuration-id=\"Campos amarelos 007\"><e-flexbox configuration-id=\"Campos miolo 008\"><e-heading configuration-id=\"Título 009\"/><e-grid configuration-id=\"Facilidades 010\"><e-flexbox configuration-id=\"Sem saber Excel 011\"><e-paragraph configuration-id=\"Facilidade título 012\"/><e-paragraph configuration-id=\"Facilidade texto 013\"/></e-flexbox><e-flexbox configuration-id=\"Regras da Caixa 014\"><e-paragraph configuration-id=\"Facilidade título 015\"/><e-paragraph configuration-id=\"Facilidade texto 016\"/></e-flexbox><e-flexbox configuration-id=\"Vídeo em cada planilha 017\"><e-paragraph configuration-id=\"Facilidade título 018\"/><e-paragraph configuration-id=\"Facilidade texto 019\"/></e-flexbox></e-grid><e-grid configuration-id=\"Comparação 020\"><e-flexbox configuration-id=\"O que o banco mostra 021\"><e-paragraph configuration-id=\"Selo banco 022\"/><e-paragraph configuration-id=\"Banco texto 023\"/></e-flexbox><e-flexbox configuration-id=\"O que o kit mostra 024\"><e-paragraph configuration-id=\"Selo kit 025\"/><e-paragraph configuration-id=\"Kit texto 026\"/></e-flexbox></e-grid><e-paragraph configuration-id=\"Legenda 027\"/></e-flexbox></e-div-block><e-div-block configuration-id=\"Oferta 028\"><e-flexbox configuration-id=\"Cartão da oferta 029\"><e-paragraph configuration-id=\"Nome do kit 030\"/><e-heading configuration-id=\"Título 031\"/><e-flexbox configuration-id=\"Item 032\"><e-flexbox configuration-id=\"Item textos 033\"><e-paragraph configuration-id=\"Item título 034\"/><e-paragraph configuration-id=\"Item descrição 035\"/></e-flexbox><e-paragraph configuration-id=\"Item valor 036\"/></e-flexbox><e-flexbox configuration-id=\"Item 037\"><e-flexbox configuration-id=\"Item textos 038\"><e-paragraph configuration-id=\"Item título 039\"/><e-paragraph configuration-id=\"Item descrição 040\"/></e-flexbox><e-paragraph configuration-id=\"Item valor 041\"/></e-flexbox><e-flexbox configuration-id=\"Item 042\"><e-flexbox configuration-id=\"Item textos 043\"><e-paragraph configuration-id=\"Item título 044\"/><e-paragraph configuration-id=\"Item descrição 045\"/></e-flexbox><e-paragraph configuration-id=\"Item valor 046\"/></e-flexbox><e-flexbox configuration-id=\"Item 047\"><e-flexbox configuration-id=\"Item textos 048\"><e-paragraph configuration-id=\"Item título 049\"/><e-paragraph configuration-id=\"Item descrição 050\"/></e-flexbox><e-paragraph configuration-id=\"Item valor 051\"/></e-flexbox><e-flexbox configuration-id=\"Item 052\"><e-flexbox configuration-id=\"Item textos 053\"><e-paragraph configuration-id=\"Item título 054\"/></e-flexbox><e-paragraph configuration-id=\"Item valor 055\"/></e-flexbox><e-paragraph configuration-id=\"Preço de 056\"/><e-paragraph configuration-id=\"Preço por 057\"/><e-paragraph configuration-id=\"Preço forma 058\"/><e-button configuration-id=\"Botão oferta 059\"/><e-paragraph configuration-id=\"Sob o botão 060\"/><e-flexbox configuration-id=\"Garantia 061\"><e-paragraph configuration-id=\"Selo garantia 062\"/><e-paragraph configuration-id=\"Garantia texto 063\"/></e-flexbox></e-flexbox></e-div-block>",
+ "element_config": {
+  "Calculadora 001": {
+   "tag": "section"
+  },
+  "Título 004": {
+   "tag": "h2",
+   "title": "Em quanto tempo você junta a entrada?"
+  },
+  "Texto 005": {
+   "tag": "p",
+   "paragraph": "Mexa nos valores e veja o prazo mudar. A planilha de Controle Pessoal faz essa conta com os seus números de verdade, somando entrada, ITBI e escritura."
+  },
+  "Lugar da calculadora 006": {
+   "tag": "article"
+  },
+  "Campos amarelos 007": {
+   "tag": "section"
+  },
+  "Título 009": {
+   "tag": "h2",
+   "title": "Basta preencher os <em>campos amarelos</em>. Em 5 minutos, a conta está pronta."
+  },
+  "Facilidade título 012": {
+   "tag": "p",
+   "paragraph": "<strong>Sem saber Excel</strong>"
+  },
+  "Facilidade texto 013": {
+   "tag": "p",
+   "paragraph": "Você só digita nos campos amarelos. O resto está travado e calcula sozinho."
+  },
+  "Facilidade título 015": {
+   "tag": "p",
+   "paragraph": "<strong>Regras da Caixa</strong>"
+  },
+  "Facilidade texto 016": {
+   "tag": "p",
+   "paragraph": "O cálculo segue as regras do Minha Casa Minha Vida e do SBPE."
+  },
+  "Facilidade título 018": {
+   "tag": "p",
+   "paragraph": "<strong>Vídeo em cada planilha</strong>"
+  },
+  "Facilidade texto 019": {
+   "tag": "p",
+   "paragraph": "Um tutorial mostra o que vai em cada campo."
+  },
+  "Selo banco 022": {
+   "tag": "p",
+   "paragraph": "O que o banco te mostra"
+  },
+  "Banco texto 023": {
+   "tag": "p",
+   "paragraph": "Parcela de <strong>R$&nbsp;4.000 por mês</strong>, a partir das chaves."
+  },
+  "Selo kit 025": {
+   "tag": "p",
+   "paragraph": "O que o kit te mostra"
+  },
+  "Kit texto 026": {
+   "tag": "p",
+   "paragraph": "<strong>R$&nbsp;150.000 saindo do seu bolso</strong> antes da primeira parcela, mais juros de obra de <strong>R$&nbsp;400 a R$&nbsp;1.600 por mês</strong> durante a construção."
+  },
+  "Legenda 027": {
+   "tag": "p",
+   "paragraph": "Valores de exemplo de uma simulação feita no kit. Os seus números mudam conforme a sua renda e o seu imóvel."
+  },
+  "Oferta 028": {
+   "tag": "section",
+   "_cssid": "oferta"
+  },
+  "Nome do kit 030": {
+   "tag": "p",
+   "paragraph": "Kit Financeiro DOBRA"
+  },
+  "Título 031": {
+   "tag": "h2",
+   "title": "Sistema de Blindagem Financeira da Obra"
+  },
+  "Item título 034": {
+   "tag": "p",
+   "paragraph": "<strong>Planilha 1: Controle Pessoal &amp; Meta de Entrada</strong>"
+  },
+  "Item descrição 035": {
+   "tag": "p",
+   "paragraph": "Quanto guardar por mês e em quantos meses você junta entrada, ITBI e escritura."
+  },
+  "Item valor 036": {
+   "tag": "p",
+   "paragraph": "<s>R$&nbsp;47</s>"
+  },
+  "Item título 039": {
+   "tag": "p",
+   "paragraph": "<strong>Planilha 2: Simulador de Financiamento MCMV/SBPE &amp; Capacidade de m²</strong>"
+  },
+  "Item descrição 040": {
+   "tag": "p",
+   "paragraph": "Parcela máxima pela sua renda, quanto financia, quanto vai para o lote e quantos m² cabem."
+  },
+  "Item valor 041": {
+   "tag": "p",
+   "paragraph": "<s>R$&nbsp;67</s>"
+  },
+  "Item título 044": {
+   "tag": "p",
+   "paragraph": "<strong>Planilha 3: Fluxo de Caixa, Juros de Obra e Taxas Ocultas</strong>"
+  },
+  "Item descrição 045": {
+   "tag": "p",
+   "paragraph": "Mês a mês até as chaves: liberação por etapa, juros de obra, ITBI, registro, habite-se e INSS."
+  },
+  "Item valor 046": {
+   "tag": "p",
+   "paragraph": "<s>R$&nbsp;97</s>"
+  },
+  "Item título 049": {
+   "tag": "p",
+   "paragraph": "<strong>Bônus: Mini-guia/Checklist de Taxas Cartorárias e Bancárias</strong>"
+  },
+  "Item descrição 050": {
+   "tag": "p",
+   "paragraph": "ITBI, escritura, INSS da obra e habite-se: o que pagar, quando e para quem."
+  },
+  "Item valor 051": {
+   "tag": "p",
+   "paragraph": "<s>R$&nbsp;37</s>"
+  },
+  "Item título 054": {
+   "tag": "p",
+   "paragraph": "<strong>Tutoriais em vídeo de cada planilha</strong>"
+  },
+  "Item valor 055": {
+   "tag": "p",
+   "paragraph": "incluso"
+  },
+  "Preço de 056": {
+   "tag": "p",
+   "paragraph": "De <s>R$&nbsp;248,00</s> por"
+  },
+  "Preço por 057": {
+   "tag": "p",
+   "paragraph": "R$&nbsp;67,00"
+  },
+  "Preço forma 058": {
+   "tag": "p",
+   "paragraph": "à vista no Pix ou 12x de R$&nbsp;6,93"
+  },
+  "Botão oferta 059": {
+   "text": "QUERO MINHAS 3 PLANILHAS",
+   "link": {
+    "destination": "https://pay.hotmart.com/D108468549S?checkoutMode=10&xcod=b-oferta",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  },
+  "Sob o botão 060": {
+   "tag": "p",
+   "paragraph": "Pagamento seguro pela Hotmart • Pagamento único, sem mensalidade"
+  },
+  "Selo garantia 062": {
+   "tag": "p",
+   "paragraph": "<strong>7</strong><br>DIAS"
+  },
+  "Garantia texto 063": {
+   "tag": "p",
+   "paragraph": "<strong>Garantia prática.</strong> Teste com os números do seu lote e da sua renda. Se em 10 minutos você não descobrir quanto vai gastar de verdade até pegar as chaves, devolvemos 100% do seu dinheiro em até 7 dias, pela própria Hotmart."
+  }
+ },
+ "style": {
+  "Calculadora 001": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #F7F0E4;",
+  "Calculadora grade 002": "display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); grid-template-rows: auto; gap: 1rem; width: 100%; padding: 0; align-items: center; max-width: 980px; margin: 0 auto; gap: clamp(1.5rem, 3vw, 3rem);",
+  "Calculadora texto 003": "display: flex; flex-direction: column; gap: 0.75rem; padding: 0; text-align: left;",
+  "Título 004": "color: #24170D; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;",
+  "Texto 005": "color: #6A5A49; font-size: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem); line-height: 1.6;",
+  "Lugar da calculadora 006": "display: block; padding: 0;",
+  "Campos amarelos 007": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #1F140C;",
+  "Campos miolo 008": "display: flex; flex-direction: column; align-items: center; gap: 1.1rem; max-width: 980px; margin: 0 auto; padding: 0; text-align: center;",
+  "Título 009": "color: #FFFFFF; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em; max-width: 760px;",
+  "Facilidades 010": "display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); grid-template-rows: auto; gap: 1rem; width: 100%; padding: 0; margin-top: 0.75rem;",
+  "Sem saber Excel 011": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; text-align: left;",
+  "Facilidade título 012": "color: #FFFFFF; font-size: 1.05rem; line-height: 1.4;",
+  "Facilidade texto 013": "color: #EFE6D8; font-size: 0.95rem; line-height: 1.5;",
+  "Regras da Caixa 014": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; text-align: left;",
+  "Facilidade título 015": "color: #FFFFFF; font-size: 1.05rem; line-height: 1.4;",
+  "Facilidade texto 016": "color: #EFE6D8; font-size: 0.95rem; line-height: 1.5;",
+  "Vídeo em cada planilha 017": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; text-align: left;",
+  "Facilidade título 018": "color: #FFFFFF; font-size: 1.05rem; line-height: 1.4;",
+  "Facilidade texto 019": "color: #EFE6D8; font-size: 0.95rem; line-height: 1.5;",
+  "Comparação 020": "display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); grid-template-rows: auto; gap: 1rem; width: 100%; padding: 0; margin-top: 1.25rem;",
+  "O que o banco mostra 021": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; text-align: left; padding: 1.4rem;",
+  "Selo banco 022": "align-self: flex-start; padding: 0.15rem 0.65rem; border-radius: 100px; background-color: #B9472F; color: #FFFFFF; font-size: 0.75rem; font-weight: 700;",
+  "Banco texto 023": "color: #EFE6D8; font-size: 1.05rem; line-height: 1.5;",
+  "O que o kit mostra 024": "display: flex; flex-direction: column; gap: 0.5rem; padding: 1.5rem; background-color: #FFFFFF; border: 1px solid rgba(36,23,13,0.14); border-radius: 12px; text-align: left; padding: 1.4rem;",
+  "Selo kit 025": "align-self: flex-start; padding: 0.15rem 0.65rem; border-radius: 100px; background-color: #1E8A4A; color: #FFFFFF; font-size: 0.75rem; font-weight: 700;",
+  "Kit texto 026": "color: #24170D; font-size: 1.05rem; line-height: 1.5;",
+  "Legenda 027": "color: #BFB09C; font-size: 0.8rem; line-height: 1.5;",
+  "Oferta 028": "display: block; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) clamp(1.1rem, 0.9rem + 1vw, 1.5rem); background-color: #F7F0E4;",
+  "Cartão da oferta 029": "display: flex; flex-direction: column; gap: 0; width: 100%; max-width: 680px; margin: 0 auto; padding: clamp(1.5rem, 4vw, 2.25rem) clamp(1.1rem, 4vw, 2rem); background-color: #FFFFFF; border-radius: 16px; box-shadow: 0 24px 60px rgba(36,23,13,0.12);",
+  "Nome do kit 030": "color: #6A5A49; font-size: 0.9rem; font-weight: 700; text-align: center;",
+  "Título 031": "color: #24170D; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.25rem); line-height: 1.2; font-weight: 800; letter-spacing: -0.02em; text-align: center; margin-top: 0.3rem;",
+  "Item 032": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid rgba(36,23,13,0.14); margin-top: 0.9rem;",
+  "Item textos 033": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Item título 034": "color: #24170D; font-size: 0.95rem; line-height: 1.4;",
+  "Item descrição 035": "color: #6A5A49; font-size: 0.85rem; line-height: 1.5;",
+  "Item valor 036": "color: #6A5A49; font-size: 0.95rem; font-weight: 700; white-space: nowrap;",
+  "Item 037": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid rgba(36,23,13,0.14);",
+  "Item textos 038": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Item título 039": "color: #24170D; font-size: 0.95rem; line-height: 1.4;",
+  "Item descrição 040": "color: #6A5A49; font-size: 0.85rem; line-height: 1.5;",
+  "Item valor 041": "color: #6A5A49; font-size: 0.95rem; font-weight: 700; white-space: nowrap;",
+  "Item 042": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid rgba(36,23,13,0.14);",
+  "Item textos 043": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Item título 044": "color: #24170D; font-size: 0.95rem; line-height: 1.4;",
+  "Item descrição 045": "color: #6A5A49; font-size: 0.85rem; line-height: 1.5;",
+  "Item valor 046": "color: #6A5A49; font-size: 0.95rem; font-weight: 700; white-space: nowrap;",
+  "Item 047": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid rgba(36,23,13,0.14);",
+  "Item textos 048": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Item título 049": "color: #24170D; font-size: 0.95rem; line-height: 1.4;",
+  "Item descrição 050": "color: #6A5A49; font-size: 0.85rem; line-height: 1.5;",
+  "Item valor 051": "color: #6A5A49; font-size: 0.95rem; font-weight: 700; white-space: nowrap;",
+  "Item 052": "display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid rgba(36,23,13,0.14);",
+  "Item textos 053": "display: flex; flex-direction: column; gap: 0.2rem; padding: 0;",
+  "Item título 054": "color: #24170D; font-size: 0.95rem; line-height: 1.4;",
+  "Item valor 055": "color: #166F3A; font-size: 0.95rem; font-weight: 700; white-space: nowrap;",
+  "Preço de 056": "color: #6A5A49; font-size: 1rem; text-align: center; margin-top: 1.25rem;",
+  "Preço por 057": "color: #24170D; font-size: clamp(2.8rem, 2rem + 3vw, 3.9rem); line-height: 1.05; font-weight: 800; letter-spacing: -0.03em; text-align: center;",
+  "Preço forma 058": "color: #24170D; font-size: 1rem; font-weight: 600; text-align: center; margin-top: 0.2rem;",
+  "Botão oferta 059": "display: block; width: min(100%, 32rem); padding: 1.1rem 1.25rem; border-radius: 10px; background-color: #1E8A4A; color: #FFFFFF; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem); font-weight: 800; line-height: 1.2; letter-spacing: 0.01em; text-align: center; transition: background-color 0.15s; &:hover { background-color: #166F3A; } width: 100%; margin: 1.25rem auto 0;",
+  "Sob o botão 060": "color: #6A5A49; font-size: 0.8rem; text-align: center; margin-top: 0.6rem;",
+  "Garantia 061": "display: flex; flex-direction: row; align-items: flex-start; gap: 0.9rem; margin-top: 1.25rem; padding: 1rem; border-radius: 12px; background-color: #F7F0E4;",
+  "Selo garantia 062": "flex: 0 0 auto; width: 3.2rem; height: 3.2rem; padding-top: 0.45rem; border-radius: 50%; background-color: #1E8A4A; color: #FFFFFF; font-size: 0.6rem; line-height: 1.1; text-align: center;",
+  "Garantia texto 063": "color: #24170D; font-size: 0.9rem; line-height: 1.55;"
+ }
+}

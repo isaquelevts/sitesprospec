@@ -1,0 +1,153 @@
+{
+ "xml_structure": "<e-div-block configuration-id=\"Topo 001\"><e-flexbox configuration-id=\"Topo miolo 002\"><e-paragraph configuration-id=\"Apoio 003\"/><e-heading configuration-id=\"Título principal 004\"/><e-paragraph configuration-id=\"Subtítulo 005\"/><e-div-block configuration-id=\"Demonstração 006\"><e-flexbox configuration-id=\"Demo topo 007\"><e-paragraph configuration-id=\"Demo nome 008\"/><e-paragraph configuration-id=\"Demo exemplo 009\"/></e-flexbox><e-flexbox configuration-id=\"Demo linha 1 010\"><e-paragraph configuration-id=\"Demo rótulo 1 011\"/><e-paragraph configuration-id=\"Demo campo amarelo 012\"/></e-flexbox><e-flexbox configuration-id=\"Demo linha 2 013\"><e-paragraph configuration-id=\"Demo rótulo 2 014\"/><e-paragraph configuration-id=\"Demo valor 2 015\"/></e-flexbox><e-flexbox configuration-id=\"Demo linha 3 016\"><e-paragraph configuration-id=\"Demo rótulo 3 017\"/><e-paragraph configuration-id=\"Demo valor 3 018\"/></e-flexbox><e-flexbox configuration-id=\"Demo linha 4 019\"><e-paragraph configuration-id=\"Demo rótulo 4 020\"/><e-paragraph configuration-id=\"Demo valor 4 021\"/></e-flexbox><e-flexbox configuration-id=\"Demo linha 5 022\"><e-paragraph configuration-id=\"Demo rótulo 5 023\"/><e-paragraph configuration-id=\"Demo valor 5 024\"/></e-flexbox><e-flexbox configuration-id=\"Demo linha 6 025\"><e-paragraph configuration-id=\"Demo rótulo 6 026\"/><e-paragraph configuration-id=\"Demo valor 6 027\"/></e-flexbox><e-paragraph configuration-id=\"Demo nota 028\"/></e-div-block><e-button configuration-id=\"Botão topo 029\"/><e-paragraph configuration-id=\"Preço curto 030\"/><e-flexbox configuration-id=\"Autoridade 031\"><e-flexbox configuration-id=\"Autoridade quem 032\"><e-image configuration-id=\"Avatar 033\"/><e-paragraph configuration-id=\"Autoridade texto 034\"/></e-flexbox><e-paragraph configuration-id=\"Autoridade citação 035\"/><e-paragraph configuration-id=\"Autoridade nome 036\"/></e-flexbox></e-flexbox></e-div-block>",
+ "element_config": {
+  "Topo 001": {
+   "tag": "header"
+  },
+  "Apoio 003": {
+   "tag": "p",
+   "paragraph": "Para quem vai construir a primeira casa com financiamento"
+  },
+  "Título principal 004": {
+   "tag": "h1",
+   "title": "Os <em>custos ocultos que o banco não mostra</em> podem somar R$&nbsp;20 mil a R$&nbsp;50 mil na sua obra."
+  },
+  "Subtítulo 005": {
+   "tag": "p",
+   "paragraph": "Juros de obra, ITBI, registro e taxas do banco: simule tudo antes de financiar, em menos de 10 minutos, mesmo sem saber Excel."
+  },
+  "Demonstração 006": {
+   "tag": "aside"
+  },
+  "Demo nome 008": {
+   "tag": "p",
+   "paragraph": "Planejamento Financeiro"
+  },
+  "Demo exemplo 009": {
+   "tag": "p",
+   "paragraph": "Exemplo"
+  },
+  "Demo rótulo 1 011": {
+   "tag": "p",
+   "paragraph": "Renda mensal"
+  },
+  "Demo campo amarelo 012": {
+   "tag": "p",
+   "paragraph": "R$&nbsp;8.000"
+  },
+  "Demo rótulo 2 014": {
+   "tag": "p",
+   "paragraph": "Parcela máxima (MCMV)"
+  },
+  "Demo valor 2 015": {
+   "tag": "p",
+   "paragraph": "R$&nbsp;2.320"
+  },
+  "Demo rótulo 3 017": {
+   "tag": "p",
+   "paragraph": "Financiamento"
+  },
+  "Demo valor 3 018": {
+   "tag": "p",
+   "paragraph": "R$&nbsp;311.823"
+  },
+  "Demo rótulo 4 020": {
+   "tag": "p",
+   "paragraph": "Entrada necessária"
+  },
+  "Demo valor 4 021": {
+   "tag": "p",
+   "paragraph": "R$&nbsp;77.956"
+  },
+  "Demo rótulo 5 023": {
+   "tag": "p",
+   "paragraph": "Sobra para a obra"
+  },
+  "Demo valor 5 024": {
+   "tag": "p",
+   "paragraph": "R$&nbsp;272.845"
+  },
+  "Demo rótulo 6 026": {
+   "tag": "p",
+   "paragraph": "Casa que cabe"
+  },
+  "Demo valor 6 027": {
+   "tag": "p",
+   "paragraph": "109&nbsp;m²"
+  },
+  "Demo nota 028": {
+   "tag": "p",
+   "paragraph": "Você preenche o campo amarelo. A planilha faz o resto."
+  },
+  "Botão topo 029": {
+   "text": "QUERO MINHAS 3 PLANILHAS",
+   "link": {
+    "destination": "https://pay.hotmart.com/D108468549S?checkoutMode=10&xcod=b-topo",
+    "isTargetBlank": false,
+    "tag": "a"
+   }
+  },
+  "Preço curto 030": {
+   "tag": "p",
+   "paragraph": "<strong>R$&nbsp;67</strong> · acesso imediato · garantia de 7 dias"
+  },
+  "Avatar 033": {
+   "image": {
+    "src": {
+     "id": 2545
+    },
+    "size": "thumbnail"
+   }
+  },
+  "Autoridade texto 034": {
+   "tag": "p",
+   "paragraph": "<strong>Criado por Richard e Tamires</strong><br>+100 obras acompanhadas do lote à entrega"
+  },
+  "Autoridade citação 035": {
+   "tag": "p",
+   "paragraph": "<em>\"Hoje temos o lote e estamos prestes a iniciar nossa obra, tudo com planejamento e previsibilidade.\"</em>"
+  },
+  "Autoridade nome 036": {
+   "tag": "p",
+   "paragraph": "Wagner S., cliente de obra"
+  }
+ },
+ "style": {
+  "Topo 001": "display: block; padding: clamp(1.75rem, 1rem + 3vw, 4rem) clamp(1rem, 0.8rem + 1vw, 1.5rem) clamp(2.75rem, 2rem + 3vw, 5rem); background-color: #1F140C; background-image: radial-gradient(120% 60% at 50% 0%, #33241A 0%, #1F140C 70%);",
+  "Topo miolo 002": "display: flex; flex-direction: column; align-items: center; gap: 0.9rem; max-width: 720px; margin: 0 auto; padding: 0; text-align: center;",
+  "Apoio 003": "color: #FFE27A; font-size: 0.8125rem; font-weight: 700; line-height: 1.4;",
+  "Título principal 004": "color: #FFFFFF; font-size: clamp(1.65rem, 1rem + 3vw, 2.9rem); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;",
+  "Subtítulo 005": "color: #EFE6D8; font-size: clamp(0.98rem, 0.9rem + 0.4vw, 1.15rem); line-height: 1.5; max-width: 640px;",
+  "Demonstração 006": "display: flex; flex-direction: column; width: 100%; max-width: 520px; padding: 0; margin-top: 0.4rem; border-radius: 12px; overflow: hidden; background-color: #FFFFFF; box-shadow: 0 18px 40px rgba(0,0,0,0.35); text-align: left;",
+  "Demo topo 007": "display: flex; flex-direction: row; justify-content: space-between; gap: 0.75rem; padding: 0.5rem 0.85rem; background-color: #1E6B3F;",
+  "Demo nome 008": "color: #FFFFFF; font-size: 0.8rem; font-weight: 700;",
+  "Demo exemplo 009": "color: #FFFFFF; font-size: 0.8rem; opacity: 0.85;",
+  "Demo linha 1 010": "display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.45rem 0.85rem; border-top: 1px solid #ECECEC;",
+  "Demo rótulo 1 011": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4;",
+  "Demo campo amarelo 012": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4; font-weight: 700; white-space: nowrap; min-width: 6.2rem; padding: 0.05rem 0.5rem; background-color: #FFE27A; border: 1.5px solid #E5C34A; border-radius: 4px; text-align: right;",
+  "Demo linha 2 013": "display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.45rem 0.85rem; border-top: 1px solid #ECECEC;",
+  "Demo rótulo 2 014": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4;",
+  "Demo valor 2 015": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4; font-weight: 700; white-space: nowrap;",
+  "Demo linha 3 016": "display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.45rem 0.85rem; border-top: 1px solid #ECECEC;",
+  "Demo rótulo 3 017": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4;",
+  "Demo valor 3 018": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4; font-weight: 700; white-space: nowrap;",
+  "Demo linha 4 019": "display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.45rem 0.85rem; border-top: 1px solid #ECECEC;",
+  "Demo rótulo 4 020": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4;",
+  "Demo valor 4 021": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4; font-weight: 700; white-space: nowrap;",
+  "Demo linha 5 022": "display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.45rem 0.85rem; border-top: 1px solid #ECECEC;",
+  "Demo rótulo 5 023": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4;",
+  "Demo valor 5 024": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4; font-weight: 700; white-space: nowrap;",
+  "Demo linha 6 025": "display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.45rem 0.85rem; border-top: 1px solid #ECECEC; background-color: #F1F8F3;",
+  "Demo rótulo 6 026": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4;",
+  "Demo valor 6 027": "color: #1D1D1D; font-size: 0.9rem; line-height: 1.4; font-weight: 700; white-space: nowrap; color: #166F3A; font-size: 1.05rem;",
+  "Demo nota 028": "color: #6F6F6F; font-size: 0.75rem; padding: 0.4rem 0.85rem; border-top: 1px solid #ECECEC;",
+  "Botão topo 029": "display: block; width: min(100%, 32rem); padding: 1.1rem 1.25rem; border-radius: 10px; background-color: #1E8A4A; color: #FFFFFF; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem); font-weight: 800; line-height: 1.2; letter-spacing: 0.01em; text-align: center; transition: background-color 0.15s; &:hover { background-color: #166F3A; } margin-top: 0.6rem;",
+  "Preço curto 030": "color: #EFE6D8; font-size: 0.95rem; line-height: 1.5;",
+  "Autoridade 031": "display: flex; flex-direction: column; gap: 0.6rem; width: 100%; max-width: 560px; margin-top: 1rem; padding: 1rem 1.1rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; text-align: left;",
+  "Autoridade quem 032": "display: flex; flex-direction: row; align-items: center; gap: 0.75rem; padding: 0;",
+  "Avatar 033": "display: block; flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: 50% 25%;",
+  "Autoridade texto 034": "color: #BFB09C; font-size: 0.85rem; line-height: 1.4;",
+  "Autoridade citação 035": "color: #EFE6D8; font-size: 0.9rem; line-height: 1.55;",
+  "Autoridade nome 036": "color: #BFB09C; font-size: 0.8rem;"
+ }
+}

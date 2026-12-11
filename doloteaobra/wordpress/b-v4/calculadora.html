@@ -1,0 +1,82 @@
+<!-- Widget HTML da página B V4 (dentro do bloco "Lugar da calculadora").
+     Calculadora de tempo para juntar a entrada, barra fixa do celular e repasse das UTMs para o checkout.
+     É o único script da página; o resto é atômico. -->
+<style>
+  .kb-sim { padding: 1.4rem 1.2rem; border: 1px solid rgba(36,23,13,.14); border-radius: 14px; background: #fff; font-family: 'Inter DOBRA', 'Inter DOBRA Reserva', Arial, sans-serif; color: #24170D; text-align: left; }
+  .kb-sim * { box-sizing: border-box; }
+  .kb-sim .campo + .campo { margin-top: 1.1rem; }
+  .kb-sim label { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin: 0; color: #6A5A49; font-size: .9rem; font-weight: 500; line-height: 1.4; }
+  .kb-sim output { flex: none; padding: 0 .5rem; border-radius: 4px; background: #FFE27A; color: #24170D; font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .kb-sim input[type=range] { display: block; width: 100%; margin: .7rem 0 0; accent-color: #1E8A4A; cursor: pointer; }
+  .kb-sim .resultado { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid rgba(36,23,13,.14); color: #6A5A49; font-size: .9rem; line-height: 1.5; }
+  .kb-sim .resultado strong { display: block; margin: .1rem 0; color: #166F3A; font-size: 2rem; line-height: 1.15; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .kb-sim .nota { margin: .75rem 0 0; color: #6A5A49; font-size: .75rem; line-height: 1.5; }
+</style>
+<div class="kb-sim">
+  <div class="campo">
+    <label for="sim-renda">Renda mensal <output id="sim-renda-out" for="sim-renda">R$ 6.000</output></label>
+    <input id="sim-renda" type="range" min="1000" max="30000" step="500" value="6000">
+  </div>
+  <div class="campo">
+    <label for="sim-guarda">Quanto consegue guardar por mês <output id="sim-guarda-out" for="sim-guarda">R$ 1.500</output></label>
+    <input id="sim-guarda" type="range" min="100" max="6000" step="100" value="1500">
+  </div>
+  <div class="campo">
+    <label for="sim-meta">Entrada + ITBI + escritura <output id="sim-meta-out" for="sim-meta">R$ 36.000</output></label>
+    <input id="sim-meta" type="range" min="5000" max="300000" step="1000" value="36000">
+  </div>
+  <div class="resultado" aria-live="polite">
+    <span>Tempo para juntar</span>
+    <strong id="sim-meses">24 meses</strong>
+    <span id="sim-detalhe">Cerca de 2 anos, guardando 25% da sua renda por mês.</span>
+  </div>
+  <p class="nota">Simulação simplificada, sem rendimentos, inflação ou variação de despesas.</p>
+</div>
+<script>
+  // Roda depois que a página inteira existe (o widget fica no meio da página; links e barra vêm depois dele).
+  document.addEventListener("DOMContentLoaded", () => {
+    // Calculadora: entrada + ITBI + escritura dividida pelo que a pessoa guarda por mês (nunca mais que a renda).
+    const renda = document.getElementById("sim-renda");
+    const guarda = document.getElementById("sim-guarda");
+    const meta = document.getElementById("sim-meta");
+    const dinheiro = (v) => "R$ " + Number(v).toLocaleString("pt-BR");
+    const atualizar = () => {
+      guarda.max = Math.min(6000, Number(renda.value));
+      const r = Number(renda.value), g = Number(guarda.value), m = Number(meta.value);
+      const meses = Math.ceil(m / g), anos = Math.floor(meses / 12), resto = meses % 12;
+      document.getElementById("sim-renda-out").textContent = dinheiro(r);
+      document.getElementById("sim-guarda-out").textContent = dinheiro(g);
+      document.getElementById("sim-meta-out").textContent = dinheiro(m);
+      document.getElementById("sim-meses").textContent = meses + (meses === 1 ? " mês" : " meses");
+      const tempo = anos ? `Cerca de ${anos} ${anos === 1 ? "ano" : "anos"}${resto ? ` e ${resto} ${resto === 1 ? "mês" : "meses"}` : ""}, ` : "";
+      const pct = Math.round((g / r) * 100) + "% da sua renda por mês.";
+      document.getElementById("sim-detalhe").textContent = tempo ? tempo + "guardando " + pct : "Guardando " + pct;
+    };
+    [renda, guarda, meta].forEach((i) => i.addEventListener("input", atualizar));
+
+    // Checkout: repassa as UTMs e o fbclid da visita, mantendo o xcod de cada botão (b-topo, b-oferta...).
+    // src e sck ficam com o Google Tag Manager do site.
+    const visita = new URLSearchParams(location.search);
+    document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach((a) => {
+      const destino = new URL(a.href);
+      ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid"].forEach((k) => {
+        if (visita.get(k)) destino.searchParams.set(k, visita.get(k));
+      });
+      if (visita.get("utm_content")) destino.searchParams.set("sck", visita.get("utm_content"));
+      a.href = destino.toString();
+    });
+
+    // Barra fixa do celular (<nav>): aparece depois que o botão do topo sai da tela; some na oferta e no fecho.
+    const barra = document.querySelector("nav.e-atomic-element, nav.elementor-element");
+    const topo = document.querySelector('a[href*="xcod=b-topo"]');
+    if (!barra || !topo || !("IntersectionObserver" in window)) return;
+    const estado = { passou: false, areas: new Set() };
+    const mostrar = () => barra.classList.toggle("is-on", estado.passou && estado.areas.size === 0);
+    new IntersectionObserver(([e]) => { estado.passou = !e.isIntersecting && e.boundingClientRect.top < 0; mostrar(); }).observe(topo);
+    const areas = new IntersectionObserver((es) => {
+      es.forEach((e) => (e.isIntersecting ? estado.areas.add(e.target) : estado.areas.delete(e.target)));
+      mostrar();
+    }, { rootMargin: "0px 0px 60px 0px" });
+    ["oferta", "fecho"].forEach((id) => { const el = document.getElementById(id); if (el) areas.observe(el); });
+  });
+</script>

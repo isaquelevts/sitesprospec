@@ -1,0 +1,92 @@
+/* CSS da página B V4 (Elementor → Configurações da página → CSS personalizado), página 2818.
+
+   Fonte: o inter.css local do Elementor aponta para o domínio antigo de testes; por isso a fonte tem nome próprio,
+   servida pelo domínio da marca (arquivo variável, um só para todos os pesos), com uma reserva Arial de mesmas
+   medidas para o texto não mudar de tamanho quando ela chega. */
+@font-face {
+  font-family: 'Inter DOBRA';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter DOBRA Topo';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: optional;
+  src: url(https://doloteaobra.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter DOBRA Reserva';
+  src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Roboto');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+.elementor-2818 .e-heading-base,
+.elementor-2818 .e-paragraph-base,
+.elementor-2818 .e-button-base {
+  font-family: 'Inter DOBRA', 'Inter DOBRA Reserva', Arial, sans-serif !important;
+}
+/* Primeira dobra com "optional": se a Inter não chegar a tempo, o topo fica na reserva e não é redesenhado (LCP no primeiro desenho). */
+.elementor-2818 header .e-heading-base,
+.elementor-2818 header .e-paragraph-base,
+.elementor-2818 header .e-button-base {
+  font-family: 'Inter DOBRA Topo', 'Inter DOBRA Reserva', Arial, sans-serif !important;
+}
+
+/* Destaque amarelo nos títulos (o V4 não guarda estilo inline nos <span>) */
+.elementor-2818 h1 em, .elementor-2818 h2 em {
+  font-style: normal; background: #FFE27A; color: #24170D; padding: 0 .18em; border-radius: 4px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.elementor-2818 p strong { font-weight: 800; }
+
+/* Demonstração do topo: o campo amarelo pisca e os resultados aparecem um a um, em loop. Só CSS.
+   Começa depois de 1,5 s, com tudo já visível antes (nada some no primeiro desenho). */
+@media (prefers-reduced-motion: no-preference) {
+  .elementor-2818 aside > :nth-child(2) > :last-child { animation: kb-campo 8s 1.5s infinite; }
+  .elementor-2818 aside > :nth-child(n+3):nth-child(-n+7) > :last-child { animation: kb-valor 8s infinite; }
+  .elementor-2818 aside > :nth-child(3) > :last-child { animation-delay: 1.5s; }
+  .elementor-2818 aside > :nth-child(4) > :last-child { animation-delay: 1.5s; }
+  .elementor-2818 aside > :nth-child(5) > :last-child { animation-delay: 1.5s; }
+  .elementor-2818 aside > :nth-child(6) > :last-child { animation-delay: 1.5s; }
+  .elementor-2818 aside > :nth-child(7) > :last-child { animation-delay: 1.5s; }
+  .elementor-2818 aside > :nth-child(3) > :last-child { animation-name: kb-valor-1; }
+  .elementor-2818 aside > :nth-child(4) > :last-child { animation-name: kb-valor-2; }
+  .elementor-2818 aside > :nth-child(5) > :last-child { animation-name: kb-valor-3; }
+  .elementor-2818 aside > :nth-child(6) > :last-child { animation-name: kb-valor-4; }
+  .elementor-2818 aside > :nth-child(7) > :last-child { animation-name: kb-valor-5; }
+}
+@keyframes kb-campo {
+  0%, 4% { box-shadow: 0 0 0 0 rgba(30,138,74,0); }
+  9% { box-shadow: 0 0 0 5px rgba(30,138,74,.35); }
+  16%, 100% { box-shadow: 0 0 0 0 rgba(30,138,74,0); }
+}
+@keyframes kb-valor-1 { 0%, 10% { opacity: .12; } 16%, 94% { opacity: 1; } 100% { opacity: .12; } }
+@keyframes kb-valor-2 { 0%, 15% { opacity: .12; } 21%, 94% { opacity: 1; } 100% { opacity: .12; } }
+@keyframes kb-valor-3 { 0%, 20% { opacity: .12; } 26%, 94% { opacity: 1; } 100% { opacity: .12; } }
+@keyframes kb-valor-4 { 0%, 25% { opacity: .12; } 31%, 94% { opacity: 1; } 100% { opacity: .12; } }
+@keyframes kb-valor-5 { 0%, 30% { opacity: .12; } 36%, 94% { opacity: 1; } 100% { opacity: .12; } }
+
+/* Celular: duas linhas da demonstração e a nota saem, para o botão caber na primeira tela */
+@media (max-width: 600px) {
+  .elementor-2818 aside > :nth-child(4),
+  .elementor-2818 aside > :nth-child(5),
+  .elementor-2818 aside > :nth-child(8) { display: none; }
+}
+
+/* Barra fixa do celular: aparece depois do botão do topo e some na oferta e no fecho (script do widget) */
+.elementor-2818 nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  padding-bottom: calc(.6rem + env(safe-area-inset-bottom)) !important;
+  box-shadow: 0 -8px 24px rgba(0,0,0,.25);
+  transform: translateY(110%); visibility: hidden; transition: transform .25s ease, visibility 0s linear .25s;
+}
+.elementor-2818 nav.is-on { transform: none; visibility: visible; transition: transform .25s ease; }
+@media (min-width: 761px) { .elementor-2818 nav { display: none !important; } }
+@media (max-width: 760px) { .elementor-2818 footer { padding-bottom: 5.5rem !important; } }
