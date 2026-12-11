@@ -87,9 +87,8 @@ class Parte:
 p1 = Parte()
 s = p1.abre("e-div-block", "Topo", (
     "display: block; padding: clamp(4.5rem, 3rem + 6vw, 7rem) clamp(1.25rem, 1rem + 1vw, 1.5rem) clamp(4rem, 3rem + 4vw, 6rem); background-color: #0F0F0F; "
-    "background-image: linear-gradient(180deg, rgba(15,15,15,0.72) 0%, rgba(15,15,15,0.92) 100%), "
-    "url(https://doloteaobra.com.br/wp-content/uploads/2026/07/section_dobra_1_retomada.webp); "
-    "background-size: cover; background-position: center;"),
+    # Sem foto de fundo: ela ficava quase toda coberta e era o "maior elemento" da tela, descoberta tarde (LCP).
+    "background-image: radial-gradient(120% 70% at 50% 0%, #2B2013 0%, #17120C 45%, #0F0F0F 100%);"),
     {"tag": "header"})
 p1.abre("e-flexbox", "Topo miolo", MIOLO)
 p1.rotulo("● Você assistiu à aula")
