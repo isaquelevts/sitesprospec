@@ -926,12 +926,11 @@
   // O Pixel da Meta: no WordPress ele já vem pelo Google Tag Manager do site, com o PageView.
   // A página só manda ViewContent e InitiateCheckout; o Pixel e o PageView daqui só entram se o site não tiver carregado nenhum.
   const META_PIXEL_ID = "822088457122587";
-  const GA4_ID = "";          // ex.: "G-XXXXXXXXXX"
   const CLARITY_ID = "";      // ex.: "abcd1234ef"
   const PRODUTO = { content_name: "Bússola Do Lote à Obra", content_ids: ["bussola"], content_type: "product", value: 59, currency: "BRL" };
 
   // ===== Rastreamento =====
-  const track = { meta() {}, ga() {} };
+  const track = { meta() {} };
   if (META_PIXEL_ID) {
     const PIXEL_ESPERA_MS = 4000;
     const pendentes = [];
@@ -952,17 +951,6 @@
       }
     }, 200);
   }
-  if (GA4_ID) {
-    const s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA4_ID;
-    document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { dataLayer.push(arguments); };
-    gtag("js", new Date());
-    gtag("config", GA4_ID);
-    track.ga = (event, data) => gtag("event", event, data);
-  }
   if (CLARITY_ID) {
     (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script",CLARITY_ID);
   }
@@ -974,17 +962,10 @@
       if (!entry.isIntersecting) return;
       viewObs.disconnect();
       track.meta("ViewContent", PRODUTO);
-      track.ga("view_item", { currency: "BRL", value: 59, items: [{ item_id: "bussola", item_name: PRODUTO.content_name, price: 59 }] });
     }, { threshold: 0.25 });
     viewObs.observe(ofertaEl);
   }
 
-  // Rolagem: 25, 50, 75 e 90% da página
-  const marcos = [25, 50, 75, 90];
-  addEventListener("scroll", () => {
-    const pct = (scrollY + innerHeight) / document.documentElement.scrollHeight * 100;
-    while (marcos.length && pct >= marcos[0]) track.ga("scroll_depth", { percent: marcos.shift() });
-  }, { passive: true });
 
   // ===== Checkout =====
   const withTracking = (url) => {
@@ -1005,10 +986,8 @@
     }
     link.addEventListener("click", () => {
       const posicao = link.dataset.position;
-      track.ga("cta_click", { position: posicao });
       if (!vaiAoCheckout) return;
       track.meta("InitiateCheckout", PRODUTO);
-      track.ga("begin_checkout", { currency: "BRL", value: 59, position: posicao, items: [{ item_id: "bussola", item_name: PRODUTO.content_name, price: 59 }] });
       const texto = link.textContent;
       link.textContent = "Abrindo o checkout";
       link.style.pointerEvents = "none";
@@ -1020,7 +999,6 @@
       const url = AVULSO_URLS[Number(link.dataset.avulso) - 1];
       if (url) {
         link.href = withTracking(url);
-        link.addEventListener("click", () => track.ga("cta_click", { position: "avulso_" + link.dataset.avulso }));
       } else link.closest("li").remove();
     });
     document.querySelector(".avulso").hidden = false;
@@ -1037,7 +1015,6 @@
       zoomImg.src = img.currentSrc || img.src;
       zoomImg.alt = img.alt;
       zoom.showModal();
-      track.ga("amostra_zoom", { pagina: btn.closest("figure").querySelector("figcaption").textContent });
     }));
     zoom.querySelector(".zoom__fechar").addEventListener("click", () => zoom.close());
     zoom.addEventListener("click", (e) => { if (e.target === zoom) zoom.close(); });
